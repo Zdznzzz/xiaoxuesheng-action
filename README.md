@@ -62,9 +62,30 @@ npm run build
 
 ## 发布
 
+线上地址：<https://zdznzzz.github.io/xiaoxuesheng-action/>
+
 推送到 `main` 后，GitHub Actions 自动执行 `web/` 构建并把 `docs/` 发布到 Pages（见 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml)）。
 
-首次启用需要在仓库 **Settings → Pages → Source** 里选 **GitHub Actions**。
+### 首次发布
+
+1. 在 GitHub 上新建仓库 `xiaoxuesheng-action`（**不要**勾选自动生成 README，本地已有提交）。
+2. 本地已经建好 `origin`，直接推：
+
+   ```bash
+   git push -u origin main
+   ```
+
+3. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**。
+4. 等 Actions 跑完，访问上面的地址。
+
+> `docs/` 是提交进仓库的，所以 CI 不需要装 Godot，只重建 `web/` 的浏览器适配层。
+> 只有重开 Godot 导出时，才需要本机装 Godot 4.5.1 和导出模板。
+
+### 仓库体积
+
+当前约 410 MB（含 `.git`）。其中 `docs/` 占 109 MB —— 46 MB 是引擎数据包，44 MB 是 `docs/speech/` 里 6,156 个**英语**单词发音。
+
+语文数学版落地后，`docs/speech/` 会被替换掉，仓库可以瘦身一半以上。
 
 ## 改造范围
 
