@@ -32,21 +32,50 @@
 
 ## 本地运行
 
+### 一键启动（推荐）
+
+双击仓库根目录的 **`启动游戏.bat`**。
+
+它自己完成三件事：找一个能用的 Python → 在 `docs/` 上起静态服务 → 打开浏览器。
+
+跑起来之后**别关那个黑窗口**，关掉就等于停服务。
+
+```bat
+启动游戏.bat              :: 默认 127.0.0.1:8000
+启动游戏.bat --port 9000  :: 换端口
+启动游戏.bat --no-open    :: 不自动开浏览器
+```
+
+Python 查找顺序：`py -3` → `python` → 常见安装目录（含 DSH 自带运行时）。全都没有时会提示用 `winget install Python.Python.3.12` 装一个。
+
+> 只要 Python ≥ 3.8，**不需要 pip 装任何东西**——`tools/serve.py` 全部用标准库。
+
+### 手动起服务
+
+```bash
+python tools/serve.py                      # 带 MIME 修正与禁缓存
+python -m http.server 8000 --bind 127.0.0.1 --directory docs   # 最朴素的版本
+```
+
+然后打开 <http://127.0.0.1:8000/>。
+
+> 必须走 HTTP。双击 `docs/index.html` 一定白屏——Godot 的 Web 版要用 `fetch` 加载 46MB 引擎包，`file://` 协议下会被浏览器拦掉。
+
+### 自检
+
+改过 `serve.py` 或重新导出过 `docs/` 之后，跑一遍：
+
+```bash
+python tools/selftest.py
+```
+
+它会自己起一个服务，逐条验证首页、`learning.js`、`index.js`、引擎包的 HTTP 状态码与 MIME，再确认端口能正常释放。退出码 0 才算过。
+
 ### 跑 Godot 工程
 
 1. 安装 **Godot 4.5.1 标准版**（不需要 .NET 版）。
 2. 导入 `godot/project.godot`，等资源导入完成，按 **F5**。
 3. 需要指定 Node.js 路径时，设置环境变量 `WORD_GAME_NODE`。
-
-### 跑网页版
-
-仓库里 `docs/` 已经是可用的导出产物，直接起个静态服务即可：
-
-```bash
-python -m http.server 8000 --bind 127.0.0.1 --directory docs
-```
-
-然后打开 <http://127.0.0.1:8000/>。
 
 ### 改浏览器适配层之后
 
