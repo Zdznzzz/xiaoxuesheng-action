@@ -3,7 +3,7 @@ const T=preload("res://scripts/design_tokens.gd")
 const MODES=[
 	{"title":"词汇行动","page":"books","scene":"valley","caption":"四级 · 六级 · 考研","detail":"选定词单，拼写出招；复习排期和每日打卡同步记录。","rect":Rect2(Vector2(32,T.MODE_CARD_Y),T.MODE_MAIN_SIZE)},
 	{"title":"远征战场","page":"map","scene":"spaceport","caption":"四大战区 / 十二关远征","detail":"跟随路线推进，搭配干员技能，逐关突破防线。","rect":Rect2(Vector2(648,T.MODE_CARD_Y),T.MODE_MAIN_SIZE)},
-	{"title":"英语总监","page":"boss","scene":"director","caption":"100 词 / 5,000 血量","detail":"正确拼写打断攻击，连续回忆完成百词挑战。","rect":Rect2(32,T.MODE_MINOR_Y,394,T.MODE_MINOR_H)},
+	{"title":"语文总监","page":"boss","scene":"director","caption":"100 词 / 5,000 血量","detail":"正确拼写打断攻击，连续回忆完成百词挑战。","rect":Rect2(32,T.MODE_MINOR_Y,394,T.MODE_MINOR_H)},
 	{"title":"记忆训练","page":"memory","scene":"city","caption":"到期复习 / 薄弱词","detail":"查看到期词与记忆曲线，巩固尚未记稳的单词。","rect":Rect2(442,T.MODE_MINOR_Y,394,T.MODE_MINOR_H)},
 	{"title":"行动基地","page":"home","scene":"dam","caption":"干员 / 装备 / 档案","detail":"整备出战干员，查看学习档案和当前行动。","rect":Rect2(852,T.MODE_MINOR_Y,396,T.MODE_MINOR_H)}]
 

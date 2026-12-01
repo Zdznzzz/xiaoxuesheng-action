@@ -18,7 +18,7 @@ static func presentation(h) -> Dictionary:
 	elif h.page=="result" and h.result_meme and h.result_meme.is_result:
 		result.caption="本轮记录已保存。按复习排期，巩固这次学过的词。" if h.state().get("outcome")=="victory" else "学习记录已保存。先回顾薄弱词，再开始下一次行动。"
 	elif v and v.caption_is_visible():
-		result.merge({"mode":"voice","speaker":"英语总监","status":"已暂停" if v.suspended else "静音 · 字幕" if not v.enabled else "播报结束" if v.active_finished else "正在播报","caption":str(v.active_clip.get("caption","")),"visible":v.caption_visible(),"progress":clampf(v.playback_seconds()/maxf(0.01,float(v.active_clip.get("duration",1))),0,1)},true)
+		result.merge({"mode":"voice","speaker":"语文总监","status":"已暂停" if v.suspended else "静音 · 字幕" if not v.enabled else "播报结束" if v.active_finished else "正在播报","caption":str(v.active_clip.get("caption","")),"visible":v.caption_visible(),"progress":clampf(v.playback_seconds()/maxf(0.01,float(v.active_clip.get("duration",1))),0,1)},true)
 	elif not v or v.active_clip.is_empty():
 		if not h.mentor_text.is_empty():
 			result.caption=h.mentor_text

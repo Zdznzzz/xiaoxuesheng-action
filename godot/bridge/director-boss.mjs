@@ -1,6 +1,6 @@
 import {wordsAtDifficulty} from './wordbooks.mjs';
 
-export const DIRECTOR_RULES=Object.freeze({name:'英语总监',words:100,hp:5000,armorPerWord:50,feedbackMs:650,staggerMs:800,chargeMs:1500});
+export const DIRECTOR_RULES=Object.freeze({name:'语文总监',words:100,hp:5000,armorPerWord:50,feedbackMs:650,staggerMs:800,chargeMs:1500});
 export function directorPool(book,study,profile,rng=Math.random,difficulty='all'){
   const now=study.now().getTime(),seen=new Set();
   const rank=w=>study.data.evidence[w.id]?.unresolved?0:

@@ -2928,8 +2928,8 @@
     },
     {
       "id": "uploaded_english",
-      "title": "天空属于哈夫克，英语属于刘晓艳。",
-      "caption": "天空属于哈夫克，英语属于刘晓艳。",
+      "title": "天空属于哈夫克，英语属于学习。",
+      "caption": "天空属于哈夫克，英语属于学习。",
       "events": [
         "welcome"
       ],
@@ -3004,7 +3004,7 @@
         }
       ],
       "audio_kind": "source_recording",
-      "source": "User supplied: 英语属于刘晓艳.mp3",
+      "source": "User supplied: 英语属于学习.mp3",
       "source_sha256": "7268ff7edb045bb2b52fb2501ee84bf319d80da83aaea39550cd0f1b146e755d",
       "alignment": "Whisper word timestamps; Chinese names corrected to the provided title and game terminology"
     },

@@ -27,7 +27,7 @@ static func build(h) -> void:
 
 static func draw(h) -> void:
 	h.text_at("特别行动 / BOSS CHALLENGE",32,112,13,T.ORANGE,-1,true)
-	h.text_at("英语总监",30,171,48,T.TEXT)
+	h.text_at("语文总监",30,171,48,T.TEXT)
 	h.text_at("百词挑战",34,208,24,T.ORANGE)
 	h.draw_character("director","taunt",fmod(h.ui_time,6.0),Rect2(88,115,460,460))
 	h.panel(Rect2(32,548,500,54),T.SURFACE,T.EDGE)
@@ -50,7 +50,7 @@ static func hud(h) -> void:
 	var b:Dictionary=h.data.boss
 	var s=h.state()
 	h.panel(Rect2(418,140,450,65),T.SURFACE,T.ORANGE)
-	h.text_at("英语总监",432,163,20,T.TEXT)
+	h.text_at("语文总监",432,163,20,T.TEXT)
 	h.text_at("阶段 %s / %s" % [["Ⅰ","Ⅱ","Ⅲ"][int(b.phase)-1],b.attackName],630,161,12,T.ORANGE,222)
 	h.bar(Rect2(432,176,420,6),s.botHp,s.enemyMaxHp,T.ORANGE)
 	h.hit_feedback.hp_trail(h,Rect2(432,176,420,6))

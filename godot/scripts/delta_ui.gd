@@ -638,7 +638,7 @@ func rebuild() -> void:
 				button("词汇仓库  ›",Rect2(32,480,248,46),func(): collection_filter="all";collection_page=0;go("collection"))
 				button("错词巩固  ›",Rect2(32,536,248,46),func(): collection_filter="review";collection_page=0;go("collection"))
 				button("更换干员",Rect2(984,463,240,42),func(): go("spirits"))
-				button("英语总监 · 百词挑战",Rect2(984,515,240,42),func(): go("boss"),true).add_theme_font_size_override("font_size",16)
+				button("语文总监 · 百词挑战",Rect2(984,515,240,42),func(): go("boss"),true).add_theme_font_size_override("font_size",16)
 				button("记忆曲线 · %d 词到期" % data.get("memory",{}).get("due",0),Rect2(984,568,240,30),func(): go("memory"),data.get("memory",{}).get("due",0)>0).add_theme_font_size_override("font_size",14)
 			elif page=="spirits":
 				operator_select.build(self)

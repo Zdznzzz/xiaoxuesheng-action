@@ -33,12 +33,12 @@ static func draw(h) -> void:
 	h.draw_rect(Rect2(32,143,236,451),Color(T.BASE,0.24))
 	h.draw_character("director" if boss else op.id,"defeat" if boss and won else "taunt" if boss else "idle",h.result_time if boss else h.ui_time,T.RESULT_ACTOR,Color(0.90,0.94,0.88))
 	h.panel(T.RESULT_ACTOR_LABEL,T.SURFACE)
-	h.text_at("英语总监" if boss else op.name+" / "+op.role,60,542,17,T.TEXT,180)
+	h.text_at("语文总监" if boss else op.name+" / "+op.role,60,542,17,T.TEXT,180)
 	h.text_at("百词挑战" if boss else op.en,60,561,11,T.MUTED,180,true)
 	var x=T.RESULT_TEXT_X
 	h.text_at("任务完成" if won else "行动失利",x,183,14,accent)
 	var title="本轮结束 · 仍需巩固" if won and mission is Dictionary and mission.needsReview>0 else "本轮回忆完成" if won and mission is Dictionary else "词单完成" if won and book_mode else "行动完成" if won else "回家吧，孩子"
-	if boss and won:title="英语总监 · 挑战成功"
+	if boss and won:title="语文总监 · 挑战成功"
 	elif choice and won:title="本轮辨认完成" if mission.needsReview==0 else "本轮结束 · 仍需巩固"
 	h.text_at(title,x,232,T.RESULT_TITLE_SIZE,accent,T.RESULT_TEXT_WIDTH)
 	h.text_at("先补齐薄弱词，再按排期复习。" if won and mission is Dictionary and mission.needsReview>0 else "本轮记录已保存，记得回来复习。" if won else "错词已记录，整备后再来挑战。",x,263,14,T.MUTED,T.RESULT_TEXT_WIDTH)
@@ -72,7 +72,7 @@ static func draw(h) -> void:
 		var answer=h.data.get("lastAnswer")
 		if answer is Dictionary and answer.get("correct",false):h.text_at("末词  "+str(answer.word),x,495,14,T.GREEN,T.RESULT_TEXT_WIDTH)
 	if h.result_review.words_visible(h):return
-	if not h.result_review.has_words(h):h.text_at("英语总监",728,181,16,T.TEXT)
+	if not h.result_review.has_words(h):h.text_at("语文总监",728,181,16,T.TEXT)
 	h.text_at("胜利回电" if won else "战后提醒",1130,181,13,accent,94)
 	h.draw_rect(T.RESULT_VIDEO,Color.BLACK)
 	h.draw_rect(T.RESULT_VIDEO,T.EDGE,false,1)

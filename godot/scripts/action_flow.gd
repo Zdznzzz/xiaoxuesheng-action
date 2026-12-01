@@ -25,7 +25,7 @@ static func describe(h) -> Dictionary:
 		result.context=(name+" · %d/%d 步" % [d.lesson.completed,d.lesson.total]) if d.get("lesson") is Dictionary else "经典行动 · 进度已保留"
 		if d.get("boss") is Dictionary:
 			result.label="继续总监挑战"
-			result.context="英语总监 · 已击破 %d/100 词" % d.boss.completed
+			result.context="语文总监 · 已击破 %d/100 词" % d.boss.completed
 	elif h.page=="boss":
 		result.action="boss_start" if eligible>=100 else "empty"
 		result.label="开始百词挑战" if eligible>=100 else "当前范围不足 100 词"

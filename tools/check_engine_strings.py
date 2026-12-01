@@ -51,36 +51,39 @@ def load_payload(path: Path) -> bytes:
 
 
 def main() -> int:
-    packs = sorted(DOCS.glob("*.data"), key=lambda p: p.stat().st_size, reverse=True)
+    # 两种导出产物都要看：上游定制的 .data（gzip 流式）与 Godot 标准 .pck
+    packs: list[Path] = []
+    packs += sorted(DOCS.glob("*.pck"), key=lambda p: p.stat().st_size, reverse=True)
+    packs += sorted(DOCS.glob("*.data"), key=lambda p: p.stat().st_size, reverse=True)
     if not packs:
-        print("[FATAL] docs/ 里没有 .data 引擎包")
+        print("[FATAL] docs/ 里没有 .pck / .data 引擎包")
         return 1
 
-    big = packs[0]
-    payload = load_payload(big)
-    print(f"扫描 {big.name}  {len(payload) / 1048576:.0f} MB（解压后）")
-
     hits: list[str] = []
-    for needle in NEEDLES:
-        if needle in payload:
-            hits.append(needle.decode("utf-8"))
+    for pack in packs:
+        payload = load_payload(pack)
+        found = [n.decode("utf-8") for n in NEEDLES if n in payload]
+        print(f"扫描 {pack.name}  {len(payload) / 1048576:.0f} MB（解压后）")
+        if found:
+            print(f"  FAIL 仍有旧文案: {', '.join(found)}")
+            hits.extend(found)
+        else:
+            print("  ok   没有旧品牌字符串")
 
     if not hits:
-        print("  ok   引擎包里没有旧品牌字符串")
         print("\n[PASS] 引擎已是新版本")
         return 0
 
-    print(f"  FAIL 引擎包里仍有旧文案: {', '.join(hits)}")
     print()
     print("[FAIL] docs/ 是上游导出的旧引擎包，改 .gd 源码不会生效。")
     print()
     print("重新导出（需要 Godot 4.5.1 标准版 + 对应 Web 导出模板）：")
-    print("  1. 安装 Godot 4.5.1（标准版，非 .NET）")
+    print("  1. 安装 Godot 4.5.1（标准版，非 .NET）与 Web 导出模板")
     print("  2. 导入 godot/project.godot，等资源导入完成")
-    print("  3. 项目 → 导出 → Web 预设 → 导出项目")
-    print("     预设里 export_path 已指向 ../docs/index.html")
-    print("  4. cd web && npm install && npm run build")
-    print("  5. python tools/selftest.py 与 python tools/check_engine_strings.py")
+    print("  3. 修改 godot/shell.html 与 godot/scripts/*.gd（注意：网页首页来自 shell.html）")
+    print("  4. godot --headless --path godot --export-release Web docs/index.html")
+    print("  5. cd web && npm install && npm run build")
+    print("  6. python tools/selftest.py 与 python tools/check_engine_strings.py")
     return 1
 
 

@@ -7,5 +7,8 @@ node_modules/
 # 构建与下载临时文件
 *.tar.gz
 *.zip
+*.tpz
 _extract/
 _clone/
+_godot/
+_rel.json

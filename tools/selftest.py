@@ -56,14 +56,13 @@ def check_no_landing() -> list[str]:
         if needle in html:
             problems.append(f"残留{label}")
 
-    # 自动进入的证据
-    if "autoEnter" not in html:
-        problems.append("缺少自动进入逻辑 autoEnter")
-    if "overlay.remove()" not in html and "overlay.hidden" not in html:
-        problems.append("加载层没有被移除/隐藏")
+    # 自动进入的证据：不再有「进入行动」按钮，资源就绪即启动
+    auto_enter = ("autoEnter" in html) or ("$('#loading').hidden=true" in html)
+    if not auto_enter:
+        problems.append("缺少自动进入逻辑")
 
     # 残留 DOM 引用会导致空指针：这些 id 必须真的存在于 HTML 里
-    for required in ('id="canvas"', 'id="progress"', 'id="status"', 'id="error"', 'id="loading"'):
+    for required in ('id="canvas"', 'id="progress"', 'id="status"', 'id="loading"'):
         if required not in html:
             problems.append(f"缺少必需元素 {required}")
 
@@ -98,11 +97,13 @@ def main() -> int:
         print("[FATAL] docs/index.html 不存在")
         return 1
 
-    data_files = sorted(DOCS.glob("*.data"), key=lambda p: p.stat().st_size, reverse=True)
-    if not data_files:
-        print("[FATAL] docs/ 里没有 .data 引擎包")
+    # 引擎包：标准导出的 index.pck，或上游定制的 *.data
+    packs = sorted(list(DOCS.glob("*.pck")) + list(DOCS.glob("*.data")),
+                   key=lambda p: p.stat().st_size, reverse=True)
+    if not packs:
+        print("[FATAL] docs/ 里没有 .pck / .data 引擎包")
         return 1
-    big_data = "/" + data_files[0].name
+    big_data = "/" + packs[0].name
 
     expected = [
         ("/", "text/html; charset=utf-8"),

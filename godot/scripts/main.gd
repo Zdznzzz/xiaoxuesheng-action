@@ -413,10 +413,10 @@ func _draw() -> void:
 	var expression = "mentor_stern" if fx_kind == "miss" and fx_time > 0 else "mentor_smile" if fx_kind == "hit" and fx_time > 0 else "mentor_salute" if page == "result" and state().get("outcome") == "victory" else "mentor"
 	sprite(expression,Rect2(40,T.DIALOG_Y,84,82))
 	draw_rect(Rect2(135,T.DIALOG_Y+16,3,50),T.ORANGE)
-	text_at("英语总监",154,T.DIALOG_Y+26,T.FONT_SMALL,T.ORANGE)
+	text_at("语文总监",154,T.DIALOG_Y+26,T.FONT_SMALL,T.ORANGE)
 	text_at(mentor_text.substr(0,int(mentor_visible)),154,T.DIALOG_Y+57,T.FONT_BODY,T.TEXT,1066)
 	draw_line(Vector2(32,688),Vector2(1248,688),T.EDGE)
-	text_at("小学生行动  /  英语总监坐镇",32,709,T.FONT_MICRO,T.MUTED)
+	text_at("小学生行动  /  语文总监坐镇",32,709,T.FONT_MICRO,T.MUTED)
 	text_at("Esc 暂停 / 返回    F11 全屏    1280 × 720",898,709,T.FONT_MICRO,T.MUTED,-1,true)
 	if not error_text.is_empty():
 		panel(Rect2(350,66,580,56),T.DEEP,T.RED)

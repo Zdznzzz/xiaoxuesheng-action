@@ -418,7 +418,7 @@ func draw_battle(h) -> void:
 	h.draw_rect(Rect2(opponent.end.x-3,opponent.position.y,3,43),T.RED)
 	h.text_at(op.name,ally.position.x+9,ally.position.y+17,15,T.TEXT)
 	h.text_at("生命 %d" % s.playerHp,ally.position.x+9,ally.position.y+37,13,T.MUTED)
-	h.text_at("英语总监" if boss else h.Look.ENEMIES.get(enemy,"敌方"),opponent.position.x+9,opponent.position.y+17,15,T.TEXT)
+	h.text_at("语文总监" if boss else h.Look.ENEMIES.get(enemy,"敌方"),opponent.position.x+9,opponent.position.y+17,15,T.TEXT)
 	h.text_at("生命 %d" % s.botHp,opponent.position.x+9,opponent.position.y+37,13,T.MUTED)
 	h.bar(Rect2(ally.position+Vector2(9,21),Vector2(plate_width-18,3)),s.playerHp,140,T.GREEN)
 	var enemy_bar=Rect2(opponent.position+Vector2(9,21),Vector2(plate_width-18,3))
