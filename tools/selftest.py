@@ -35,6 +35,41 @@ def free_port() -> int:
         return s.getsockname()[1]
 
 
+def check_no_landing() -> list[str]:
+    """首页必须直接进入行动：不能有落地页卡片，且要自动调用 enter()。
+
+    用户明确要求「不要有这个首页，直接进入到行动界面」。这条断言把该要求
+    固化成可重跑的检查，避免后续重新导出 Godot 时把落地页带回来。
+    """
+    html = (DOCS / "index.html").read_text(encoding="utf-8", errors="replace")
+    problems: list[str] = []
+
+    # 落地页的标志性内容
+    banned = {
+        "进入行动按钮启动器": 'start.onclick=()=>enter()',
+        "卡片标题块": 'class="card"',
+        "启动署名块": 'launch-credit',
+        "词书副标题": "中考 · 高考 · 四级 · 六级 · 考研",
+        "B站推广链接": "space.bilibili.com/38061207",
+    }
+    for label, needle in banned.items():
+        if needle in html:
+            problems.append(f"残留{label}")
+
+    # 自动进入的证据
+    if "autoEnter" not in html:
+        problems.append("缺少自动进入逻辑 autoEnter")
+    if "overlay.remove()" not in html and "overlay.hidden" not in html:
+        problems.append("加载层没有被移除/隐藏")
+
+    # 残留 DOM 引用会导致空指针：这些 id 必须真的存在于 HTML 里
+    for required in ('id="canvas"', 'id="progress"', 'id="status"', 'id="error"', 'id="loading"'):
+        if required not in html:
+            problems.append(f"缺少必需元素 {required}")
+
+    return problems
+
+
 def wait_up(port: int, timeout: float = 20.0) -> bool:
     deadline = time.time() + timeout
     while time.time() < deadline:
@@ -91,6 +126,13 @@ def main() -> int:
         if not wait_up(port):
             print("[FATAL] 服务 20 秒内没有起来")
             return 1
+
+        landing_problems = check_no_landing()
+        if landing_problems:
+            failures.append("落地页检查: " + ", ".join(landing_problems))
+            print(f"  FAIL {'落地页已移除':34} " + ", ".join(landing_problems))
+        else:
+            print(f"  ok   {'落地页已移除，自动进入':34}")
 
         for path, want in expected:
             try:

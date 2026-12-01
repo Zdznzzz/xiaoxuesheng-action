@@ -1,0 +1,120 @@
+[144056:132628:1201/212139.564:WARNING:chrome\browser\extensions\activity_log\activity_log_policy.cc:71] Scheduling init
+[144056:132628:1201/212139.571:WARNING:chrome\browser\extensions\activity_log\activity_log_policy.cc:71] Scheduling init
+[144056:125252:1201/212139.997:INFO:chrome\common\importer\edge_chrome_importer_utils_win.cc:34] Google chrome user data path not found.
+[144056:136408:1201/212140.039:INFO:components\edge_auth\oneauth\oneauth_config.cc:182] EventName: TransactionMicrosoftEdgeWin32
+[144056:136408:1201/212140.049:INFO:components\edge_auth\oneauth\oneauth_config.cc:183] SessionId: bf8d1c33-8a6f-4437-afa1-8a7a0ee1e95b
+[144056:136408:1201/212140.055:INFO:components\edge_auth\oneauth\oneauth_config.cc:184] RecommendedTelemetryRegion: GLOBAL
+[144056:136408:1201/212140.064:INFO:components\edge_auth\oneauth\oneauth_config.cc:186] IsInstrumentationError: 0
+[144056:136408:1201/212140.069:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: SamplingRate, value: 0.25
+[144056:136408:1201/212140.074:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: eventtype, value: authentication
+[144056:136408:1201/212140.081:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: sessionid, value: bf8d1c33-8a6f-4437-afa1-8a7a0ee1e95b
+[144056:136408:1201/212140.085:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: deviceprofiletelemetryid, value: 3f309c0e7fbca9a88a07107217ec2468bed063bade3c6913a7ac46e113e34b8b
+[144056:136408:1201/212140.086:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_MsaAccountCount, value: 0
+[144056:136408:1201/212140.089:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: appname, value: MicrosoftEdge
+[144056:136408:1201/212140.089:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: identityservice, value: Unknown
+[144056:136408:1201/212140.090:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_GenericAccountCount, value: 0
+[144056:136408:1201/212140.090:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_AppId, value: com.microsoft.Edge
+[144056:136408:1201/212140.090:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: authoutcome, value: failed
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: error, value: 2
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_SubStatus, value: 6201
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_ActiveFlights, value: {"1005":1,"1012":1,"1018":1,"1040":1,"1041":1,"1048":1,"1053":1,"31":1,"42":1,"44":1}
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_version, value: 9.3.3
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: appaudience, value: production
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: correlationid, value: d80c1bc1-6f41-44b4-aec3-6282a6e86acd
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_Domain, value: com.microsoft.oneauth
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_Tag, value: 513z3
+[144056:136408:1201/212140.091:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_SystemErrorCode, value: 2147943717
+[144056:136408:1201/212140.095:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_ExecutionFlow, value: {"de":0,"ef":[{"t":"9zkae","tid":2,"ts":0,"l":2},{"t":"4p5fw","tid":2,"ts":0,"l":2},{"t":"4p5fv","tid":2,"ts":1,"l":2},{"t":"4p5fv","tid":2,"ts":1,"l":2},{"t":"646u1","tid":2,"ts":1,"l":2},{"t":"5k14z","tid":2,"ts":1,"l":2},{"t":"4s7uc","tid":2,"ts":1,"l":2},{"t":"4sufd","tid":2,"ts":1,"s":2,"l":2},{"t":"4swgg","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgf","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgi","tid":4,"ts":2,"s":1,"l":2},{"t":"8b2yn","tid":4,"ts":2,"l":2},{"t":"8dqkx","tid":4,"ts":2,"l":2},{"t":"8dqil","tid":4,"ts":2,"l":2},{"t":"8b2hr","tid":4,"ts":2,"l":2},{"t":"8b2hs","tid":4,"ts":2,"l":2},{"t":"5b8fg","tid":4,"ts":2,"l":2},{"t":"694nj","tid":4,"ts":2,"l":2,"a":10,"ie":0},{"t":"4dwil","tid":4,"ts":2,"l":2},{"t":"4wqnh","tid":4,"ts":2,"l":2},{"t":"4vw1c","tid":4,"ts":21,"l":2},{"t":"4vw1b","tid":4,"ts":21,"l":2},{"t":"4ittz","tid":4,"ts":21,"l":2},{"t":"4wqni","tid":4,"ts":21,"l":2},{"t":"4wqnf","tid":4,"ts":57,"l":2},{"t":"4vw1a","tid":4,"ts":72,"l":2},{"t":"4wqm5","tid":4,"ts":72,"l":2},{"t":"4wqm7","tid":4,"ts":72,"l":2},{"t":"4umml","tid":4,"ts":131,"l":2},{"t":"4wqnf","tid":4,"ts":131,"l":2},{"t":"6m025","tid":4,"ts":147,"l":2},{"t":"694nk","tid":4,"ts":147,"l":2,"a":10,"ie":1},{"t":"8dqk1","tid":4,"ts":147,"l":2},{"t":"646u1","tid":4,"ts":147,"l":2},{"t":"4c10b","tid":4,"ts":147,"l":2},{"t":"4c10a","tid":4,"ts":147,"l":2},{"t":"6b224","tid":4,"ts":147,"l":2},{"t":"49ayy","tid":4,"ts":147,"l":2},{"t":"513z3","tid":4,"ts":147,"e":1200,"l":4},{"t":"9zkad","tid":4,"ts":147,"l":2}],"t":[{"a":0,"t":2},{"a":10,"t":145,"c":1}]}
+[144056:136408:1201/212140.096:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_AadAccountCount, value: 0
+[144056:136408:1201/212140.101:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_ErrorCode, value: 1200
+[144056:136408:1201/212140.101:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: uploadid, value: 316a0e16-08f2-4626-be5a-d41ca88f5cfb
+[144056:136408:1201/212140.105:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: actiontype, value: oneauthtransaction
+[144056:136408:1201/212140.109:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: appver, value: 150.0.4078.48
+[144056:136408:1201/212140.116:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_api, value: signinsilently
+[144056:136408:1201/212140.117:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] Integer type data key: platform, value: 0
+[144056:136408:1201/212140.119:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] Integer type data key: count, value: 1
+[144056:136408:1201/212140.124:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: duration_min, value: 147
+[144056:136408:1201/212140.124:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: duration_max, value: 147
+[144056:136408:1201/212140.129:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: endtime, value: 1796131300039
+[144056:136408:1201/212140.133:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: duration_sum, value: 147
+[144056:136408:1201/212140.133:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: starttime, value: 1796131299892
+[144056:136408:1201/212140.134:INFO:components\edge_auth\oneauth\oneauth_config.cc:223] Bool type data key: FullDataClient, value: 1
+[144056:136408:1201/212140.138:INFO:components\edge_auth\oneauth\oneauth_config.cc:223] Bool type data key: issilent, value: 1
+[144056:136408:1201/212140.143:INFO:components\edge_auth\oneauth\oneauth_config.cc:182] EventName: ActionMicrosoftEdgeWin32
+[144056:136408:1201/212140.144:INFO:components\edge_auth\oneauth\oneauth_config.cc:183] SessionId: bf8d1c33-8a6f-4437-afa1-8a7a0ee1e95b
+[144056:136408:1201/212140.149:INFO:components\edge_auth\oneauth\oneauth_config.cc:184] RecommendedTelemetryRegion: GLOBAL
+[144056:136408:1201/212140.153:INFO:components\edge_auth\oneauth\oneauth_config.cc:186] IsInstrumentationError: 0
+[144056:136408:1201/212140.156:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: eventtype, value: authentication
+[144056:136408:1201/212140.156:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: sessionid, value: bf8d1c33-8a6f-4437-afa1-8a7a0ee1e95b
+[144056:136408:1201/212140.157:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: appver, value: 150.0.4078.48
+[144056:136408:1201/212140.161:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: appname, value: MicrosoftEdge
+[144056:136408:1201/212140.164:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: appaudience, value: production
+[144056:136408:1201/212140.164:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: identityservice, value: Unknown
+[144056:136408:1201/212140.167:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_api_name, value: SignInSilently
+[144056:136408:1201/212140.168:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_msal_version, value: 9.3.3
+[144056:136408:1201/212140.168:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_start_time, value: 2026-12-01T13:21:39.000Z
+[144056:136408:1201/212140.168:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_version, value: 9.3.3
+[144056:132628:1201/212140.168:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:238] Cache isn't initialized
+[144056:136408:1201/212140.172:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_api_error_context, value: (pii)
+[144056:136408:1201/212140.179:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_correlation_id, value: d80c1bc1-6f41-44b4-aec3-6282a6e86acd
+[144056:136408:1201/212140.182:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_is_successful, value: false
+[144056:136408:1201/212140.185:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_auth_flow, value: Broker
+[144056:136408:1201/212140.190:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_original_authority, value: https://login.microsoftonline.com/consumers
+[144056:136408:1201/212140.190:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_broker_app_used, value: true
+[144056:136408:1201/212140.193:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_request_eligible_for_broker, value: true
+[144056:136408:1201/212140.194:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_ui_allowed, value: false
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: actiontype, value: msal
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_silent_code, value: 0
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_request_duration, value: 146
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_ui_visible, value: false
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_ExecutionFlow, value: {"de":0,"ef":[{"t":"9zkae","tid":2,"ts":0,"l":2},{"t":"4p5fw","tid":2,"ts":0,"l":2},{"t":"4p5fv","tid":2,"ts":1,"l":2},{"t":"4p5fv","tid":2,"ts":1,"l":2},{"t":"646u1","tid":2,"ts":1,"l":2},{"t":"5k14z","tid":2,"ts":1,"l":2},{"t":"4s7uc","tid":2,"ts":1,"l":2},{"t":"4sufd","tid":2,"ts":1,"s":2,"l":2},{"t":"4swgg","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgf","tid":2,"ts":1,"s":1,"l":2},{"t":"4swgi","tid":4,"ts":2,"s":1,"l":2},{"t":"8b2yn","tid":4,"ts":2,"l":2},{"t":"8dqkx","tid":4,"ts":2,"l":2},{"t":"8dqil","tid":4,"ts":2,"l":2},{"t":"8b2hr","tid":4,"ts":2,"l":2},{"t":"8b2hs","tid":4,"ts":2,"l":2},{"t":"5b8fg","tid":4,"ts":2,"l":2},{"t":"694nj","tid":4,"ts":2,"l":2,"a":10,"ie":0},{"t":"4dwil","tid":4,"ts":2,"l":2},{"t":"4wqnh","tid":4,"ts":2,"l":2},{"t":"4vw1c","tid":4,"ts":21,"l":2},{"t":"4vw1b","tid":4,"ts":21,"l":2},{"t":"4ittz","tid":4,"ts":21,"l":2},{"t":"4wqni","tid":4,"ts":21,"l":2},{"t":"4wqnf","tid":4,"ts":57,"l":2},{"t":"4vw1a","tid":4,"ts":72,"l":2},{"t":"4wqm5","tid":4,"ts":72,"l":2},{"t":"4wqm7","tid":4,"ts":72,"l":2},{"t":"4umml","tid":4,"ts":131,"l":2},{"t":"4wqnf","tid":4,"ts":131,"l":2},{"t":"6m025","tid":4,"ts":147,"l":2},{"t":"694nk","tid":4,"ts":147,"l":2,"a":10,"ie":1},{"t":"8dqk1","tid":4,"ts":147,"l":2},{"t":"646u1","tid":4,"ts":147,"l":2},{"t":"4c10b","tid":4,"ts":147,"l":2},{"t":"4c10a","tid":4,"ts":147,"l":2},{"t":"6b224","tid":4,"ts":147,"l":2},{"t":"49ayy","tid":4,"ts":147,"l":2},{"t":"513z3","tid":4,"ts":147,"e":1200,"l":4},{"t":"9zkad","tid":4,"ts":147,"l":2}],"t":[{"a":0,"t":2},{"a":10,"t":145,"c":1}]}
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_server_error_code, value: -2147188724
+[144056:136408:1201/212140.197:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_prompt_behavior, value: none
+[144056:136408:1201/212140.198:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_client_id, value: 82864fa0-ed49-4711-8395-a0e6003dca1f
+[144056:136408:1201/212140.198:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_is_cached, value: 0
+[144056:136408:1201/212140.198:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: error, value: 1200
+[144056:136408:1201/212140.198:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_all_error_tags, value: 513z3|513z3
+[144056:136408:1201/212140.199:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_api_error_code, value: -2147023579
+[144056:136408:1201/212140.199:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_client_binary_version, value: 24
+[144056:136408:1201/212140.199:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_authorization_type, value: WindowsIntegratedAuth
+[144056:136408:1201/212140.199:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_broker_error_location, value: 513z3
+[144056:136408:1201/212140.199:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_api, value: signinsilently
+[144056:136408:1201/212140.200:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_additional_query_parameters_count, value: 1
+[144056:136408:1201/212140.200:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: deviceprofiletelemetryid, value: 3f309c0e7fbca9a88a07107217ec2468bed063bade3c6913a7ac46e113e34b8b
+[144056:136408:1201/212140.200:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_correlation_id, value: d80c1bc1-6f41-44b4-aec3-6282a6e86acd
+[144056:136408:1201/212140.200:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_silent_status, value: 0
+[144056:136408:1201/212140.200:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_authority, value: consumers
+[144056:136408:1201/212140.203:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: SamplingRate, value: 0.25
+[144056:136408:1201/212140.204:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_authority_type, value: Unknown
+[144056:136408:1201/212140.207:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_api_error_tag, value: 513z3
+[144056:136408:1201/212140.208:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_api_status_code, value: StatusInternal::InteractionRequired
+[144056:136408:1201/212140.213:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_broker_version, value: 10.0.19041.3758
+[144056:136408:1201/212140.215:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: authoutcome, value: failed
+[144056:136408:1201/212140.218:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_provider_id, value: https://login.microsoft.com
+[144056:136408:1201/212140.218:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_wam_account_on_start, value: not_supplied
+[144056:136408:1201/212140.220:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: promptreasoncorrelationid, value: 
+[144056:136408:1201/212140.221:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_was_request_throttled, value: false
+[144056:136408:1201/212140.221:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: errordescription, value: 
+[144056:136408:1201/212140.222:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_wam_blob_version, value: 1
+[144056:136408:1201/212140.222:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: WAM_silent_bi_sub_code, value: 0
+[144056:136408:1201/212140.222:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_api_error_code, value: 2147943717
+[144056:136408:1201/212140.222:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: uploadid, value: 89af29d0-da7d-421a-9c9b-0f4caf6b7f64
+[144056:136408:1201/212140.222:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: oneauth_transactionuploadid, value: 316a0e16-08f2-4626-be5a-d41ca88f5cfb
+[144056:136408:1201/212140.223:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_client_id, value: 82864fa0-ed49-4711-8395-a0e6003dca1f
+[144056:136408:1201/212140.227:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: correlationid, value: d80c1bc1-6f41-44b4-aec3-6282a6e86acd
+[144056:136408:1201/212140.228:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: errorsource, value: none
+[144056:136408:1201/212140.228:INFO:components\edge_auth\oneauth\oneauth_config.cc:196] String type data key: MSAL_stop_time, value: 2026-12-01T13:21:40.000Z
+[144056:136408:1201/212140.228:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] Integer type data key: platform, value: 0
+[144056:136408:1201/212140.228:INFO:components\edge_auth\oneauth\oneauth_config.cc:205] Integer type data key: count, value: 1
+[144056:136408:1201/212140.228:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: duration_min, value: 146
+[144056:136408:1201/212140.229:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: duration_max, value: 146
+[144056:136408:1201/212140.229:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: endtime, value: 1796131300039
+[144056:136408:1201/212140.229:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: duration_sum, value: 146
+[144056:136408:1201/212140.230:INFO:components\edge_auth\oneauth\oneauth_config.cc:214] Integer64 type data key: starttime, value: 1796131299893
+[144056:136408:1201/212140.231:INFO:components\edge_auth\oneauth\oneauth_config.cc:223] Bool type data key: FullDataClient, value: 1
+[144056:136408:1201/212140.232:INFO:components\edge_auth\oneauth\oneauth_config.cc:223] Bool type data key: from_cache, value: 0
+[144056:132628:1201/212140.480:INFO:CONSOLE:3815] "[ProtocolLaunch] handler constructed; wiring port events.", source: chrome-extension://ndcpkimcihhghdcddljkfmmjccdmcmof/background.rollup.js (3815)
+[144056:132628:1201/212140.532:ERROR:chrome\browser\task_manager\providers\fallback_task_provider.cc:126] Every renderer should have at least one task provided by a primary task provider. If a "Renderer" fallback task is shown, it is a bug. If you have repro steps, please file a new bug and tag it as a dependency of crbug.com/40528867.
+[144056:132628:1201/212140.596:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:238] Cache isn't initialized
+[144056:132628:1201/212140.698:WARNING:chrome\browser\edge_pinned_sites\pinned_sites_cache.cc:238] Cache isn't initialized
+[144056:123884:1201/212209.604:INFO:chrome\browser\extensions\extension_garbage_collector.cc:188] Garbage collection for extensions on file thread is complete.
