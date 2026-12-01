@@ -1,0 +1,92 @@
+# 小学生行动
+
+把小学语文和数学变成闯关战斗。答题推进关卡，答对的攒经验挣哈夫币，答错的自动留级到下一轮复习。
+
+家庭自用项目，先服务一个孩子的一个学期，不做公开运营。
+
+- 需求文档：[requirements/小学生行动-需求文档.md](requirements/小学生行动-需求文档.md)
+- 上游项目：[gityuanbao/liuxiaoyan-action](https://github.com/gityuanbao/liuxiaoyan-action)（《刘晓艳行动》v58）
+
+> **当前状态：骨架就位，内容改造进行中。**
+> 仓库里跑起来的仍然是上游的英语词书版本。语文、数学题包与界面文案的替换按需求文档的 M0–M5 推进。
+
+## 目录结构
+
+```
+.
+├── godot/                    Godot 4.5.1 工程（游戏主体）
+│   ├── project.godot         入口，F5 直接运行
+│   ├── scripts/              GDScript，delta_ui.gd 是主 UI 单体
+│   ├── scenes/               场景
+│   ├── data/books/           词书 → 将替换为语文/数学题包
+│   ├── bridge/               浏览器适配桥接（mjs）
+│   ├── legacy/               上游遗留 TS 包，web 构建时被 esbuild 引用
+│   ├── assets/               美术、音频、字体
+│   └── export_presets.cfg    Web 导出预设
+├── web/                      浏览器适配层与打包脚本（esbuild）
+├── docs/                     Web 导出产物 = GitHub Pages 发布目录
+├── requirements/             需求文档
+├── tools/                    题库转换、校验等脚本
+└── .github/workflows/        Pages 自动构建发布
+```
+
+## 本地运行
+
+### 跑 Godot 工程
+
+1. 安装 **Godot 4.5.1 标准版**（不需要 .NET 版）。
+2. 导入 `godot/project.godot`，等资源导入完成，按 **F5**。
+3. 需要指定 Node.js 路径时，设置环境变量 `WORD_GAME_NODE`。
+
+### 跑网页版
+
+仓库里 `docs/` 已经是可用的导出产物，直接起个静态服务即可：
+
+```bash
+python -m http.server 8000 --bind 127.0.0.1 --directory docs
+```
+
+然后打开 <http://127.0.0.1:8000/>。
+
+### 改浏览器适配层之后
+
+```bash
+cd web
+npm ci
+npm run build
+```
+
+这一步会把 `web/entry.mjs` 打包成 `docs/learning.js`，并刷新 `docs/index.html` 里的资源版本号。
+
+> 只有重新导出 Godot 工程（`docs/index.html`、`index.js`、`*.wasm`、`*.pck`）才需要装 Godot 和导出模板；只改 `web/` 不用。
+
+## 发布
+
+推送到 `main` 后，GitHub Actions 自动执行 `web/` 构建并把 `docs/` 发布到 Pages（见 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml)）。
+
+首次启用需要在仓库 **Settings → Pages → Source** 里选 **GitHub Actions**。
+
+## 改造范围
+
+完整清单在[需求文档](requirements/小学生行动-需求文档.md)，这里只列主线：
+
+| 阶段 | 内容 |
+| --- | --- |
+| M0 | 骨架落地、改名、Pages 跑通（已完成） |
+| M1 | 题包 Schema 与加载链路：`data/books/` → `data/packs/` |
+| M2 | 语文题包：拼音、识字、组词、阅读理解 |
+| M3 | 数学题包：口算生成器 + 应用题 |
+| M4 | 界面文案与题型组件改造 |
+| M5 | 错题复习、轻剧情、干员台词 |
+
+## 素材与版权
+
+本项目是《刘晓艳行动》的**非商业二次创作**，仅家庭自用。上游代码与美术素材的版权归 Git源宝团队，详见 [COPYRIGHT.md](COPYRIGHT.md)。
+
+三方素材来源：
+
+- [godot/ASSET_SOURCES.md](godot/ASSET_SOURCES.md) — 美术与音频出处
+- [godot/OPEN_SOURCE.md](godot/OPEN_SOURCE.md) — 开源依赖
+- [docs/licenses/](docs/licenses/) — 第三方许可原文
+
+计划引入的外部题库与其许可，记录在需求文档 §5.5 与附录 C。

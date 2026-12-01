@@ -1,0 +1,11 @@
+{
+  "name": "xiaoxuesheng-action-web-build",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3"
+  }
+}

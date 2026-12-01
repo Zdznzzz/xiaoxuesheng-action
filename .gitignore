@@ -1,0 +1,11 @@
+.godot/
+node_modules/
+*.tmp
+.DS_Store
+.env
+
+# 构建与下载临时文件
+*.tar.gz
+*.zip
+_extract/
+_clone/
