@@ -250,6 +250,45 @@ if (!existsSync(HTML)) {
   });
 }
 
+// ---------- 版本号格式边界 ----------
+// 历史版本号不一定是十六进制（如 ?v=OLD）：必须被新哈希替换，否则新版本写不进去。
+t('旧的非十六进制版本号也会被替换', () => {
+  const out = stampHtml('<script src="learning.js?v=OLD"></script>', {'learning.js': 'aaaa1111'});
+  assert.strictEqual(out, '<script src="learning.js?v=aaaa1111"></script>');
+});
+
+t('空版本号 ?v= 会被替换', () => {
+  const out = stampHtml('<script src="index.js?v="></script>', {'index.js': 'bbbb2222'});
+  assert.strictEqual(out, '<script src="index.js?v=bbbb2222"></script>');
+});
+
+t('子路径引用不被打戳（避免误伤）', () => {
+  const out = stampHtml('<script src="./learning.js"></script>', {'learning.js': 'aaaa1111'});
+  assert.strictEqual(out, '<script src="./learning.js"></script>');
+});
+
+t('外链脚本不被打戳', () => {
+  const out = stampHtml('<script src="https://cdn.example.com/lib.js"></script>', {'learning.js': 'aaaa1111'});
+  assert.strictEqual(out, '<script src="https://cdn.example.com/lib.js"></script>');
+});
+
+t('已打戳结果再打一次不变（幂等）', () => {
+  const once = stampHtml('<script src="learning.js"></script>', {'learning.js': 'aaaa1111'});
+  const twice = stampHtml(once, {'learning.js': 'aaaa1111'});
+  assert.strictEqual(once, twice);
+});
+
+t('未提供版本时不打戳', () => {
+  const out = stampHtml('<script src="learning.js"></script>', {});
+  assert.ok(!out.includes('?v='), '无版本却打了戳');
+});
+
+t('旧版 learningFile/engineFile 变量写法仍支持', () => {
+  const out = stampHtml("const learningFile='learning.js',engineFile='index.js';",
+    {'learning.js': 'aaaa1111', 'index.js': 'bbbb2222'});
+  assert.strictEqual(out, "const learningFile='learning.js?v=aaaa1111',engineFile='index.js?v=bbbb2222';");
+});
+
 // ---------------------------------------------------------------- 汇总
 console.log();
 if (fails.length) {

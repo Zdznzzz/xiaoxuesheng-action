@@ -16,7 +16,9 @@
 
 const ASSETS = ['learning.js', 'index.js'];
 const ASSET_SET = new Set(ASSETS);
-const VERSION_SUFFIX = /\?v=[0-9a-fA-F]*$/;
+// 版本号一律视为「问号后到末尾」：不假设它是十六进制，
+// 否则 ?v=OLD 这类历史值会残留，导致新哈希写不进去。
+const VERSION_SUFFIX = /\?v=[^&?#]*$/;
 
 /** 取 <script src> / 变量赋值里的资源引用（每次新建正则，避免 g 标志的 lastIndex 串扰）。 */
 const scriptSrcRe = () => /(<script\b[^>]*?\bsrc\s*=\s*)(["'])([^"']*)\2/gi;
