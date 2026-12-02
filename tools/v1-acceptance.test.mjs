@@ -214,6 +214,22 @@ try {
     assert.ok(Array.isArray(yw.units) && yw.units.length > 0);
   });
 
+  // ============================================================ 默认书
+  t('首次启动默认进入语文题包（不再是 cet4）', () => {
+    const s = newSession();
+    assert.strictEqual(s.bookSettings.selected, 'yw-g1-s1',
+      `默认书应为 yw-g1-s1，实际 ${s.bookSettings.selected}`);
+    assert.ok(s.units().length > 0, '默认书必须是带战区的题包');
+  });
+
+  t('用户手动切到英文词书后重启仍保留', () => {
+    const shared = path.join(dir, 'persist.json');
+    const a = new Session(shared);
+    a.selectBook('cet4');
+    const b = new Session(shared);
+    assert.strictEqual(b.bookSettings.selected, 'cet4', '用户选择被默认值覆盖');
+  });
+
   // ============================================================ 英文回归
   t('英文词书选择题仍正常出题', () => {
     const s = newSession();

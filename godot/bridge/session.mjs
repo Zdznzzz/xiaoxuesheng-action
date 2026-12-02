@@ -31,7 +31,10 @@ export class Session {
     }else this.customBook=getCustomBook(this.profile);
     attachCustomBook(this.profile,this.customBook);
     const available=id=>BOOKS.some(b=>b.id===id)||(id===CUSTOM_BOOK_ID&&hasCustomBook(this.profile));
-    this.bookSettings={selected:'cet4',recall:false,unit:null};
+    // 默认书：优先本项目的语文题包（小学生行动的主线内容），
+    // 没有题包时才退回引擎原有的 cet4，保证纯英语环境下仍可用。
+    const preferred=['yw-g1-s1','sx-g1-s1'].find(id=>available(id))??'cet4';
+    this.bookSettings={selected:preferred,recall:false,unit:null};
     if(savePath&&existsSync(savePath+'.books.json')){
       const stored=JSON.parse(readFileSync(savePath+'.books.json','utf8'));
       if(available(stored.selected))this.bookSettings={selected:stored.selected,recall:!!stored.recall,unit:stored.unit??null};

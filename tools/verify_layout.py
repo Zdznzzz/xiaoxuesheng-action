@@ -279,6 +279,33 @@ def run(cmd: list[str], cwd: Path) -> tuple[int, str]:
         return 124, "timeout"
 
 
+def check_no_bom() -> None:
+    """被跟踪的文本文件不得带 UTF-8 BOM。
+
+    BOM 会让 Godot 的 export_presets.cfg 解析失败（[preset.0] 变成非法键），
+    也会让 GitHub Actions 的 YAML 解析异常。这类问题由 PowerShell 的
+    Set-Content -Encoding utf8 引入过，必须长期设防。
+    """
+    code, out = run(["git", "ls-files"], cwd=REPO)
+    if code != 0:
+        check("git ls-files 可执行（BOM 检查）", False, "git 调用失败")
+        return
+    pattern = re.compile(r"\.(cfg|gd|mjs|js|json|md|py|bat|html|ya?ml|ts)$", re.I)
+    bad = []
+    for f in out.splitlines():
+        f = f.strip()
+        if not f or not pattern.search(f):
+            continue
+        path = REPO / f
+        try:
+            head = path.read_bytes()[:3]
+        except OSError:
+            continue
+        if head == b"\xef\xbb\xbf":
+            bad.append(f)
+    check("没有带 BOM 的被跟踪文件", not bad, f"{len(bad)} 个：{bad[:5]}")
+
+
 def check_no_leaks() -> None:
     # 一次调用拿全：被跟踪但同时命中忽略规则的文件
     code, out = git("ls-files", "-ci", "--exclude-standard")
@@ -307,6 +334,7 @@ def main() -> int:
     check_toolchain()
     check_packs()
     check_node_suite()
+    check_no_bom()
     check_no_leaks()
 
     if args.verbose:

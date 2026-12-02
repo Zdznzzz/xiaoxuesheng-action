@@ -99,7 +99,13 @@ var battle_controls_stamp:Array=[]
 
 func _ready() -> void:
 	if OS.has_feature("web"):
-		artwork_api=JavaScriptBridge.get_interface("WordOperatorArt")
+		# 只有网页端真的注册了 WordOperatorArt 才取接口：
+		# get_interface 对不存在的名字会打印 ERROR 并返回 null，
+		# 而本项目用本地贴图即可，不需要远端干员美术。
+		# eval 返回的是 bool 或 null，用字符串比较不可靠，改为直接判断真值
+		var has_art=JavaScriptBridge.eval("typeof window.WordOperatorArt !== 'undefined'")
+		if has_art is bool and has_art:
+			artwork_api=JavaScriptBridge.get_interface("WordOperatorArt")
 		if artwork_api:
 			artwork_callback=JavaScriptBridge.create_callback(_receive_operator_art)
 	mobile_ui.sync(self)
