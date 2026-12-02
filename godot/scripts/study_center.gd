@@ -1,5 +1,14 @@
 class_name StudyCenter
 extends RefCounted
+
+## 当前选中的是不是题包（语文/数学）。题包题型自带输入方式，
+## 不走英文词书的 spelling/choose_meaning/choose_word 三枚举。
+static func is_pack_book(h) -> bool:
+	for book in h.data.get("books",[]):
+		if book.id==h.data.get("bookSettings",{}).get("selected",""):
+			var u=book.get("units",[])
+			return u is Array and u.size()>0
+	return false
 const T=preload("res://scripts/design_tokens.gd")
 const C=preload("res://scripts/currency_ui.gd")
 const SOURCES=[["new","新词"],["due","到期复习"],["wrong","错词"],["saved","收藏"],["all","全部"]]
@@ -22,9 +31,15 @@ static func build(h) -> void:
 	option(h,"自主练习",Rect2(240,206,196,42),func():h.bridge.request("study_settings",{"planMode":"custom"}),not daily(h),false,17).name="CustomPlan"
 	option(h,"复习排期",Rect2(1092,80,156,36),func():h.go("memory"),false,false,15)
 	option(h,"排行榜",Rect2(972,80,112,36),h.open_rank_board,false,false,15).name="OpenRankBoard"
-	for i in 3:
-		var mode=h.ChoiceUI.MODES[i]
-		option(h,["拼写单词","看词选义","看义选词"][i],Rect2(460+i*126,206,116,42),func():h.bridge.request("study_settings",{"answerMode":mode}),s.get("answerMode","spelling")==mode,false,15).name="AnswerMode_"+mode
+	# 题包（语文/数学）用固定输入方式，不需要英文词书的三种答题模式；
+	# 此时改为展示题型说明，避免出现对题包无意义的拼写/选义选项。
+	var pack_modes:=is_pack_book(h)
+	if pack_modes:
+		option(h,"点选 / 数字键盘 / 拖拽",Rect2(460,206,372,42),func():pass,true,false,15).name="AnswerMode_pack"
+	else:
+		for i in 3:
+			var mode=h.ChoiceUI.MODES[i]
+			option(h,["拼写单词","看词选义","看义选词"][i],Rect2(460+i*126,206,116,42),func():h.bridge.request("study_settings",{"answerMode":mode}),s.get("answerMode","spelling")==mode,false,15).name="AnswerMode_"+mode
 	if not daily(h):
 		for i in SOURCES.size():
 			var id=SOURCES[i][0]

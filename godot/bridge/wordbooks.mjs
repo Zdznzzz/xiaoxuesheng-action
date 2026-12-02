@@ -87,6 +87,13 @@ export function bookCatalog(profile,study=null){
     return {...book,basicCount:rows.filter(w=>matchesDifficulty(w,'basic')).length,seen:rows.filter(seen).length,
       mastered:rows.filter(w=>(cards[w.id]?.stability??0)>=21||(profile.words[w.id]?.streak??0)>=3).length,
       due:rows.filter(w=>seen(w)&&new Date(cards[w.id]?.due??profile.words[w.id]?.due??0)<=now).length,
-      preview:bookPool(book.id,profile,6).map(w=>({word:w.word,meaning:w.meaning,phonetic:w.phonetic}))};
+      preview:bookPool(book.id,profile,6).map(w=>({word:w.word,meaning:w.meaning,phonetic:w.phonetic})),
+      // 题包战区的已学进度（英文词书无 units，返回空数组）
+      units:(book.units??[]).map(u=>{
+        const unitRows=rows.filter(w=>w.unit===u.id);
+        return {id:u.id,name:u.name,codename:u.codename??'',count:unitRows.length,
+          seen:unitRows.filter(seen).length,
+          mastered:unitRows.filter(w=>(cards[w.id]?.stability??0)>=21||(profile.words[w.id]?.streak??0)>=3).length};
+      })};
   });
 }

@@ -66,7 +66,14 @@ export class Session {
     const {mobileAnswerMode,answerMode}=this.study.data.settings;
     return isChoice(mobileAnswerMode)?mobileAnswerMode:answerMode==='choose_word'?'choose_word':'choose_meaning';
   }
-  get choiceMode(){return (this.stage?.bookMode||this.stage?.touchChoices)&&isChoice(this.stage.answerMode);}
+  get choiceMode(){
+    // 1) 题包题目：calc/drag 自带输入方式，choice/compare 走选择题
+    //    只要当前词来自题包（有 questionType），就必须进入答题 UI，
+    //    否则题目根本不会显示。
+    if(this.word?.questionType)return true;
+    // 2) 原引擎：英文词书按三枚举判定
+    return (this.stage?.bookMode||this.stage?.touchChoices)&&isChoice(this.stage.answerMode);
+  }
   choice(){
     if(!this.choiceMode||this.chanting||!this.word)return null;
     const token=this.id+':'+this.index;
@@ -83,7 +90,12 @@ export class Session {
       }
       const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
       const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'cet4':active;
-      this.choiceQuestion=createChoice(this.word,book,this.stage.answerMode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
+      // 题包的 choice/compare 题：题干在 word，正确项是 answer 指向的选项，
+      // 语义等同 choose_meaning（看题干选答案），不受英文词库的 answerMode 影响。
+      const mode=this.word.questionType&&isChoice(this.stage.answerMode)
+        ?this.stage.answerMode
+        :this.word.questionType?'choose_meaning':this.stage.answerMode;
+      this.choiceQuestion=createChoice(this.word,book,mode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
     }
     return this.choiceQuestion;
   }

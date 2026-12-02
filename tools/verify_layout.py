@@ -189,7 +189,8 @@ def check_packs() -> None:
 
     for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs",
                    "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs",
-                   "numkey.test.mjs", "drag.test.mjs", "units.test.mjs"):
+                   "numkey.test.mjs", "drag.test.mjs", "units.test.mjs",
+                   "v1-acceptance.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
     # 原词书不能被误删（引擎仍依赖）
@@ -236,6 +237,7 @@ def check_node_suite() -> None:
         ("tools/numkey.test.mjs", "数字键盘题"),
         ("tools/drag.test.mjs", "拖拽题"),
         ("tools/units.test.mjs", "战区推进"),
+        ("tools/v1-acceptance.test.mjs", "v1 验收"),
     ):
         code, out = run([node, script], cwd=REPO)
         check(f"{label}通过", code == 0, out.strip().splitlines()[-1] if out.strip() else f"exit {code}")

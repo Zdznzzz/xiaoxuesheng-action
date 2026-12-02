@@ -29,6 +29,14 @@ static func units_of(h,book_id) -> Array:
 			return u if u is Array else []
 	return []
 
+## 战区列表，附带 seen/count 进度（来自 bridge 的 bookCatalog）
+static func units_with_progress(h,book_id) -> Array:
+	for book in h.data.books:
+		if book.id==book_id:
+			var u=book.get("units",[])
+			return u if u is Array else []
+	return []
+
 ## 提交战区给 bridge
 static func pick_unit(h,unit_id) -> void:
 	h.book_draft["unit"]=unit_id
@@ -63,7 +71,7 @@ static func build(h) -> void:
 		var b=h.button("%d 词" % amount,Rect2(452+i*100,529,90,42),func():choose(h,"goal",amount),h.book_draft.goal==amount)
 		b.name="Goal_"+str(amount);b.add_theme_font_size_override("font_size",17)
 	# 战区选择（仅题包有 units）
-	var units:=units_of(h,h.book_draft.id)
+	var units:=units_with_progress(h,h.book_draft.id)
 	if units.size()>0:
 		for i in units.size():
 			var u:Dictionary=units[i]
@@ -105,8 +113,16 @@ static func draw(h) -> void:
 		for u in units2:
 			if str(u.id)==cur:
 				cur_name=str(u.name);cur_code=str(u.get("codename",""));break
+		# 每个战区按钮下方显示 已学/总数
+		for i in units2.size():
+			var uu:Dictionary=units2[i]
+			var seen_n=int(uu.get("seen",0))
+			var total_n=int(uu.get("count",0))
+			var bx:=48+i*240
+			h.text_at("%d/%d" % [seen_n,total_n],bx,380,12,T.MUTED,60)
+			h.bar(Rect2(bx+58,384,170,3),seen_n,total_n,T.GREEN)
 		if cur_code!="":
-			h.text_at(cur_code,48,392,13,T.GREEN,1200)
+			h.text_at(cur_code,48,398,13,T.GREEN,1200)
 	h.text_at("词汇难度",48,452,18,T.TEXT)
 	h.text_at("基础词按常用词频前 2000 名筛选",804,452,13,T.MUTED)
 	h.panel(Rect2(32,485,1216,117),T.SURFACE)
