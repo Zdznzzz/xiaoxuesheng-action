@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFileSync,writeFileSync,mkdirSync,existsSync,readdirSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {stampHtml,assetRefs,STAMPED_ASSETS} from './stamp-html.mjs';
 const here=path.dirname(fileURLToPath(import.meta.url));
 const game=path.resolve(here,'../godot');
 mkdirSync(path.join(here,'../dist'),{recursive:true});
@@ -49,11 +50,21 @@ await esbuild.build({entryPoints:[path.join(here,'entry.mjs')],bundle:true,forma
  }}]});
 const out=path.resolve(here,'../dist');
 const htmlFile=path.join(out,'index.html');
-if(existsSync(htmlFile)&&existsSync(path.join(out,'index.js'))){
+// Godot 4.5.1 的 Web 导出写的是
+//   <script src="learning.js"></script><script src="index.js"></script>
+// 不再有 learningFile='learning.js?v=...' 变量。旧的整段正则匹配不到新格式，
+// 导致版本号永远刷不进去（v1 遗留问题 #2）。现在交给 stamp-html.mjs 处理，
+// 它同时兼容新旧两种写法，并且幂等：内容没变时不动文件（保留 mtime，Pages 不会无谓重传）。
+if(existsSync(htmlFile)&&existsSync(path.join(out,'index.js'))&&existsSync(path.join(out,'learning.js'))){
   const html=readFileSync(htmlFile,'utf8');
-  const versioned=name=>`${name}?v=${createHash('sha256').update(readFileSync(path.join(out,name))).digest('hex').slice(0,16)}`;
-  const updated=html.replace(/const learningFile='learning\.js(?:\?v=[a-f0-9]+)?',engineFile='index\.js(?:\?v=[a-f0-9]+)?';/,
-    () => `const learningFile='${versioned('learning.js')}',engineFile='${versioned('index.js')}';`);
+  const versions=Object.fromEntries(STAMPED_ASSETS.map(name=>
+    [name,createHash('sha256').update(readFileSync(path.join(out,name))).digest('hex').slice(0,16)]));
+  const present=assetRefs(html);
+  const updated=stampHtml(html,versions);
   if(updated!==html)writeFileSync(htmlFile,updated);
+  const missing=STAMPED_ASSETS.filter(name=>!present.includes(name));
+  const changed=updated!==html;
+  console.log(`index.html 资源版本号：${STAMPED_ASSETS.map(n=>`${n}?v=${versions[n]}${present.includes(n)?'':'(未在 HTML 中出现)'}`).join('，')}；${changed?'已更新 index.html':'内容未变，未改写文件'}`);
+  if(missing.length)console.log(`警告：index.html 里没找到 ${missing.join('、')} 的引用，哈希无从应用（检查 Godot 导出格式）。`);
 }
 console.log('GitHub browser bundle built from latest Godot gameplay source.');

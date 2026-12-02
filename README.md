@@ -82,6 +82,8 @@ python tools/verify_layout.py   # 仓库布局/忽略规则/启动脚本自检
 
 它会自己起一个服务，逐条验证首页、`learning.js`、`index.js`、引擎包的 HTTP 状态码与 MIME，再确认端口能正常释放。退出码 0 才算过。
 
+`verify_layout.py` 除布局外还会依次跑 `tools/` 下的 Node 回归套件（构建、题包、数字键盘、拖拽、战区、资源版本号、v1 验收），任何一项非零都会让整条闸门失败。
+
 ### 跑 Godot 工程
 
 1. 安装 **Godot 4.5.1 标准版**（不需要 .NET 版）。
@@ -96,7 +98,13 @@ npm ci
 npm run build
 ```
 
-这一步会把 `web/entry.mjs` 打包成 `dist/learning.js`，并刷新 `dist/index.html` 里的资源版本号。
+这一步会把 `web/entry.mjs` 打包成 `dist/learning.js`，并刷新 `dist/index.html` 里的资源版本号：
+
+```html
+<script src="learning.js?v=f685c4cfe21c435b"></script><script src="index.js?v=8a7c7d57f7da69bb"></script>
+```
+
+版本号是产物内容的 sha256 前 16 位（`web/stamp-html.mjs` 负责写入）。构建脚本同时认 Godot 4.5.1 的 `<script src>` 写法和旧版的 `learningFile='learning.js?v=...'` 变量写法；内容没变时不会改写 `index.html`（mtime 不动，Pages 不会无谓重传）。回归测试：`node tools/version-stamp.test.mjs`。
 
 > 只有重新导出 Godot 工程（`dist/index.html`、`index.js`、`*.wasm`、`*.pck`）才需要装 Godot 和导出模板；只改 `web/` 不用。
 

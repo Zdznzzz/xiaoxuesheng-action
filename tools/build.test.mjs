@@ -11,9 +11,12 @@
 
 import assert from 'node:assert';
 import {readFileSync, existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
 import {execFileSync} from 'node:child_process';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+
+import {stampHtml} from '../web/stamp-html.mjs';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BUNDLE = path.join(REPO, 'dist', 'learning.js');
@@ -98,6 +101,48 @@ t('产物仍含英语词书（未被题包挤掉）', () => {
   for (const id of ['cet4', 'cet6', 'zk', 'gk', 'ky']) {
     assert.ok(bundle.includes(id), `产物缺英语词书 ${id}`);
   }
+});
+
+// ---------- dist/index.html：引用必须带内容哈希版本号（v1 遗留问题 #2） ----------
+// Godot 4.5.1 的导出是 <script src="learning.js"></script><script src="index.js"></script>，
+// 旧 build.mjs 只认 learningFile='learning.js?v=...' 变量，导致版本号永远刷不进去。
+const HTML = path.join(REPO, 'dist', 'index.html');
+const html = existsSync(HTML) ? readFileSync(HTML, 'utf8') : '';
+const sha16 = file => createHash('sha256').update(readFileSync(file)).digest('hex').slice(0, 16);
+
+t('dist/index.html 存在', () => {
+  assert.ok(html.length > 0, '缺少 dist/index.html，先跑 web 构建');
+});
+
+t('index.html 对 learning.js 的引用带 16 位哈希版本号', () => {
+  const m = html.match(/<script[^>]*\bsrc="learning\.js\?v=([0-9a-f]{16})"/);
+  assert.ok(m, 'learning.js 没有 ?v=<16 位 sha256 前缀>');
+  assert.strictEqual(m[1], sha16(BUNDLE), 'learning.js 版本号与产物内容哈希不一致');
+});
+
+t('index.html 对 index.js 的引用带 16 位哈希版本号', () => {
+  const engine = path.join(REPO, 'dist', 'index.js');
+  const m = html.match(/<script[^>]*\bsrc="index\.js\?v=([0-9a-f]{16})"/);
+  assert.ok(m, 'index.js 没有 ?v=<16 位 sha256 前缀>');
+  assert.strictEqual(m[1], sha16(engine), 'index.js 版本号与产物内容哈希不一致');
+});
+
+t('index.html 不残留无版本号的 learning.js / index.js 引用', () => {
+  assert.ok(!/<script[^>]*\bsrc="learning\.js"/.test(html), '仍有未打版本号的 learning.js');
+  assert.ok(!/<script[^>]*\bsrc="index\.js"/.test(html), '仍有未打版本号的 index.js');
+});
+
+t('构建脚本能修好历史无版本号的 HTML', () => {
+  const legacy = html.replace(/\?v=[0-9a-f]{16}/g, '');
+  const fixed = stampHtml(legacy, {'learning.js': sha16(BUNDLE), 'index.js': sha16(path.join(REPO, 'dist', 'index.js'))});
+  assert.notStrictEqual(fixed, legacy, '旧格式 HTML 未被修复');
+  assert.ok(fixed.includes(`src="learning.js?v=${sha16(BUNDLE)}"`), 'learning.js 未被修复');
+});
+
+t('重复构建不改写 index.html', () => {
+  const before = readFileSync(HTML);
+  execFileSync(process.execPath, [path.join(REPO, 'web', 'build.mjs')], {cwd: path.join(REPO, 'web'), stdio: 'pipe'});
+  assert.ok(before.equals(readFileSync(HTML)), '内容未变时 index.html 被重复改写');
 });
 
 // ---------- 汇总 ----------

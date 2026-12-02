@@ -190,7 +190,7 @@ def check_packs() -> None:
     for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs",
                    "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs",
                    "numkey.test.mjs", "drag.test.mjs", "units.test.mjs",
-                   "v1-acceptance.test.mjs"):
+                   "version-stamp.test.mjs", "v1-acceptance.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
     # 原词书不能被误删（引擎仍依赖）
@@ -234,6 +234,7 @@ def check_node_suite() -> None:
         ("tools/packs-bridge.test.mjs", "桥接层自测"),
         ("tools/wordbooks.test.mjs", "引擎接线回归"),
         ("tools/build.test.mjs", "构建回归"),
+        ("tools/version-stamp.test.mjs", "资源版本号"),
         ("tools/numkey.test.mjs", "数字键盘题"),
         ("tools/drag.test.mjs", "拖拽题"),
         ("tools/units.test.mjs", "战区推进"),
