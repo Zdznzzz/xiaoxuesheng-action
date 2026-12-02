@@ -2,7 +2,7 @@ class_name StudyCenter
 extends RefCounted
 
 ## 当前选中的是不是题包（语文/数学）。题包题型自带输入方式，
-## 不走英文词书的 spelling/choose_meaning/choose_word 三枚举。
+## 不走英文题包的 spelling/choose_meaning/choose_word 三枚举。
 static func is_pack_book(h) -> bool:
 	for book in h.data.get("books",[]):
 		if book.id==h.data.get("bookSettings",{}).get("selected",""):
@@ -26,12 +26,12 @@ static func build(h) -> void:
 	var s:Dictionary=h.data.study.settings
 	var study:Dictionary=h.data.study
 	var today:Dictionary=study.today
-	option(h,"选择词书 / 修改计划",Rect2(608,142,212,38),func():h.BookLibrary.open(h),false,false,16).name="OpenBookLibrary"
+	option(h,"选择题包 / 修改计划",Rect2(608,142,212,38),func():h.BookLibrary.open(h),false,false,16).name="OpenBookLibrary"
 	option(h,"今日计划",Rect2(32,206,196,42),func():h.bridge.request("study_settings",{"planMode":"daily"}),daily(h),false,17).name="DailyPlan"
 	option(h,"自主练习",Rect2(240,206,196,42),func():h.bridge.request("study_settings",{"planMode":"custom"}),not daily(h),false,17).name="CustomPlan"
 	option(h,"复习排期",Rect2(1092,80,156,36),func():h.go("memory"),false,false,15)
 	option(h,"排行榜",Rect2(972,80,112,36),h.open_rank_board,false,false,15).name="OpenRankBoard"
-	# 题包（语文/数学）用固定输入方式，不需要英文词书的三种答题模式；
+	# 题包（语文/数学）用固定输入方式，不需要英文题包的三种答题模式；
 	# 此时改为展示题型说明，避免出现对题包无意义的拼写/选义选项。
 	var pack_modes:=is_pack_book(h)
 	if pack_modes:
@@ -39,7 +39,7 @@ static func build(h) -> void:
 	else:
 		for i in 3:
 			var mode=h.ChoiceUI.MODES[i]
-			option(h,["拼写单词","看词选义","看义选词"][i],Rect2(460+i*126,206,116,42),func():h.bridge.request("study_settings",{"answerMode":mode}),s.get("answerMode","spelling")==mode,false,15).name="AnswerMode_"+mode
+			option(h,["拼写","看题干选答案","看答案选题干"][i],Rect2(460+i*126,206,116,42),func():h.bridge.request("study_settings",{"answerMode":mode}),s.get("answerMode","spelling")==mode,false,15).name="AnswerMode_"+mode
 	if not daily(h):
 		for i in SOURCES.size():
 			var id=SOURCES[i][0]
@@ -107,7 +107,7 @@ static func draw(h) -> void:
 		var retry=next.action=="retry"
 		var continuing=active(h)
 		h.text_at("当前行动尚未结束" if continuing else "先巩固本轮薄弱词" if retry else plan.title,48,298,24,T.TEXT)
-		h.text_at("继续完成本轮，再结算与打卡。词书和词量调整留到下一轮。" if continuing else "上一轮还有未独立回忆的词，先完成复测。" if retry else plan.detail,48,325,13,T.MUTED,764)
+		h.text_at("继续完成本轮，再结算与打卡。题包和题量调整留到下一轮。" if continuing else "上一轮还有未独立回忆的题，先完成复测。" if retry else plan.detail,48,325,13,T.MUTED,764)
 		h.text_at("本书到期 %d 词" % plan.due,48,356,14,T.GREEN if plan.due>0 else T.MUTED)
 		h.text_at("今日距目标 %d 词" % plan.remaining,304,356,14,T.MUTED)
 		h.text_at("本书未学 %d 词" % plan.newAvailable,560,356,14,T.MUTED)
@@ -116,7 +116,7 @@ static func draw(h) -> void:
 			h.text_at(next.context,48,408,20,T.GREEN,764)
 			if h.data.get("learningMission") is Dictionary:
 				h.text_at(h.data.learningMission.phase+" / "+h.data.learningMission.objective,48,447,14,T.TEXT,764)
-			h.text_at("点击右下角“继续当前行动”，回到原来的单词和输入内容。",48,490,14,T.MUTED,764)
+			h.text_at("点击右下角“继续当前行动”，回到原来的题目和输入内容。",48,490,14,T.MUTED,764)
 		elif retry:
 			h.text_at("本轮薄弱词 / %d 词 · 中文默写" % h.data.learningMission.needsReview,48,397,14,T.GREEN)
 			word_rows(h,h.data.learningMission.weakWords,true,426,3)
@@ -138,7 +138,7 @@ static func draw(h) -> void:
 	h.text_at("出战 / "+op.name+" · "+op.role,530,568,15,T.TEXT)
 	h.text_at("战技 / "+op.skill,530,589,12,T.MUTED)
 	h.text_at("今日总目标",888,171,20,T.TEXT)
-	h.text_at("所有词书合计 / 不同单词",888,198,12,T.MUTED)
+	h.text_at("所有题包合计 / 不同题目",888,198,12,T.MUTED)
 	h.text_at("%02d / %02d" % [today.count,today.goal],888,246,36,T.TEXT,-1,true)
 	h.bar(Rect2(888,260,336,6),today.count,today.goal,T.GREEN)
 	h.text_at("连续 %d 天 · 累计 %d 天" % [today.streak,today.totalDays],888,290,16,T.GREEN)

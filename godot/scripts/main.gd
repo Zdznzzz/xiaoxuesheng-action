@@ -17,13 +17,13 @@ var font: Font
 var display_font: Font
 var mono: Font
 var textures: Dictionary = {}
-var mentor_text = "出击之前先记住：拼写要准，命要保住。别把字母落在基地。"
+var mentor_text = "出击之前先记住：看清题干，稳住手。答案选对就开火。"
 var mentor_visible = 0.0
 var tick_clock = 0.0
 var fx_time = 0.0
 var fx_kind = ""
 var damage = 0
-var feedback = "拼写蓄能，回车释放。连续 4 次命中触发爆发。"
+var feedback = "答对蓄能，连续 4 次命中触发爆发。"
 var audio: AudioStreamPlayer
 var paused_by_focus = false
 var slow_motion = false
@@ -112,9 +112,9 @@ func _on_update(value: Dictionary, action: String) -> void:
 	if action in ["start", "start_book", "study_start","daily_start", "review_start", "retry_study", "boss_start"]:
 		page = "battle"
 		error_text = ""
-		feedback = "拼写蓄能，回车释放。连续 4 次命中触发爆发。"
+		feedback = "答对蓄能，连续 4 次命中触发爆发。"
 		tick_clock = 0
-		say("字母写完整再动手。你是在背单词，不是在给它发摩斯电码。")
+		say("看清题干再动手。想一想，再选答案。")
 	if action == "submit" and not previous.is_empty():
 		if s.get("hits", 0) > previous.get("hits", 0):
 			fx_kind = "hit"
@@ -137,7 +137,7 @@ func _on_update(value: Dictionary, action: String) -> void:
 		audio.stop()
 		page = "result"
 		result_time = 0
-		say("打得不错。别得意，能在明天默写出来，才算真本事。" if s.outcome == "victory" else "回来就练。输给单词不丢人，假装自己会了才丢人。")
+		say("打得不错。别得意，明天还能答对，才算真本事。" if s.outcome == "victory" else "回来就练。答错不丢人，假装自己会了才丢人。")
 	if action == "tick" and old_chanting and not data.get("chanting", false) and is_instance_valid(field): field.text = saved_draft
 	var controls_only=old_page=="battle" and page=="battle" and action in ["tick","submit","prepare","tactic"]
 	if (action != "tick" and not controls_only) or page=="result" or (old_index != int(data.get("index", 0)) and not controls_only) or old_chanting != data.get("chanting", false):
@@ -262,7 +262,7 @@ func rebuild() -> void:
 			button("追击  ·  30 能量", Rect2(48, 505, 208, 56), func(): bridge.request("prepare", {"spell": "surge"})).name = "Surge"
 			button("守护  ·  20 能量", Rect2(272, 505, 208, 56), func(): bridge.request("prepare", {"spell": "ward"})).name = "Ward"
 			button("战技  ·  每场一次", Rect2(496, 505, 208, 56), func(): bridge.request("tactic")).name = "Tactic"
-			button("返回拼写" if data.get("chanting", false) else "大招  ·  100 能量", Rect2(720, 505, 208, 56), func():
+			button("返回答题" if data.get("chanting", false) else "大招  ·  100 能量", Rect2(720, 505, 208, 56), func():
 				if not data.get("chanting", false): saved_draft = field.text; field.text = ""
 				else: field.text = saved_draft
 				bridge.request("chant")).name = "Chant"
@@ -394,7 +394,7 @@ func _draw() -> void:
 	if page == "home":
 		text_at("小学生行动", 32, 41, T.FONT_LABEL)
 		text_at("战术学习终端", 160, 39, T.FONT_SMALL, T.MUTED)
-	else: text_at("小学生行动  /  " + {"map":"远征航路","battle":"拼写交战","collection":"词汇仓库","spirits":"出战搭配","arsenal":"补给整备","result":"战后报告"}.get(page,""),148,39,T.FONT_BODY)
+	else: text_at("小学生行动  /  " + {"map":"远征航路","battle":"答题交战","collection":"题包仓库","spirits":"出战搭配","arsenal":"补给整备","result":"战后报告"}.get(page,""),148,39,T.FONT_BODY)
 	text_at("本地已连接" if bridge and bridge.ready_to_play else "正在连接…", 875, 38, T.FONT_SMALL, T.GREEN if bridge and bridge.ready_to_play else T.ORANGE)
 	for i in 4: draw_rect(Rect2(1165+i*6,35-i*4,3,6+i*4),T.GREEN)
 	draw_rect(Rect2(1204,23,30,16),T.MUTED,false,1)
@@ -479,7 +479,7 @@ func draw_map() -> void:
 	text_at(Look.region(chosen) + (" / 首领" if chosen.get("boss", false) else " / 遭遇"),980,253,T.FONT_SMALL,T.MUTED)
 	draw_map_preview(chosen)
 	text_at("目标生命 %d" % int(chosen.hp),980,400,T.FONT_BODY)
-	var lesson = {"vocabulary":"中文默写" if chosen.get("recall",false) else "单词跟打","listening":"听音拼写","sentence":"完整句子"}.get(chosen.lesson,"")
+	var lesson = {"vocabulary":"独立作答" if chosen.get("recall",false) else "跟做练习","listening":"听音作答","sentence":"完整句子"}.get(chosen.lesson,"")
 	text_at(lesson + "  /  首通 +%d 哈弗币" % int(chosen.reward),980,432,T.FONT_SMALL,T.MUTED)
 	if chosen.get("seal",false): text_at("最终防线：需要短语大招",980,455,T.FONT_SMALL,T.ORANGE)
 
@@ -506,7 +506,7 @@ func draw_battle() -> void:
 	bar(Rect2(694,182,232,10),s.botHp,s.enemyMaxHp,T.RED)
 	text_at("HP %d / %d" % [s.botHp,s.enemyMaxHp],694,214,T.FONT_SMALL,T.MUTED,-1,true)
 	panel(Rect2(290,226,638 if data.get("chanting",false) else 418,178),T.DEEP,T.ORANGE if data.get("chanting",false) else T.EDGE)
-	text_at("短语大招" if data.get("chanting",false) else "听写任务" if data.stage.lesson=="listening" else "拼写任务",310,254,T.FONT_SMALL,T.ORANGE)
+	text_at("短语大招" if data.get("chanting",false) else "听音任务" if data.stage.lesson=="listening" else "答题任务",310,254,T.FONT_SMALL,T.ORANGE)
 	var prompt = str(data.get("prompt",""))
 	if prompt.length()<20: text_at(prompt,310,305,T.FONT_WORD,T.TEXT,378,true)
 	else: wrapped(prompt,Rect2(310,284,598 if data.get("chanting",false) else 378,110 if data.get("chanting",false) else 63),T.FONT_BODY,T.TEXT)
@@ -520,7 +520,7 @@ func draw_battle() -> void:
 	text_at(feedback,48,583,T.FONT_SMALL,T.RED if fx_kind=="miss" and fx_time>0 else T.MUTED,880)
 	panel(Rect2(960,136,288,440),T.PANEL)
 	text_at("本局词袋",980,173,T.FONT_LABEL)
-	text_at("记录本局拼写 · 无容量限制",980,202,T.FONT_SMALL,T.MUTED)
+	text_at("记录本局作答 · 无容量限制",980,202,T.FONT_SMALL,T.MUTED)
 	var attempts: Array = data.get("attempts",[])
 	var recent: Array = []
 	for item in attempts:
@@ -602,7 +602,7 @@ func draw_result() -> void:
 	text_at("行动报告 / " + Look.region(data.get("stage",{})),280,134,T.FONT_SMALL,T.MUTED)
 	var book_mode=data.get("stage",{}).get("bookMode",false)
 	text_at("训练完成" if won and book_mode else "远征胜利" if won else "本次落败",468,221,T.FONT_HERO,color)
-	text_at("词书学习进度与成长已保存。" if won and book_mode else "战斗结果已保存，航路与成长已同步。" if won else "本次学习仍会记录。调整搭配，再来一次。",405,265,T.FONT_BODY,T.MUTED)
+	text_at("题包学习进度与成长已保存。" if won and book_mode else "战斗结果已保存，航路与成长已同步。" if won else "本次学习仍会记录。调整搭配，再来一次。",405,265,T.FONT_BODY,T.MUTED)
 	var total = int(s.get("hits",0))+int(s.get("mistakes",0))
 	var distinct: Array = []
 	for a in data.get("attempts",[]):
@@ -610,7 +610,7 @@ func draw_result() -> void:
 	var metrics = [str(distinct.size()),str(roundi(float(s.get("hits",0))/maxi(1,total)*100))+"%",str(int(data.get("peak",0))),"+"+str(int(data.get("result",{}).get("xp",0)))]
 	for i in 4:
 		text_at(metrics[i],316+i*178,370,T.FONT_WORD,T.TEXT,-1,true)
-		text_at(["本局单词","正确率","最高连击","学习经验"][i],316+i*178,408,T.FONT_BODY,T.MUTED)
+		text_at(["本局题目","正确率","最高连击","学习经验"][i],316+i*178,408,T.FONT_BODY,T.MUTED)
 	text_at("命中 %d 次  /  总伤害 %d  /  短语大招 %d 次" % [s.hits,s.dealt,s.ultimateUses],408,464,T.FONT_BODY,T.MUTED)
 	if won and result_time<3 and not slow_motion:
 		var y = 520-result_time*120

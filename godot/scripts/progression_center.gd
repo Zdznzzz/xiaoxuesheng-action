@@ -21,7 +21,7 @@ static func draw(h) -> void:
 	var p:Dictionary=h.data.progression
 	var wallet:Dictionary=h.data.recruitment
 	h.text_at("成长与钱包",32,115,30,T.TEXT)
-	h.text_at("学会单词，让每一次出击更有底气。",244,111,14,T.MUTED)
+	h.text_at("学会一道题，让每一次出击更有底气。",244,111,14,T.MUTED)
 	h.panel(Rect2(32,142,358,466),T.SURFACE)
 	h.text_at("学习等级 / "+p.title,56,176,15,T.GREEN)
 	h.text_at("Lv.%02d" % p.level,52,239,54,T.TEXT,-1,true)
@@ -60,7 +60,7 @@ static func draw(h) -> void:
 	h.text_at("%d / %d" % [h.ledger_page+1,maxi(1,ceili(p.ledger.size()/float(ROWS)))],1161,480,12,T.MUTED)
 	h.draw_line(Vector2(412,497),Vector2(1248,497),T.EDGE)
 	if p.ledger.is_empty():
-		h.text_at("暂无新收支，独立回忆一个单词即可记录第一笔奖励。",428,547,15,T.MUTED)
+		h.text_at("暂无新收支，独立答对一道题即可记录第一笔奖励。",428,547,15,T.MUTED)
 	for i in ROWS:
 		var index=h.ledger_page*ROWS+i
 		if index>=p.ledger.size():break

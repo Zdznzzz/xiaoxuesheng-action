@@ -230,7 +230,7 @@ func _opening_voice() -> void:
 	if voice_started: return
 	voice_started=true
 	voice_start_age=age
-	var book=str(game.data.get("bookSettings",{}).get("selected","cet4"))
+	var book=str(game.data.get("bookSettings",{}).get("selected",""))
 	game.mentor_voice.opening_page(book)
 
 func _build_error_actions() -> void:

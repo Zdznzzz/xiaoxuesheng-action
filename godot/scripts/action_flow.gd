@@ -8,12 +8,12 @@ static func describe(h) -> Dictionary:
 	var active=not h.state().is_empty() and h.state().get("outcome")==null
 	var mission=d.get("learningMission")
 	var weak=mission is Dictionary and mission.needsReview>0 and not active
-	var book=str(d.get("bookSettings",{}).get("selected","cet4"))
+	var book=str(d.get("bookSettings",{}).get("selected",""))
 	if (active or (weak and h.page!="books")) and d.get("stage") is Dictionary and d.stage.get("bookMode",false): book=str(d.stage.pack)
 	var name="经典行动"
 	var eligible=0
 	var mode=str(d.get("study",{}).get("settings",{}).get("answerMode","spelling"))
-	var mode_label="选中文意思" if mode=="choose_meaning" else "选英文单词" if mode=="choose_word" else ""
+	var mode_label="看题干选答案" if mode=="choose_meaning" else "看答案选题干" if mode=="choose_word" else ""
 	for item in d.get("books",[]):
 		if item.id==book:
 			name=str(item.name)
@@ -37,7 +37,7 @@ static func describe(h) -> Dictionary:
 				result.action="retry";result.label="复测薄弱词 · %d" % mission.needsReview;result.context=name+" · 先补齐本轮回忆"
 			else:
 				result.action={"learn":"daily_start","review":"daily_start","checkin":"checkin","done":"done","empty":"empty"}[plan.action]
-				result.label={"learn":"学习新词 · %d 词" % plan.count,"review":"复习到期词 · %d 词" % plan.count,"checkin":"完成今日打卡","done":"今日计划已完成","empty":"换词书或自主练习"}[plan.action]
+				result.label={"learn":"学习新题 · %d 题" % plan.count,"review":"复习到期题 · %d 题" % plan.count,"checkin":"完成今日打卡","done":"今日计划已完成","empty":"换题包或自主练习"}[plan.action]
 				result.context=name+" · "+(mode_label if not mode_label.is_empty() else "中文默写" if plan.recall else "先学后测") if plan.count>0 else plan.title
 		elif not d.get("study",{}).get("preview",[]).is_empty():
 			result.action="start"
@@ -45,7 +45,7 @@ static func describe(h) -> Dictionary:
 			result.context=name+" · %d 词已选定" % d.study.preview.size()
 		else:
 			result.action="empty"
-			result.label="当前范围没有可练单词"
+			result.label="当前范围没有可练题目"
 			result.context="切换难度、学习范围或词性"
 	elif weak:
 		result.action="retry"
@@ -57,7 +57,7 @@ static func describe(h) -> Dictionary:
 		result.context="今日已学 %d / %d 词" % [d.study.today.count,d.study.today.goal]
 	elif d.get("memory",{}).get("due",0)>0:
 		result.action="review"
-		result.label="复习到期词 · %d" % d.memory.due
+		result.label="复习到期题 · %d" % d.memory.due
 		result.context=name+" · 先巩固，再学新词"
 	return result
 

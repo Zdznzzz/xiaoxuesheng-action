@@ -92,13 +92,12 @@ try {
     }
   });
 
-  t('AC1 英语词书不出现战区（不被误伤）', () => {
+  t('AC1 目录里不再有任何英语词书', () => {
     const cat = bookCatalog({words: {}}, null);
     for (const id of ['zk', 'gk', 'cet4', 'cet6', 'ky']) {
-      const b = cat.find(x => x.id === id);
-      assert.ok(b, `${id} 丢失`);
-      assert.strictEqual((b.units ?? []).length, 0, `${id} 不应有战区`);
+      assert.ok(!cat.some(b => b.id === id), `英语词书 ${id} 仍存在`);
     }
+    assert.strictEqual(cat.length, 2, `目录应只有 2 个中文题包，实际 ${cat.length}`);
   });
 
   t('AC1 战区进度随答题增长', () => {
@@ -201,12 +200,12 @@ try {
   });
 
   // ============================================================ AC5
-  t('AC5 英文词书仍走三枚举模式选择', async () => {
-    const s = newSession();
-    s.selectBook('cet4');
-    const cat = s.books?.() ?? bookCatalog(s.profile, s.study);
-    const cet4 = cat.find(b => b.id === 'cet4');
-    assert.strictEqual((cet4.units ?? []).length, 0, 'cet4 不应有 units（应走英文模式）');
+  t('AC5 所有可用书目都带战区（英语词书已移除）', () => {
+    const cat = bookCatalog({words: {}}, null);
+    assert.ok(cat.length > 0, '目录不能为空');
+    for (const b of cat) {
+      assert.ok((b.units ?? []).length > 0, `${b.id} 没有战区，说明不是题包`);
+    }
   });
 
   t('AC5 题包被识别为 pack book（GDScript is_pack_book 的依据）', () => {
@@ -267,32 +266,6 @@ try {
     assert.ok(s.units().length > 0, '默认书必须是带战区的题包');
   });
 
-  t('用户手动切到英文词书后重启仍保留', () => {
-    const shared = path.join(dir, 'persist.json');
-    const a = new Session(shared);
-    a.selectBook('cet4');
-    const b = new Session(shared);
-    assert.strictEqual(b.bookSettings.selected, 'cet4', '用户选择被默认值覆盖');
-  });
-
-  // ============================================================ 英文回归
-  t('英文词书选择题仍正常出题', () => {
-    const s = newSession();
-    s.selectBook('cet4');
-    s.startBook('cet4');
-    s.stage.answerMode = 'choose_meaning';
-    s.choiceQuestion = null;
-    const q = s.choice();
-    assert.ok(q, '英文选择题不得为 null');
-    assert.strictEqual(q.options.length, 4, '应为 4 个选项');
-  });
-
-  t('英文词书拼写模式不受影响', () => {
-    const s = newSession();
-    s.selectBook('zk');
-    s.startBook('zk');
-    assert.strictEqual(s.choiceMode, false, '拼写模式不应进入选择题 UI');
-  });
 } finally {
   try { rmSync(dir, {recursive: true, force: true}); } catch {}
 }

@@ -21,5 +21,5 @@ static func stage(value: Dictionary) -> String:
 static func region(value: Dictionary) -> String:
 	if value.get("bossMode",false): return "总监试炼"
 	if value.get("studyMode",false): return "学习行动"
-	if value.get("bookMode",false): return "词书训练"
+	if value.get("bookMode",false): return "题包训练"
 	return REGIONS.get(value.get("region", ""), "前线基地")

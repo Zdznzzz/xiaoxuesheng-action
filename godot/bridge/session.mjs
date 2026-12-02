@@ -10,7 +10,7 @@ import {migrateProgression,progressionSummary,claimLevels,setSupplyEnabled,apply
 import {migrateRecruitment,recruitmentSummary,awardRecall,awardRecognition,isUnlocked,recruit,drawRecruit,buySupply,deploySupplies} from './recruitment.mjs';
 import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey,createDrag,judgeDrag,publicDrag,createPackChoice} from './choice-questions.mjs';
 import {resolveUnit,filterByUnit,listUnits,unitProgress} from './units.mjs';
-import {PACK_UNITS} from './wordbooks.mjs';
+import {PACK_UNITS,PACK_WORDS} from './wordbooks.mjs';
 import {DIRECTOR_RULES,directorPool,createDirector,directorCast,advanceDirector,directorIntent,directorSnapshot} from './director-boss.mjs';
 const root = '../legacy/packages/client/src/academy/';
 const [duel, learning, expedition, data, words, growth, combat, notebook, audio, chars] = await Promise.all([
@@ -31,9 +31,9 @@ export class Session {
     }else this.customBook=getCustomBook(this.profile);
     attachCustomBook(this.profile,this.customBook);
     const available=id=>BOOKS.some(b=>b.id===id)||(id===CUSTOM_BOOK_ID&&hasCustomBook(this.profile));
-    // 默认书：优先本项目的语文题包（小学生行动的主线内容），
-    // 没有题包时才退回引擎原有的 cet4，保证纯英语环境下仍可用。
-    const preferred=['yw-g1-s1','sx-g1-s1'].find(id=>available(id))??'cet4';
+    // 默认书：本项目的语文题包（小学生行动的唯一题库来源）。
+    // 英语题包已移除，没有题包时留空，由 UI 提示导入题包。
+    const preferred=['yw-g1-s1','sx-g1-s1'].find(id=>available(id))??'';
     this.bookSettings={selected:preferred,recall:false,unit:null};
     if(savePath&&existsSync(savePath+'.books.json')){
       const stored=JSON.parse(readFileSync(savePath+'.books.json','utf8'));
@@ -70,12 +70,11 @@ export class Session {
     return isChoice(mobileAnswerMode)?mobileAnswerMode:answerMode==='choose_word'?'choose_word':'choose_meaning';
   }
   get choiceMode(){
-    // 1) 题包题目：calc/drag 自带输入方式，choice/compare 走选择题
-    //    只要当前词来自题包（有 questionType），就必须进入答题 UI，
-    //    否则题目根本不会显示。
+    // 题包题目：calc/drag 自带输入方式，choice/compare 走选择题。
+    // 只要当前词来自题包（有 questionType），无论题书训练还是远征关卡，
+    // 都必须进入答题 UI —— 英语词表已移除，三枚举模式不再适用于任何题目。
     if(this.word?.questionType)return true;
-    // 2) 原引擎：英文词书按三枚举判定
-    return (this.stage?.bookMode||this.stage?.touchChoices)&&isChoice(this.stage.answerMode);
+    return false;
   }
   choice(){
     if(!this.choiceMode||this.chanting||!this.word)return null;
@@ -92,7 +91,7 @@ export class Session {
         return this.choiceQuestion;
       }
       const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
-      const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'cet4':active;
+      const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'':active;
       // 题包题：必须用题目自带的选项。英文词库的干扰项是从整个词池随机取的，
       // 对中文题会取到无关汉字，且 shortMeaning 会切碎正确答案（实测丢过答案）。
       if(this.word.questionType && this.word.options){
@@ -115,7 +114,15 @@ export class Session {
     const avatar = this.profile.avatar ?? 'mage';
     const companion = words.SPIRITS.find(s => s.id === this.profile.companion && learning.profileStats(this.profile).battles >= s.threshold)?.id ?? 'moon';
     this.stage = this.phoneLayout?{...stage,lesson:'vocabulary',touchChoices:true,answerMode:this.phoneMode}:stage;
-    this.pool = pool; this.index = 0; this.attempts = []; this.result = null; this.peak = 0; this.lesson=null;this.lastAnswer=null;this.mission=null;
+    // selectWords 会按英语 StudyWord 结构裁剪字段，题包题需要的
+    // questionType / inputMode / options / answer 会丢失。
+    // 从题包原始词池按 id 补回，远征关卡才能用题包答题。
+    const enriched = pool.map(w => {
+      const full = this._packWord(w.id);
+      return full ? {...full, ...w, questionType: full.questionType, inputMode: full.inputMode,
+        options: full.options, answer: full.answer, rarity: full.rarity, point: full.point} : w;
+    });
+    this.pool = enriched; this.index = 0; this.attempts = []; this.result = null; this.peak = 0; this.lesson=null;this.lastAnswer=null;this.mission=null;
     this.hinted = false; this.wrong = false; this.chanting = false; this.heard = false; this.playing = false; this.paused = false; this.cooldown = 0;
     this.id = `expedition:${id}:${randomUUID()}`;
     this.choiceQuestion=null;
@@ -167,6 +174,14 @@ export class Session {
    * 当前激活题包的战区列表（非题包返回空数组）。
    * 战区与 chapter 正交：chapter 是每 100 词翻页，战区是教材单元。
    */
+  /** 按 id 从题包原始词池里取完整记录（含 questionType/options 等） */
+  _packWord(id){
+    if(!this._packIndex){
+      this._packIndex=new Map();
+      for(const [packId,rows] of Object.entries(PACK_WORDS))for(const w of rows)this._packIndex.set(w.id,w);
+    }
+    return this._packIndex.get(id)??null;
+  }
   units(id=this.bookSettings.selected){
     const entry=PACK_UNITS.get(id);
     return entry?entry.units:[];
@@ -185,15 +200,29 @@ export class Session {
   startBook(id,recall=false,keepPlan=false,difficulty=this.study.data.settings.difficulty){
     const book=requireBook(id,this.profile);
     if(!keepPlan)this.selectBook(id,recall);
-    this.start('bridge-1');
-    this.stage={...this.stage,id:'book:'+id,name:book.name,region:'词书训练',pack:id,bookMode:true,difficulty,recall:!!recall,reward:0,answerMode:this.phoneLayout?this.phoneMode:this.study.data.settings.answerMode??'spelling'};
+    // 题书训练不需要先走一遍远征关卡（那道关依赖英语词表，已移除）。
+    // 直接建一个最小 stage 与战斗状态即可。
+    this.stage={id:'book:'+id,name:book.name,region:'题包训练',pack:id,bookMode:true,
+      difficulty,recall:!!recall,reward:0,
+      answerMode:this.phoneLayout?this.phoneMode:this.study.data.settings.answerMode??'spelling'};
+    this.index=0;this.attempts=[];this.result=null;this.peak=0;this.lesson=null;
+    this.lastAnswer=null;this.mission=null;this.choiceQuestion=null;
+    this.hinted=false;this.wrong=false;this.chanting=false;this.heard=false;
+    this.playing=false;this.paused=false;this.cooldown=0;
+    this.learningRewards={xp:0,coins:0,newWords:0,reviewWords:0};
+    // 题书训练只关心题目难度（all/basic），战斗难度固定用合法值 'normal'
+    this.state=duel.createDuel('normal',this.profile.avatar??'mage','moon',0,0,false,
+      {monster:'crystal',hp:60,elite:false,rune:null});
+    this.state=applyLevelPerks(this.profile,this.state);
+    const deployment=deploySupplies(this.profile,this.state);
+    this.state=deployment.state;this.deployedSupplies=deployment.used;
     const scoped=this.unitPool(id,wordsAtDifficulty(id,this.profile,difficulty),this.bookSettings.unit);
     this.pool=[...scoped].sort((a,b)=>(this.profile.words[a.id]?.due??0)-(this.profile.words[b.id]?.due??0)||a.frequency-b.frequency||a.word.localeCompare(b.word)).slice(0,60);
     this.id='wordbook:'+id+':'+randomUUID();
   }
   startStudy(retry=false,planned=null){
     const selected=planned??(retry?{pool:this.pool.filter(w=>this.mission?.summary(this.index).weakWords.some(x=>x.id===w.id)),settings:{source:'session',recall:true},sourceLabel:'本局薄弱词'}:this.study.selection(this.bookSettings.selected,this.profile)),pool=[...selected.pool];
-    if(!pool.length)throw Error('当前范围没有可练单词，请调整词汇难度、学习范围或词性。');
+    if(!pool.length)throw Error('当前范围没有可练题目，请调整难度或学习范围。');
     const recall=selected.settings.recall,id=retry?this.stage.pack:this.bookSettings.selected;
     const difficulty=selected.settings.source==='saved'?'all':retry?this.stage.difficulty:selected.settings.difficulty;
     this.startBook(id,recall,selected.settings.source==='saved',difficulty);this.pool=pool;
@@ -312,7 +341,7 @@ export class Session {
       return {...this.snapshot(),customBookPreview:{...result,requestId:p.requestId}};
     }
     if (action === 'custom_book_save') {
-      if(this.state&&!this.state.outcome)throw Error('请先完成当前行动，再编辑自定义词书。');
+      if(this.state&&!this.state.outcome)throw Error('请先完成当前行动，再编辑自编练习册。');
       const book=editCustomBook(this.customBook,p,lookupBuiltInMeaning);
       if(this.customBookPath){
         mkdirSync(dirname(this.customBookPath),{recursive:true});
@@ -352,8 +381,8 @@ export class Session {
     if (action === 'favorite_review') {
       if(this.state&&!this.state.outcome)throw Error('请先完成当前行动，再开始收藏复习。');
       const {rows}=this.favorites();
-      if(!rows.length)throw Error('还没有可复习的收藏单词。');
-      this.startStudy(false,{pool:rows,settings:{source:'saved',recall:true},sourceLabel:'收藏单词复习'});
+      if(!rows.length)throw Error('还没有可复习的收藏题目。');
+      this.startStudy(false,{pool:rows,settings:{source:'saved',recall:true},sourceLabel:'收藏题目复习'});
     }
     if (action === 'check_in') {
       if(this.state&&!this.state.outcome)throw Error('请先完成当前行动，再完成今日打卡。');
@@ -467,7 +496,7 @@ export class Session {
       const exists=book.saved.includes(id);
       if(id&&(id===this.word?.id||(exists&&p.saved===false))){
         const keep=p.saved??!exists;
-        if(keep&&!exists&&book.saved.length>=1000)throw Error('已收藏 1000 个单词，请先移除部分收藏。');
+        if(keep&&!exists&&book.saved.length>=1000)throw Error('已收藏 1000 道题目，请先移除部分收藏。');
         if(keep!==exists){
           const definition=keep&&this.word?.pack===CUSTOM_BOOK_ID&&!book.custom.some(w=>w.id===id)?this.word:null;
           const removeDefinition=!keep&&book.customBookLocal&&id.startsWith('custom:term-')&&!Object.hasOwn(book.notes,id);

@@ -188,7 +188,7 @@ func _tts_ended(id: int) -> void:
 
 func _tts_canceled(id: int) -> void:
 	if using_tts and id==utterance_serial:
-		status="单词读音被中断。"
+		status="朗读被中断。"
 		_finish_read()
 
 func _finish_read() -> void:

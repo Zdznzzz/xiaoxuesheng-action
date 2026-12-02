@@ -160,9 +160,9 @@ function* jsonEntries(text) {
 }
 
 export function parseWordbook(text, previousWords, lookup) {
-  if (typeof text !== 'string') throw Error('请填写单词或导入词书文件。');
+  if (typeof text !== 'string') throw Error('请填写单词或导入练习册文件。');
   if (text.length > 2000000 || textEncoder.encode(text).length > 2000000) {
-    throw Error('词书文件超过 2 MB，请缩短释义后重试。');
+    throw Error('练习册文件超过 2 MB，请缩短释义后重试。');
   }
   text = text.replace(/^\uFEFF/,'').replace(/\r\n?/g,'\n');
   const rows = /^[\s]*[\[{]/.test(text) ? jsonEntries(text) : textEntries(text);
@@ -199,7 +199,7 @@ export function parseWordbook(text, previousWords, lookup) {
     if (!supplied) supplemented++;
     if (missing.delete(word)) merged++;
     active.set(word,{word,meaning:meaning.slice(0,200),old,supplied:!!supplied});
-    if (active.size > MAX_BOOK_WORDS) throw Error(`每本词书最多导入 ${MAX_BOOK_WORDS} 词。`);
+    if (active.size > MAX_BOOK_WORDS) throw Error(`每本题包最多导入 ${MAX_BOOK_WORDS} 词。`);
   }
   if (missing.size) {
     const examples = [...missing.entries()].slice(0,3).map(([word,at])=>`${at} ${word}`).join('、');

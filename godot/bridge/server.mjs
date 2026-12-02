@@ -16,7 +16,7 @@ const server=createServer(async(req,res)=>{
     for await(const part of req){
       bytes+=part.length;
       // Tabs, line breaks, and quotation marks grow when encoded in the request JSON.
-      if(bytes>4_100_000)throw Error('词书文件过大，请导入不超过 2 MB 的词表。');
+      if(bytes>4_100_000)throw Error('练习册文件过大，请导入不超过 2 MB 的词表。');
       chunks.push(part);
     }
     const body=Buffer.concat(chunks).toString('utf8');

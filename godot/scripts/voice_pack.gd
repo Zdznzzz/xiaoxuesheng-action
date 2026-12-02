@@ -77,7 +77,7 @@ func _process(delta: float) -> void:
 		var queued=pending_page.duplicate();pending_page.clear()
 		if queued.key=="plan_select":
 			preview("guide_plan")
-			var scope="ky" if queued.book=="ky" else "general"
+			var scope="general"
 			page_cursors["plan_select:"+scope]=int(page_cursors.get("plan_select:"+scope,0))+1
 		else:page_event(queued.key,queued.book)
 		return
@@ -187,7 +187,7 @@ func enter_page(key: String, book: String, screen: String="") -> bool:
 
 func page_event(key: String, book: String) -> bool:
 	if not player or blocked or suspended or reading_hold: return false
-	var scope="ky" if book=="ky" else "general"
+	var scope="general"
 	var candidates=page_candidates(key,book)
 	if candidates.is_empty(): return false
 	var cursor_key=key+":"+scope
@@ -198,13 +198,13 @@ func page_event(key: String, book: String) -> bool:
 
 func page_candidates(key: String, book: String) -> Array:
 	var routes:Dictionary=page_cues.get(key,{})
-	var ids:Array=routes.get("ky" if book=="ky" else "general",routes.get("general",[]))
+	var ids:Array=routes.get("general",[])
 	return clips.filter(func(c): return c.id in ids)
 
 func opening_page(book: String) -> bool:
 	# The branded opening remains fixed; subsequent lobby entries use the random pool.
 	if not preview("uploaded_english"): return false
-	context="ky" if book=="ky" else "general"
+	context="general"
 	active_page_key="home:home:"+book
 	page_cursors["home:"+context]=int(page_cursors.get("home:"+context,0))+1
 	return true

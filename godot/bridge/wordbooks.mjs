@@ -3,16 +3,20 @@ import {WORDS,ARCHIVED_WORD_IDS} from '../legacy/packages/client/src/academy/wor
 import {activeCustomWords,CUSTOM_BOOK_ID,getCustomBook,hasCustomBook} from './custom-book.mjs';
 import {loadAllPacks, initNodePacks} from './packs-node.mjs';
 
-const read=name=>JSON.parse(readFileSync(new URL('../data/books/'+name,import.meta.url),'utf8'));
-for(const id of read('archived-words.json'))ARCHIVED_WORD_IDS.add(id);
+// 英语题包数据已整体移除（godot/data/books/*.json 已删除），
+// 这里只保留读取历史归档所需的容错读取；缺失即视为空表。
+const read=(name,fallback)=>{
+  try{return JSON.parse(readFileSync(new URL('../data/books/'+name,import.meta.url),'utf8'));}
+  catch{return fallback;}
+};
+for(const id of read('archived-words.json',[]))ARCHIVED_WORD_IDS.add(id);
 
-// 本项目题包（godot/data/packs）投影成引擎可消费的词条，接在英语词书之后。
-// 题包与英语词书 id 不重叠，因此不会互相污染；加载失败不影响原有词书可用。
+// 本项目题包（godot/data/packs）就是全部题库来源。
 initNodePacks();
 const packData=loadAllPacks();
 export const PACK_ERRORS=Object.freeze([...packData.errors]);
-export const BOOKS=[...read('catalog.json'),...packData.books];
-const pools=new Map(read('catalog.json').map(book=>[book.id,read(book.id+'.json')]));
+export const BOOKS=[...packData.books];
+const pools=new Map();
 for(const [id,rows] of packData.pools)pools.set(id,rows);
 
 /**
@@ -21,6 +25,14 @@ for(const [id,rows] of packData.pools)pools.set(id,rows);
  * 因此可以安全地进入浏览器产物。
  * 形状：Map<bookId, {units: [{id,name,codename,count}], idsByUnit: Map<unitId, Set<qid>>, total}>
  */
+/**
+ * 题包原始词记录（纯数据）。远征关卡经 selectWords 裁剪后只剩
+ * 英语 StudyWord 字段，需要按 id 回查完整记录才能答题。
+ * 形状：{packId: wordRecord[]}
+ */
+export const PACK_WORDS={};
+for(const [id,rows] of packData.pools)PACK_WORDS[id]=rows;
+
 export const PACK_UNITS=new Map();
 for(const book of packData.books){
   const rows=pools.get(book.id)??[];
@@ -65,7 +77,7 @@ export function requireBook(id,profile){
     if(book)return {id,name:book.name,count:book.words.length};
   }
   const book=BOOKS.find(x=>x.id===id);
-  if(!book)throw Error('请选择可用的词书，或先保存自定义词书。');
+  if(!book)throw Error('请选择可用的题包，或先保存自编练习册。');
   return book;
 }
 export function allBookWords(id,profile){
@@ -88,7 +100,7 @@ export function bookCatalog(profile,study=null){
       mastered:rows.filter(w=>(cards[w.id]?.stability??0)>=21||(profile.words[w.id]?.streak??0)>=3).length,
       due:rows.filter(w=>seen(w)&&new Date(cards[w.id]?.due??profile.words[w.id]?.due??0)<=now).length,
       preview:bookPool(book.id,profile,6).map(w=>({word:w.word,meaning:w.meaning,phonetic:w.phonetic})),
-      // 题包战区的已学进度（英文词书无 units，返回空数组）
+      // 题包战区的已学进度（英文题包无 units，返回空数组）
       units:(book.units??[]).map(u=>{
         const unitRows=rows.filter(w=>w.unit===u.id);
         return {id:u.id,name:u.name,codename:u.codename??'',count:unitRows.length,

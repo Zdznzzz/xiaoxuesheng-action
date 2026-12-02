@@ -3,7 +3,7 @@
 export function startSavedPlan(session, {id, batch, goal, answerMode, difficulty}) {
   if (session.state && !session.state.outcome) throw Error('请先继续当前行动。');
   if (answerMode==='spelling') answerMode='choose_meaning';
-  if (!['choose_meaning','choose_word'].includes(answerMode)) throw Error('请选择看词选意或看意选词。');
+  if (!['choose_meaning','choose_word'].includes(answerMode)) throw Error('请选择有效的答题方式。');
   session.command('book_plan_save', {id, batch, goal, difficulty});
   session.phoneLayout=true;
   session.command('study_settings', {mobileAnswerMode:answerMode});

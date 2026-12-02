@@ -97,10 +97,21 @@ t('产物保留题型字段（供 M2 使用）', () => {
   }
 });
 
-t('产物仍含英语词书（未被题包挤掉）', () => {
-  for (const id of ['cet4', 'cet6', 'zk', 'gk', 'ky']) {
-    assert.ok(bundle.includes(id), `产物缺英语词书 ${id}`);
+t('产物不含任何英语词书标识', () => {
+  // 短 id（zk/gk/ky）必须按「独立字符串字面量」匹配，
+  // 否则会误命中 lucky / sticky / whisky 这类普通单词。
+  for (const id of ['zk', 'gk', 'ky']) {
+    const quoted = new RegExp(`['"]${id}['"]`);
+    assert.ok(!quoted.test(bundle), `产物仍含英语词书标识 '${id}'`);
   }
+  for (const long of ['cet4', 'cet6', '中考英语', '高考英语', '大学英语', '考研英语']) {
+    assert.ok(!bundle.includes(long), `产物仍含英语词书 ${long}`);
+  }
+});
+
+t('产物含中文题包', () => {
+  assert.ok(bundle.includes('yw-g1-s1'), '产物缺语文题包');
+  assert.ok(bundle.includes('sx-g1-s1'), '产物缺数学题包');
 });
 
 // ---------- dist/index.html：引用必须带内容哈希版本号（v1 遗留问题 #2） ----------

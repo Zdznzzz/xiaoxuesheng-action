@@ -12,8 +12,8 @@ var draft_batch=10
 var draft_goal=20
 var draft_difficulty="all"
 const PHONE_MODES=["choose_meaning","choose_word"]
-const BOOK_LABELS={"zk":"中考","gk":"高考","cet4":"四级","cet6":"六级","ky":"考研","custom":"自编"}
-const BOOK_MAPS={"zk":"valley","gk":"spaceport","cet4":"dam","cet6":"city","ky":"director"}
+const BOOK_LABELS={"yw-g1-s1":"语文","sx-g1-s1":"数学","custom":"自编"}
+const BOOK_MAPS={"yw-g1-s1":"valley","sx-g1-s1":"dam"}
 const SURFACE=T.SURFACE
 const BORDER=T.EDGE
 const MINT=T.GREEN
@@ -117,11 +117,11 @@ func build(h) -> void:
 		"favorites":h.FavoritesCenter.build(h)
 		"progression","arsenal","supplies":build_growth(h)
 		"sound","voices":
-			var controls=[["游戏音效",h.battle_audio.effects_enabled,func():h.battle_audio.toggle_effects();h.rebuild()],["单词读音",h.battle_audio.words_enabled,func():h.battle_audio.toggle_words();h.rebuild()],["总监语音",h.mentor_voice.enabled,func():h.mentor_voice.toggle();h.rebuild()],["减少动效",h.slow_motion,func():h.slow_motion=not h.slow_motion;h.rebuild()]]
+			var controls=[["游戏音效",h.battle_audio.effects_enabled,func():h.battle_audio.toggle_effects();h.rebuild()],["题目朗读",h.battle_audio.words_enabled,func():h.battle_audio.toggle_words();h.rebuild()],["总监语音",h.mentor_voice.enabled,func():h.mentor_voice.toggle();h.rebuild()],["减少动效",h.slow_motion,func():h.slow_motion=not h.slow_motion;h.rebuild()]]
 			for i in controls.size():button(h,controls[i][0]+("：开" if controls[i][1] else "：关"),Rect2(16 if portrait else 16+(i%2)*w/2,100+(i if portrait else i/2)*60,w-32 if portrait else w/2-24,48),controls[i][2],controls[i][1])
 		"memory","collection":
-			button(h,"复习到期词",Rect2(16,ht-106,w-32,48),func():h.bridge.request("review_start"),true,h.data.get("memory",{}).get("due",0)==0)
-			button(h,"收藏单词",Rect2(w-155,59,139,35),func():h.go("favorites"))
+			button(h,"复习到期题",Rect2(16,ht-106,w-32,48),func():h.bridge.request("review_start"),true,h.data.get("memory",{}).get("due",0)==0)
+			button(h,"收藏题目",Rect2(w-155,59,139,35),func():h.go("favorites"))
 		_ :build_plan(h)
 
 func plan_area() -> Rect2:
@@ -140,7 +140,7 @@ func build_plan(h) -> void:
 		draft_mode=previous if previous in PHONE_MODES else "choose_meaning"
 	var r=plan_area();var x=r.position.x;var area=r.size.x
 	var active=not h.state().is_empty() and h.state().get("outcome")==null
-	button(h,"自定义词书",Rect2(r.end.x-110,52,110,30),func():h.custom_book_ui.open(h),false,active or start_pending,"EditCustomBook").add_theme_font_size_override("font_size",14)
+	button(h,"练习册导入",Rect2(r.end.x-110,52,110,30),func():h.custom_book_ui.open(h),false,active or start_pending,"EditCustomBook").add_theme_font_size_override("font_size",14)
 	var available=0
 	for i in h.data.books.size():
 		var id=h.data.books[i].id
@@ -154,7 +154,7 @@ func build_plan(h) -> void:
 		button(h,CUSTOM.LEVEL_LABELS[i],Rect2(x+i*(width+6),153,width,33),func():draft_difficulty=level;h.rebuild(),draft_difficulty==level,start_pending,"Difficulty_"+level).add_theme_font_size_override("font_size",14)
 	for i in PHONE_MODES.size():
 		var mode=PHONE_MODES[i]
-		button(h,["看词选意","看意选词"][i],Rect2(x+i*(area+8)/2,204,(area-8)/2,40),func():draft_mode=mode;h.rebuild(),draft_mode==mode,start_pending,"AnswerMode_"+mode)
+		button(h,["看题干选答案","看答案选题干"][i],Rect2(x+i*(area+8)/2,204,(area-8)/2,40),func():draft_mode=mode;h.rebuild(),draft_mode==mode,start_pending,"AnswerMode_"+mode)
 	var half=(area-24)/2
 	for i in 3:
 		var amount=[5,10,15][i]
@@ -167,7 +167,7 @@ func build_plan(h) -> void:
 	var extra_y = 272 if active else 315
 	var extra_height = 39 if active else 33
 	var extra_width = (x-58)/2
-	button(h,"收藏单词",Rect2(24,extra_y,extra_width,extra_height),func():h.go("favorites"),false,false,"MobileFavorites").add_theme_font_size_override("font_size",14)
+	button(h,"收藏题目",Rect2(24,extra_y,extra_width,extra_height),func():h.go("favorites"),false,false,"MobileFavorites").add_theme_font_size_override("font_size",14)
 	button(h,"排行榜",Rect2(32+extra_width,extra_y,extra_width,extra_height),h.open_rank_board,false,false,"OpenRankBoard").add_theme_font_size_override("font_size",14)
 	button(h,"正在准备行动…" if start_pending else "继续当前行动" if active else "当前难度没有词条" if available==0 else "保存计划并开始",Rect2(x,334,area,44),func():
 		if active:h.ActionFlow.run(h)
@@ -375,7 +375,7 @@ func draw_plan(h) -> void:
 	h.text_at("%d / %d 词" % [h.data.study.today.count,draft_goal],x-120,366,17,T.TEXT)
 	h.bar(Rect2(28,372,x-58,3),h.data.study.today.count,draft_goal,MINT)
 	h.panel(Rect2(x-12,58,area+24,328),T.SURFACE,T.EDGE)
-	h.text_at("选择词书",x,77,17,T.TEXT)
+	h.text_at("选择题包",x,77,17,T.TEXT)
 	for i in h.data.books.size():
 		var book=h.data.books[i];var card=book_rect(i,h.data.books.size());var chosen=book.id==draft_book
 		var texture=h.textures["scene_"+BOOK_MAPS.get(book.id,"dam")]
@@ -427,7 +427,7 @@ func draw_battle(h) -> void:
 	var q=h.data.get("choice")
 	h.panel(r.question,SURFACE,BORDER)
 	if q is Dictionary:
-		var title="看词选意" if q.mode=="choose_meaning" else "看意选词"
+		var title="看题干选答案" if q.mode=="choose_meaning" else "看答案选题干"
 		h.text_at("答对了" if q.answered and q.correct else "看清正确答案" if q.answered else title,r.question.position.x+12,r.question.position.y+22,15,T.GREEN if not q.answered or q.correct else T.RED)
 		label(h,(h.data.lastAnswer.word+" · "+str(h.data.lastAnswer.meaning).split(";")[0].split("；")[0]) if q.answered else q.prompt,Rect2(r.question.position+Vector2(12,30),r.question.size-Vector2(24,28)),16 if q.answered else 22 if q.mode=="choose_word" else 30,T.TEXT)
 	else:

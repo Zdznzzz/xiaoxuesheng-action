@@ -37,9 +37,9 @@ export class StudyPlanner {
   }
   configure(p,profile){
     const s={...this.data.settings};
-    if(p.answerMode!==undefined){if(!Object.hasOwn(ANSWER_MODES,p.answerMode))throw Error('请选择拼写、选词义或选单词。');s.answerMode=p.answerMode;}
+    if(p.answerMode!==undefined){if(!Object.hasOwn(ANSWER_MODES,p.answerMode))throw Error('请选择有效的答题方式。');s.answerMode=p.answerMode;}
     if(p.mobileAnswerMode!==undefined){
-      if(!['choose_meaning','choose_word'].includes(p.mobileAnswerMode))throw Error('请选择看词选意或看意选词。');
+      if(!['choose_meaning','choose_word'].includes(p.mobileAnswerMode))throw Error('请选择有效的答题方式。');
       s.mobileAnswerMode=p.mobileAnswerMode;
     }
     if(p.planMode!==undefined){if(!['daily','custom'].includes(p.planMode))throw Error('请选择今日计划或自主练习。');s.planMode=p.planMode;}
@@ -144,12 +144,12 @@ export class StudyPlanner {
     const today=this.dayStatus(),remaining=Math.max(0,today.goal-today.count);
     const due=this.selection(book,profile,{source:'due',pos:'all',chapter:0,recall:true});
     const fresh=this.selection(book,profile,{source:'new',pos:'all',chapter:0,recall:false});
-    let action='done',pool=[],recall=false,title='今日计划已完成',detail='当前没有到期词。下次到期再来复习，也可以进入自主练习。';
-    if(today.ready&&!today.checked){action='checkin';title='完成今日打卡';detail='今日总目标已达到。打卡后，仍可继续复习到期词。';}
-    else if(due.available){action='review';pool=due.pool;recall=true;title='先复习到期词';detail='按到期时间从早到晚安排；根据中文独立拼写，提示后会穿插复测。';}
-    else if(remaining&&fresh.available){action='learn';pool=fresh.pool.slice(0,remaining);title='学习一组新词';detail='先看词义、听读音并拼写，再遮住英文回忆同一组单词。';}
-    else if(remaining){action='empty';title='当前范围暂无新词';detail='当前范围没有新词或到期词。可以切换难度、换一本词书，或自主练习已学内容。';}
-    if(isChoice(this.data.settings.answerMode)&&pool.length)detail='四选一辨认词义，答后查看解析；错题会穿插重练，辨认不计入独立拼写掌握。';
+    let action='done',pool=[],recall=false,title='今日计划已完成',detail='当前没有到期题目。下次到期再来复习，也可以进入自主练习。';
+    if(today.ready&&!today.checked){action='checkin';title='完成今日打卡';detail='今日总目标已达到。打卡后，仍可继续复习到期题目。';}
+    else if(due.available){action='review';pool=due.pool;recall=true;title='先复习到期题';detail='按到期时间从早到晚安排；独立作答，提示后会穿插复测。';}
+    else if(remaining&&fresh.available){action='learn';pool=fresh.pool.slice(0,remaining);title='学习一组新题';detail='先看题干与解析，再独立作答同一组题目。';}
+    else if(remaining){action='empty';title='当前范围暂无新题';detail='当前范围没有新题或到期题。可以切换难度、换个战区，或自主练习已学内容。';}
+    if(isChoice(this.data.settings.answerMode)&&pool.length)detail='选择正确答案，答后查看解析；错题会穿插重练。';
     const value={action,title,detail,book,remaining,due:due.available,newAvailable:fresh.available,recall,pool,
       preview:pool.map(({id,word,meaning,phonetic=''})=>({id,word,meaning,phonetic})),
       count:pool.length,steps:pool.length*(recall||isChoice(this.data.settings.answerMode)?1:2),settings:{source:recall?'due':'new',recall,answerMode:this.data.settings.answerMode,difficulty:this.data.settings.difficulty},sourceLabel:recall?'今日到期复习':'今日新词'};

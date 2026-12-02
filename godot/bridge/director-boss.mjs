@@ -11,7 +11,7 @@ export function directorPool(book,study,profile,rng=Math.random,difficulty='all'
     if(!spelling||seen.has(spelling))return false;
     seen.add(spelling);return true;
   }).sort((a,b)=>rank(a)-rank(b)||a.frequency-b.frequency||a.word.localeCompare(b.word)).slice(0,DIRECTOR_RULES.words);
-  if(pool.length!==DIRECTOR_RULES.words)throw Error('当前范围不足 100 个不同单词，请调整难度或换词书。');
+  if(pool.length!==DIRECTOR_RULES.words)throw Error('当前范围不足 100 个不同单词，请调整难度或换题包。');
   for(let i=pool.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
   return pool;
 }

@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "name": "德穆兰 · 考研复刻与原声语音包",
+  "name": "德穆兰 · 学习引导与原声语音包",
   "method": "Classroom recordings and synthesized study prompts curated for this Toy.",
   "cooldown_seconds": 2.5,
   "clips": [
@@ -35,15 +35,15 @@
           "visible": 4
         },
         {
-          "at": 1.0,
+          "at": 1,
           "visible": 5
         },
         {
-          "at": 1.0,
+          "at": 1,
           "visible": 6
         },
         {
-          "at": 1.0,
+          "at": 1,
           "visible": 7
         }
       ],
@@ -53,8 +53,8 @@
     },
     {
       "id": "delta_command",
-      "title": "从现在开始，四六级由我全权接管。",
-      "caption": "从现在开始，四六级由我全权接管。",
+      "title": "从现在开始，语文数学由我全权接管。",
+      "caption": "从现在开始，语文数学由我全权接管。",
       "events": [
         "start",
         "welcome"
@@ -68,67 +68,83 @@
       "cues": [
         {
           "at": 0,
-          "visible": 1
+          "visible": 1,
+          "text": "从"
         },
         {
           "at": 0.26,
-          "visible": 2
+          "visible": 2,
+          "text": "现"
         },
         {
           "at": 0.36,
-          "visible": 3
+          "visible": 3,
+          "text": "在"
         },
         {
           "at": 0.46,
-          "visible": 4
+          "visible": 4,
+          "text": "开"
         },
         {
           "at": 0.68,
-          "visible": 5
+          "visible": 5,
+          "text": "始"
         },
         {
           "at": 0.68,
-          "visible": 6
+          "visible": 6,
+          "text": "，"
         },
         {
           "at": 1.12,
-          "visible": 7
+          "visible": 7,
+          "text": "语"
         },
         {
           "at": 1.24,
-          "visible": 8
+          "visible": 8,
+          "text": "文"
         },
         {
           "at": 1.38,
-          "visible": 9
+          "visible": 9,
+          "text": "数"
         },
         {
           "at": 1.56,
-          "visible": 10
+          "visible": 10,
+          "text": "学"
         },
         {
           "at": 1.72,
-          "visible": 11
+          "visible": 11,
+          "text": "由"
         },
         {
           "at": 1.84,
-          "visible": 12
+          "visible": 12,
+          "text": "我"
         },
         {
           "at": 2.04,
-          "visible": 13
+          "visible": 13,
+          "text": "全"
         },
         {
           "at": 2.24,
-          "visible": 14
+          "visible": 14,
+          "text": "权"
         },
         {
           "at": 2.38,
-          "visible": 15
+          "visible": 15,
+          "text": "接"
         },
         {
           "at": 2.38,
-          "visible": 16
+          "visible": 16,
+          "text": "管。"
         }
       ],
       "alignment": "Whisper forced alignment on the original audio",
@@ -212,8 +228,8 @@
     },
     {
       "id": "delta_cet",
-      "title": "还有，你这四六级过了吗？",
-      "caption": "还有，你这四六级过了吗？",
+      "title": "还有，这学期的字词过关了吗？",
+      "caption": "还有，这学期的字词过关了吗？",
       "events": [
         "books",
         "welcome"
@@ -227,51 +243,63 @@
       "cues": [
         {
           "at": 0,
-          "visible": 1
+          "visible": 1,
+          "text": "还"
         },
         {
           "at": 0.18,
-          "visible": 2
+          "visible": 2,
+          "text": "有"
         },
         {
           "at": 0.18,
-          "visible": 3
+          "visible": 3,
+          "text": "，"
         },
         {
           "at": 0.8,
-          "visible": 4
+          "visible": 4,
+          "text": "这"
         },
         {
           "at": 0.96,
-          "visible": 5
+          "visible": 5,
+          "text": "学"
         },
         {
           "at": 1.06,
-          "visible": 6
+          "visible": 6,
+          "text": "期的"
         },
         {
           "at": 1.26,
-          "visible": 7
+          "visible": 7,
+          "text": "字"
         },
         {
           "at": 1.38,
-          "visible": 8
+          "visible": 8,
+          "text": "词"
         },
         {
           "at": 1.6,
-          "visible": 9
+          "visible": 9,
+          "text": "过"
         },
         {
           "at": 1.78,
-          "visible": 10
+          "visible": 10,
+          "text": "关"
         },
         {
           "at": 1.88,
-          "visible": 11
+          "visible": 11,
+          "text": "了"
         },
         {
           "at": 1.88,
-          "visible": 12
+          "visible": 12,
+          "text": "吗？"
         }
       ],
       "alignment": "Whisper forced alignment on the original audio",
@@ -400,8 +428,8 @@
     },
     {
       "id": "delta_exam",
-      "title": "十二月的四六级还考不考了？",
-      "caption": "十二月的四六级还考不考了？",
+      "title": "期末的识字还练不练了？",
+      "caption": "期末的识字还练不练了？",
       "events": [
         "books"
       ],
@@ -414,55 +442,68 @@
       "cues": [
         {
           "at": 0,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.26,
-          "visible": 2
+          "visible": 2,
+          "text": "期"
         },
         {
           "at": 0.38,
-          "visible": 3
+          "visible": 3,
+          "text": "末"
         },
         {
           "at": 0.5,
-          "visible": 4
+          "visible": 4,
+          "text": "的"
         },
         {
           "at": 0.58,
-          "visible": 5
+          "visible": 5,
+          "text": "识"
         },
         {
           "at": 0.74,
-          "visible": 6
+          "visible": 6,
+          "text": "字"
         },
         {
           "at": 0.86,
-          "visible": 7
+          "visible": 7,
+          "text": ""
         },
         {
           "at": 0.98,
-          "visible": 8
+          "visible": 8,
+          "text": "还"
         },
         {
           "at": 1.06,
-          "visible": 9
+          "visible": 9,
+          "text": "练"
         },
         {
           "at": 1.24,
-          "visible": 10
+          "visible": 10,
+          "text": "不"
         },
         {
           "at": 1.34,
-          "visible": 11
+          "visible": 11,
+          "text": "练"
         },
         {
           "at": 1.5,
-          "visible": 12
+          "visible": 12,
+          "text": "了"
         },
         {
           "at": 1.5,
-          "visible": 13
+          "visible": 13,
+          "text": "？"
         }
       ],
       "alignment": "Whisper forced alignment on the original audio",
@@ -480,7 +521,7 @@
       "source_start": 10.84,
       "source_end": 11.84,
       "file": "original_delta_dream.ogg",
-      "duration": 1.0,
+      "duration": 1,
       "cues": [
         {
           "at": 0,
@@ -1394,7 +1435,7 @@
           "visible": 5
         },
         {
-          "at": 1.0,
+          "at": 1,
           "visible": 6
         },
         {
@@ -1419,78 +1460,94 @@
       "events": [
         "books"
       ],
-      "caption": "考研词书选好了？核心词汇背过吗？",
-      "title": "考研词书选好了？核心词汇背过吗？",
+      "caption": "题包选好了？这一单元的知识点看过吗？",
+      "title": "题包选好了？这一单元的知识点看过吗？",
       "file": "ky_books.ogg",
       "duration": 2.72,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "题"
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "包"
         },
         {
           "at": 0.4,
-          "visible": 3
+          "visible": 3,
+          "text": "选"
         },
         {
           "at": 0.56,
-          "visible": 4
+          "visible": 4,
+          "text": "好"
         },
         {
           "at": 0.72,
-          "visible": 5
+          "visible": 5,
+          "text": "了"
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "？"
         },
         {
           "at": 1.04,
-          "visible": 7
+          "visible": 7,
+          "text": "这"
         },
         {
           "at": 1.44,
-          "visible": 8
+          "visible": 8,
+          "text": "一单"
         },
         {
           "at": 1.44,
-          "visible": 9
+          "visible": 9,
+          "text": "元"
         },
         {
           "at": 1.6,
-          "visible": 10
+          "visible": 10,
+          "text": "的"
         },
         {
           "at": 1.76,
-          "visible": 11
+          "visible": 11,
+          "text": "知"
         },
         {
           "at": 1.92,
-          "visible": 12
+          "visible": 12,
+          "text": "识"
         },
         {
           "at": 2.08,
-          "visible": 13
+          "visible": 13,
+          "text": "点"
         },
         {
           "at": 2.24,
-          "visible": 14
+          "visible": 14,
+          "text": "看"
         },
         {
           "at": 2.4,
-          "visible": 15
+          "visible": 15,
+          "text": "过"
         },
         {
           "at": 2.4,
-          "visible": 16
+          "visible": 16,
+          "text": "吗？"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -1504,94 +1561,114 @@
       "events": [
         "start"
       ],
-      "caption": "从现在开始，考研英语，一词一词给我拿下。",
-      "title": "从现在开始，考研英语，一词一词给我拿下。",
+      "caption": "从现在开始，一题一题给我拿下。",
+      "title": "从现在开始，一题一题给我拿下。",
       "file": "ky_start.ogg",
       "duration": 2.96,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "从"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "现"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "在"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": ""
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "开"
         },
         {
           "at": 0.88,
-          "visible": 7
+          "visible": 7,
+          "text": "始"
         },
         {
           "at": 1.04,
-          "visible": 8
+          "visible": 8,
+          "text": "，"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": ""
         },
         {
           "at": 1.36,
-          "visible": 10
+          "visible": 10,
+          "text": "一"
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "题"
         },
         {
           "at": 1.52,
-          "visible": 12
+          "visible": 12,
+          "text": "一"
         },
         {
           "at": 1.72,
-          "visible": 13
+          "visible": 13,
+          "text": ""
         },
         {
           "at": 1.92,
-          "visible": 14
+          "visible": 14,
+          "text": "题"
         },
         {
-          "at": 2.0,
-          "visible": 15
+          "at": 2,
+          "visible": 15,
+          "text": "给"
         },
         {
           "at": 2.16,
-          "visible": 16
+          "visible": 16,
+          "text": "我"
         },
         {
           "at": 2.32,
-          "visible": 17
+          "visible": 17,
+          "text": ""
         },
         {
           "at": 2.4,
-          "visible": 18
+          "visible": 18,
+          "text": "拿"
         },
         {
           "at": 2.48,
-          "visible": 19
+          "visible": 19,
+          "text": "下"
         },
         {
           "at": 2.48,
-          "visible": 20
+          "visible": 20,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -1605,102 +1682,124 @@
       "events": [
         "start"
       ],
-      "caption": "英语一也好，英语二也好，先把眼前这个词拼对。",
-      "title": "英语一也好，英语二也好，先把眼前这个词拼对。",
+      "caption": "语文也好，数学也好，先把眼前这道题做对。",
+      "title": "语文也好，数学也好，先把眼前这道题做对。",
       "file": "ky_start_two.ogg",
       "duration": 3.2,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "语"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "文"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "也"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": "好"
         },
         {
           "at": 0.8,
-          "visible": 6
+          "visible": 6,
+          "text": "，"
         },
         {
           "at": 0.8,
-          "visible": 7
+          "visible": 7,
+          "text": "数"
         },
         {
           "at": 0.96,
-          "visible": 8
+          "visible": 8,
+          "text": "学"
         },
         {
           "at": 1.12,
-          "visible": 9
+          "visible": 9,
+          "text": "也"
         },
         {
           "at": 1.28,
-          "visible": 10
+          "visible": 10,
+          "text": "好"
         },
         {
           "at": 1.44,
-          "visible": 11
+          "visible": 11,
+          "text": "，"
         },
         {
           "at": 1.6,
-          "visible": 12
+          "visible": 12,
+          "text": ""
         },
         {
           "at": 1.6,
-          "visible": 13
+          "visible": 13,
+          "text": "先"
         },
         {
           "at": 1.68,
-          "visible": 14
+          "visible": 14,
+          "text": "把"
         },
         {
           "at": 1.84,
-          "visible": 15
+          "visible": 15,
+          "text": "眼"
         },
         {
-          "at": 2.0,
-          "visible": 16
+          "at": 2,
+          "visible": 16,
+          "text": "前"
         },
         {
           "at": 2.24,
-          "visible": 17
+          "visible": 17,
+          "text": "这"
         },
         {
           "at": 2.4,
-          "visible": 18
+          "visible": 18,
+          "text": "道"
         },
         {
           "at": 2.48,
-          "visible": 19
+          "visible": 19,
+          "text": "题"
         },
         {
           "at": 2.56,
-          "visible": 20
+          "visible": 20,
+          "text": "做"
         },
         {
           "at": 2.72,
-          "visible": 21
+          "visible": 21,
+          "text": "对"
         },
         {
           "at": 2.72,
-          "visible": 22
+          "visible": 22,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -1714,82 +1813,99 @@
       "events": [
         "miss"
       ],
-      "caption": "这个词真题里见过多少次了？重新拼。",
-      "title": "这个词真题里见过多少次了？重新拼。",
+      "caption": "这道题错过多少回了？再做一遍。",
+      "title": "这道题错过多少回了？再做一遍。",
       "file": "ky_miss_again.ogg",
       "duration": 2.96,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "这"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "道"
         },
         {
           "at": 0.56,
-          "visible": 4
+          "visible": 4,
+          "text": "题"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": "错"
         },
         {
           "at": 0.8,
-          "visible": 6
+          "visible": 6,
+          "text": "过"
         },
         {
           "at": 0.88,
-          "visible": 7
+          "visible": 7,
+          "text": "多"
         },
         {
           "at": 1.04,
-          "visible": 8
+          "visible": 8,
+          "text": "少"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": ""
         },
         {
           "at": 1.36,
-          "visible": 10
+          "visible": 10,
+          "text": "回"
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "了"
         },
         {
           "at": 1.68,
-          "visible": 12
+          "visible": 12,
+          "text": "？"
         },
         {
           "at": 1.92,
-          "visible": 13
+          "visible": 13,
+          "text": "再"
         },
         {
           "at": 1.92,
-          "visible": 14
+          "visible": 14,
+          "text": "做"
         },
         {
           "at": 2.08,
-          "visible": 15
+          "visible": 15,
+          "text": "一"
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "遍"
         },
         {
           "at": 2.24,
-          "visible": 17
+          "visible": 17,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -1803,90 +1919,109 @@
       "events": [
         "hint"
       ],
-      "caption": "看清词义，别一看到提示就以为自己会了。",
-      "title": "看清词义，别一看到提示就以为自己会了。",
+      "caption": "看清题干，别一看到提示就以为自己会了。",
+      "title": "看清题干，别一看到提示就以为自己会了。",
       "file": "ky_hint.ogg",
       "duration": 3.12,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "看"
         },
         {
           "at": 0.24,
-          "visible": 2
+          "visible": 2,
+          "text": "清"
         },
         {
           "at": 0.4,
-          "visible": 3
+          "visible": 3,
+          "text": "题"
         },
         {
           "at": 0.64,
-          "visible": 4
+          "visible": 4,
+          "text": "干"
         },
         {
           "at": 0.88,
-          "visible": 5
+          "visible": 5,
+          "text": "，"
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "别"
         },
         {
           "at": 1.04,
-          "visible": 7
+          "visible": 7,
+          "text": "一"
         },
         {
           "at": 1.2,
-          "visible": 8
+          "visible": 8,
+          "text": "看"
         },
         {
           "at": 1.36,
-          "visible": 9
+          "visible": 9,
+          "text": "到"
         },
         {
           "at": 1.52,
-          "visible": 10
+          "visible": 10,
+          "text": "提"
         },
         {
           "at": 1.68,
-          "visible": 11
+          "visible": 11,
+          "text": "示"
         },
         {
           "at": 1.84,
-          "visible": 12
+          "visible": 12,
+          "text": "就"
         },
         {
           "at": 1.92,
-          "visible": 13
+          "visible": 13,
+          "text": "以"
         },
         {
           "at": 2.08,
-          "visible": 14
+          "visible": 14,
+          "text": "为"
         },
         {
           "at": 2.24,
-          "visible": 15
+          "visible": 15,
+          "text": "自"
         },
         {
           "at": 2.4,
-          "visible": 16
+          "visible": 16,
+          "text": "己"
         },
         {
           "at": 2.56,
-          "visible": 17
+          "visible": 17,
+          "text": "会"
         },
         {
           "at": 2.72,
-          "visible": 18
+          "visible": 18,
+          "text": "了"
         },
         {
           "at": 2.72,
-          "visible": 19
+          "visible": 19,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -1900,86 +2035,104 @@
       "events": [
         "hurt"
       ],
-      "caption": "敌人都打上来了，你的单词还没想起来？",
-      "title": "敌人都打上来了，你的单词还没想起来？",
+      "caption": "敌人都打上来了，这道题还没想出来？",
+      "title": "敌人都打上来了，这道题还没想出来？",
       "file": "ky_hurt.ogg",
       "duration": 2.96,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "敌"
         },
         {
           "at": 0.4,
-          "visible": 3
+          "visible": 3,
+          "text": "人"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "都"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": "打"
         },
         {
           "at": 0.8,
-          "visible": 6
+          "visible": 6,
+          "text": "上"
         },
         {
           "at": 0.96,
-          "visible": 7
+          "visible": 7,
+          "text": "来"
         },
         {
           "at": 1.2,
-          "visible": 8
+          "visible": 8,
+          "text": "了"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": "，"
         },
         {
           "at": 1.28,
-          "visible": 10
+          "visible": 10,
+          "text": "这"
         },
         {
           "at": 1.44,
-          "visible": 11
+          "visible": 11,
+          "text": "道"
         },
         {
           "at": 1.6,
-          "visible": 12
+          "visible": 12,
+          "text": "题"
         },
         {
           "at": 1.76,
-          "visible": 13
+          "visible": 13,
+          "text": "还"
         },
         {
           "at": 1.92,
-          "visible": 14
+          "visible": 14,
+          "text": "没"
         },
         {
           "at": 2.08,
-          "visible": 15
+          "visible": 15,
+          "text": "想"
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "出"
         },
         {
           "at": 2.4,
-          "visible": 17
+          "visible": 17,
+          "text": "来"
         },
         {
           "at": 2.4,
-          "visible": 18
+          "visible": 18,
+          "text": "？"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -1993,78 +2146,94 @@
       "events": [
         "combo"
       ],
-      "caption": "四连击！考研词汇，就得这么拿下。",
-      "title": "四连击！考研词汇，就得这么拿下。",
+      "caption": "四连击！这就是练出来的手速。",
+      "title": "四连击！这就是练出来的手速。",
       "file": "ky_combo.ogg",
       "duration": 2.64,
       "cues": [
         {
           "at": 0.16,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.32,
-          "visible": 2
+          "visible": 2,
+          "text": "四"
         },
         {
           "at": 0.48,
-          "visible": 3
+          "visible": 3,
+          "text": "连"
         },
         {
           "at": 0.8,
-          "visible": 4
+          "visible": 4,
+          "text": "击"
         },
         {
           "at": 0.8,
-          "visible": 5
+          "visible": 5,
+          "text": "！"
         },
         {
           "at": 0.96,
-          "visible": 6
+          "visible": 6,
+          "text": "这"
         },
         {
           "at": 1.12,
-          "visible": 7
+          "visible": 7,
+          "text": "就"
         },
         {
           "at": 1.36,
-          "visible": 8
+          "visible": 8,
+          "text": "是"
         },
         {
           "at": 1.52,
-          "visible": 9
+          "visible": 9,
+          "text": ""
         },
         {
           "at": 1.52,
-          "visible": 10
+          "visible": 10,
+          "text": "练"
         },
         {
           "at": 1.68,
-          "visible": 11
+          "visible": 11,
+          "text": "出"
         },
         {
           "at": 1.84,
-          "visible": 12
+          "visible": 12,
+          "text": "来"
         },
         {
-          "at": 2.0,
-          "visible": 13
+          "at": 2,
+          "visible": 13,
+          "text": "的"
         },
         {
           "at": 2.08,
-          "visible": 14
+          "visible": 14,
+          "text": "手"
         },
         {
           "at": 2.24,
-          "visible": 15
+          "visible": 15,
+          "text": "速"
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2078,90 +2247,109 @@
       "events": [
         "combo"
       ],
-      "caption": "可以啊，孩子。这个状态，上考场也别丢。",
-      "title": "可以啊，孩子。这个状态，上考场也别丢。",
+      "caption": "可以啊，孩子。这个状态，考试也别丢。",
+      "title": "可以啊，孩子。这个状态，考试也别丢。",
       "file": "ky_combo_two.ogg",
       "duration": 2.64,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.24,
-          "visible": 2
+          "visible": 2,
+          "text": "可"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "以"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "啊"
         },
         {
           "at": 0.48,
-          "visible": 5
+          "visible": 5,
+          "text": "，"
         },
         {
           "at": 0.56,
-          "visible": 6
+          "visible": 6,
+          "text": "孩"
         },
         {
           "at": 0.8,
-          "visible": 7
+          "visible": 7,
+          "text": "子"
         },
         {
           "at": 0.8,
-          "visible": 8
+          "visible": 8,
+          "text": "。"
         },
         {
           "at": 0.96,
-          "visible": 9
+          "visible": 9,
+          "text": "这"
         },
         {
           "at": 1.12,
-          "visible": 10
+          "visible": 10,
+          "text": "个"
         },
         {
           "at": 1.28,
-          "visible": 11
+          "visible": 11,
+          "text": "状"
         },
         {
           "at": 1.44,
-          "visible": 12
+          "visible": 12,
+          "text": "态"
         },
         {
           "at": 1.44,
-          "visible": 13
+          "visible": 13,
+          "text": "，"
         },
         {
           "at": 1.68,
-          "visible": 14
+          "visible": 14,
+          "text": "考"
         },
         {
           "at": 1.84,
-          "visible": 15
+          "visible": 15,
+          "text": "试"
         },
         {
-          "at": 2.0,
-          "visible": 16
+          "at": 2,
+          "visible": 16,
+          "text": "也"
         },
         {
           "at": 2.16,
-          "visible": 17
+          "visible": 17,
+          "text": "别"
         },
         {
           "at": 2.24,
-          "visible": 18
+          "visible": 18,
+          "text": "丢"
         },
         {
           "at": 2.24,
-          "visible": 19
+          "visible": 19,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2175,74 +2363,89 @@
       "events": [
         "ultimate"
       ],
-      "caption": "整句写对了！长难句也给我拿下。",
-      "title": "整句写对了！长难句也给我拿下。",
+      "caption": "整题做对了！再难的也给我拿下。",
+      "title": "整题做对了！再难的也给我拿下。",
       "file": "ky_ultimate.ogg",
       "duration": 2.32,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "整"
         },
         {
           "at": 0.32,
-          "visible": 2
+          "visible": 2,
+          "text": "题"
         },
         {
           "at": 0.48,
-          "visible": 3
+          "visible": 3,
+          "text": "做"
         },
         {
           "at": 0.64,
-          "visible": 4
+          "visible": 4,
+          "text": "对"
         },
         {
           "at": 0.8,
-          "visible": 5
+          "visible": 5,
+          "text": "了"
         },
         {
           "at": 0.96,
-          "visible": 6
+          "visible": 6,
+          "text": "！"
         },
         {
           "at": 0.96,
-          "visible": 7
+          "visible": 7,
+          "text": "再"
         },
         {
           "at": 1.12,
-          "visible": 8
+          "visible": 8,
+          "text": "难"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": "的"
         },
         {
           "at": 1.36,
-          "visible": 10
+          "visible": 10,
+          "text": "也"
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "给"
         },
         {
           "at": 1.6,
-          "visible": 12
+          "visible": 12,
+          "text": "我"
         },
         {
           "at": 1.76,
-          "visible": 13
+          "visible": 13,
+          "text": "拿"
         },
         {
           "at": 1.84,
-          "visible": 14
+          "visible": 14,
+          "text": "下"
         },
         {
           "at": 1.84,
-          "visible": 15
+          "visible": 15,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2256,94 +2459,114 @@
       "events": [
         "warded"
       ],
-      "caption": "最后一道防线了。攒满能量，把整句写出来。",
-      "title": "最后一道防线了。攒满能量，把整句写出来。",
+      "caption": "最后一道防线了。攒满能量，把整题做出来。",
+      "title": "最后一道防线了。攒满能量，把整题做出来。",
       "file": "ky_warded.ogg",
       "duration": 2.88,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "最"
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "后"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "一"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "道"
         },
         {
           "at": 0.56,
-          "visible": 5
+          "visible": 5,
+          "text": "防"
         },
         {
           "at": 0.72,
-          "visible": 6
+          "visible": 6,
+          "text": "线"
         },
         {
           "at": 0.96,
-          "visible": 7
+          "visible": 7,
+          "text": "了"
         },
         {
           "at": 1.2,
-          "visible": 8
+          "visible": 8,
+          "text": "。"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": "攒"
         },
         {
           "at": 1.36,
-          "visible": 10
+          "visible": 10,
+          "text": "满"
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "能"
         },
         {
           "at": 1.6,
-          "visible": 12
+          "visible": 12,
+          "text": "量"
         },
         {
           "at": 1.84,
-          "visible": 13
+          "visible": 13,
+          "text": "，"
         },
         {
           "at": 1.84,
-          "visible": 14
+          "visible": 14,
+          "text": "把"
         },
         {
-          "at": 2.0,
-          "visible": 15
+          "at": 2,
+          "visible": 15,
+          "text": "整"
         },
         {
           "at": 2.16,
-          "visible": 16
+          "visible": 16,
+          "text": "题"
         },
         {
           "at": 2.32,
-          "visible": 17
+          "visible": 17,
+          "text": "做"
         },
         {
           "at": 2.48,
-          "visible": 18
+          "visible": 18,
+          "text": "出"
         },
         {
           "at": 2.64,
-          "visible": 19
+          "visible": 19,
+          "text": "来"
         },
         {
           "at": 2.64,
-          "visible": 20
+          "visible": 20,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2357,86 +2580,104 @@
       "events": [
         "victory"
       ],
-      "caption": "这轮拿下了。明天还能默写，才算真会。",
-      "title": "这轮拿下了。明天还能默写，才算真会。",
+      "caption": "这轮拿下了。明天还能答对，才算真会。",
+      "title": "这轮拿下了。明天还能答对，才算真会。",
       "file": "ky_victory.ogg",
       "duration": 2.88,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "这"
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "轮"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "拿"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "下"
         },
         {
           "at": 0.72,
-          "visible": 5
+          "visible": 5,
+          "text": "了"
         },
         {
           "at": 0.96,
-          "visible": 6
+          "visible": 6,
+          "text": "。"
         },
         {
           "at": 0.96,
-          "visible": 7
+          "visible": 7,
+          "text": "明"
         },
         {
           "at": 1.12,
-          "visible": 8
+          "visible": 8,
+          "text": "天"
         },
         {
           "at": 1.36,
-          "visible": 9
+          "visible": 9,
+          "text": "还"
         },
         {
           "at": 1.52,
-          "visible": 10
+          "visible": 10,
+          "text": "能"
         },
         {
           "at": 1.68,
-          "visible": 11
+          "visible": 11,
+          "text": "答"
         },
         {
           "at": 1.84,
-          "visible": 12
+          "visible": 12,
+          "text": "对"
         },
         {
           "at": 2.08,
-          "visible": 13
+          "visible": 13,
+          "text": "，"
         },
         {
           "at": 2.08,
-          "visible": 14
+          "visible": 14,
+          "text": "才"
         },
         {
           "at": 2.16,
-          "visible": 15
+          "visible": 15,
+          "text": "算"
         },
         {
           "at": 2.32,
-          "visible": 16
+          "visible": 16,
+          "text": "真"
         },
         {
           "at": 2.56,
-          "visible": 17
+          "visible": 17,
+          "text": "会"
         },
         {
           "at": 2.56,
-          "visible": 18
+          "visible": 18,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2450,90 +2691,109 @@
       "events": [
         "defeat"
       ],
-      "caption": "回家吧，孩子。把考研错词练熟，再回来。",
-      "title": "回家吧，孩子。把考研错词练熟，再回来。",
+      "caption": "回家吧，孩子。把错题练熟，再回来。",
+      "title": "回家吧，孩子。把错题练熟，再回来。",
       "file": "ky_defeat.ogg",
       "duration": 2.56,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "回"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "家"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "吧"
         },
         {
           "at": 0.48,
-          "visible": 5
+          "visible": 5,
+          "text": "，"
         },
         {
           "at": 0.64,
-          "visible": 6
+          "visible": 6,
+          "text": "孩"
         },
         {
           "at": 0.8,
-          "visible": 7
+          "visible": 7,
+          "text": "子"
         },
         {
           "at": 0.8,
-          "visible": 8
+          "visible": 8,
+          "text": "。"
         },
         {
           "at": 0.96,
-          "visible": 9
+          "visible": 9,
+          "text": "把"
         },
         {
           "at": 1.12,
-          "visible": 10
+          "visible": 10,
+          "text": ""
         },
         {
           "at": 1.28,
-          "visible": 11
+          "visible": 11,
+          "text": "错"
         },
         {
           "at": 1.44,
-          "visible": 12
+          "visible": 12,
+          "text": "题"
         },
         {
           "at": 1.6,
-          "visible": 13
+          "visible": 13,
+          "text": "练"
         },
         {
           "at": 1.76,
-          "visible": 14
+          "visible": 14,
+          "text": "熟"
         },
         {
-          "at": 2.0,
-          "visible": 15
+          "at": 2,
+          "visible": 15,
+          "text": "，"
         },
         {
-          "at": 2.0,
-          "visible": 16
+          "at": 2,
+          "visible": 16,
+          "text": "再"
         },
         {
           "at": 2.08,
-          "visible": 17
+          "visible": 17,
+          "text": "回"
         },
         {
           "at": 2.24,
-          "visible": 18
+          "visible": 18,
+          "text": "来"
         },
         {
           "at": 2.24,
-          "visible": 19
+          "visible": 19,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2547,90 +2807,109 @@
       "events": [
         "collection"
       ],
-      "caption": "这都是你的考研错词。收藏了不等于会了。",
-      "title": "这都是你的考研错词。收藏了不等于会了。",
+      "caption": "这都是你的错题。收藏了不等于会了。",
+      "title": "这都是你的错题。收藏了不等于会了。",
       "file": "ky_collection.ogg",
       "duration": 2.88,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "这"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "都"
         },
         {
           "at": 0.4,
-          "visible": 4
+          "visible": 4,
+          "text": "是"
         },
         {
           "at": 0.56,
-          "visible": 5
+          "visible": 5,
+          "text": "你"
         },
         {
           "at": 0.64,
-          "visible": 6
+          "visible": 6,
+          "text": "的"
         },
         {
           "at": 0.8,
-          "visible": 7
+          "visible": 7,
+          "text": "错"
         },
         {
           "at": 0.96,
-          "visible": 8
+          "visible": 8,
+          "text": "题"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": "。"
         },
         {
           "at": 1.52,
-          "visible": 10
+          "visible": 10,
+          "text": ""
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "收"
         },
         {
           "at": 1.68,
-          "visible": 12
+          "visible": 12,
+          "text": "藏"
         },
         {
           "at": 1.92,
-          "visible": 13
+          "visible": 13,
+          "text": "了"
         },
         {
-          "at": 2.0,
-          "visible": 14
+          "at": 2,
+          "visible": 14,
+          "text": "不"
         },
         {
           "at": 2.16,
-          "visible": 15
+          "visible": 15,
+          "text": "等"
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "于"
         },
         {
           "at": 2.4,
-          "visible": 17
+          "visible": 17,
+          "text": "会"
         },
         {
           "at": 2.64,
-          "visible": 18
+          "visible": 18,
+          "text": "了"
         },
         {
           "at": 2.64,
-          "visible": 19
+          "visible": 19,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2644,86 +2923,104 @@
       "events": [
         "return"
       ],
-      "caption": "又梦见上岸了？先把这场考研训练打完。",
-      "title": "又梦见上岸了？先把这场考研训练打完。",
+      "caption": "又梦见通关了？先把这场训练打完。",
+      "title": "又梦见通关了？先把这场训练打完。",
       "file": "ky_return.ogg",
       "duration": 3.04,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "又"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "梦"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "见"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": "通"
         },
         {
           "at": 0.8,
-          "visible": 6
+          "visible": 6,
+          "text": "关"
         },
         {
           "at": 1.12,
-          "visible": 7
+          "visible": 7,
+          "text": "了"
         },
         {
           "at": 1.12,
-          "visible": 8
+          "visible": 8,
+          "text": "？"
         },
         {
           "at": 1.2,
-          "visible": 9
+          "visible": 9,
+          "text": "先"
         },
         {
           "at": 1.36,
-          "visible": 10
+          "visible": 10,
+          "text": ""
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "把"
         },
         {
           "at": 1.68,
-          "visible": 12
+          "visible": 12,
+          "text": "这"
         },
         {
           "at": 1.92,
-          "visible": 13
+          "visible": 13,
+          "text": "场"
         },
         {
           "at": 2.08,
-          "visible": 14
+          "visible": 14,
+          "text": "训"
         },
         {
           "at": 2.24,
-          "visible": 15
+          "visible": 15,
+          "text": "练"
         },
         {
           "at": 2.4,
-          "visible": 16
+          "visible": 16,
+          "text": "打"
         },
         {
           "at": 2.48,
-          "visible": 17
+          "visible": 17,
+          "text": "完"
         },
         {
           "at": 2.48,
-          "visible": 18
+          "visible": 18,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2737,90 +3034,109 @@
       "events": [
         "map"
       ],
-      "caption": "考研这条路，一关一关过。别想着跳过去。",
-      "title": "考研这条路，一关一关过。别想着跳过去。",
+      "caption": "这条路，一关一关过。别想着跳过去。",
+      "title": "这条路，一关一关过。别想着跳过去。",
       "file": "ky_map.ogg",
       "duration": 2.8,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "这"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "条"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "路"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": "，"
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "一"
         },
         {
           "at": 0.88,
-          "visible": 7
+          "visible": 7,
+          "text": "关"
         },
         {
           "at": 1.12,
-          "visible": 8
+          "visible": 8,
+          "text": "一"
         },
         {
           "at": 1.28,
-          "visible": 9
+          "visible": 9,
+          "text": "关"
         },
         {
           "at": 1.36,
-          "visible": 10
+          "visible": 10,
+          "text": ""
         },
         {
           "at": 1.52,
-          "visible": 11
+          "visible": 11,
+          "text": "过"
         },
         {
           "at": 1.76,
-          "visible": 12
+          "visible": 12,
+          "text": "。"
         },
         {
           "at": 1.76,
-          "visible": 13
+          "visible": 13,
+          "text": "别"
         },
         {
           "at": 1.92,
-          "visible": 14
+          "visible": 14,
+          "text": "想"
         },
         {
           "at": 2.08,
-          "visible": 15
+          "visible": 15,
+          "text": "着"
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "跳"
         },
         {
           "at": 2.4,
-          "visible": 17
+          "visible": 17,
+          "text": "过"
         },
         {
           "at": 2.48,
-          "visible": 18
+          "visible": 18,
+          "text": "去"
         },
         {
           "at": 2.48,
-          "visible": 19
+          "visible": 19,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2834,90 +3150,109 @@
       "events": [
         "operators"
       ],
-      "caption": "干员挑好了？考研单词不会，可别怪装备。",
-      "title": "干员挑好了？考研单词不会，可别怪装备。",
+      "caption": "干员挑好了？题不会做，可别怪装备。",
+      "title": "干员挑好了？题不会做，可别怪装备。",
       "file": "ky_operators.ogg",
       "duration": 3.04,
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "干"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "员"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "挑"
         },
         {
           "at": 0.64,
-          "visible": 5
+          "visible": 5,
+          "text": "好"
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "了"
         },
         {
           "at": 0.88,
-          "visible": 7
+          "visible": 7,
+          "text": "？"
         },
         {
           "at": 1.04,
-          "visible": 8
+          "visible": 8,
+          "text": "题"
         },
         {
           "at": 1.28,
-          "visible": 9
+          "visible": 9,
+          "text": "不"
         },
         {
           "at": 1.44,
-          "visible": 10
+          "visible": 10,
+          "text": ""
         },
         {
           "at": 1.6,
-          "visible": 11
+          "visible": 11,
+          "text": "会"
         },
         {
           "at": 1.68,
-          "visible": 12
+          "visible": 12,
+          "text": "做"
         },
         {
           "at": 1.92,
-          "visible": 13
+          "visible": 13,
+          "text": "，"
         },
         {
           "at": 1.92,
-          "visible": 14
+          "visible": 14,
+          "text": "可"
         },
         {
           "at": 2.08,
-          "visible": 15
+          "visible": 15,
+          "text": "别"
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "怪"
         },
         {
           "at": 2.48,
-          "visible": 17
+          "visible": 17,
+          "text": "装"
         },
         {
           "at": 2.64,
-          "visible": 18
+          "visible": 18,
+          "text": "备"
         },
         {
           "at": 2.64,
-          "visible": 19
+          "visible": 19,
+          "text": "。"
         }
       ],
-      "group": "考研复刻",
-      "scope": "ky",
+      "group": "学习引导",
+      "scope": "general",
       "audio_kind": "reference_synthesis",
       "source": "https://www.bilibili.com/video/BV1hTnb6XEju/",
       "source_start": 38.13,
@@ -2928,8 +3263,8 @@
     },
     {
       "id": "uploaded_english",
-      "title": "天空属于哈夫克，英语属于学习。",
-      "caption": "天空属于哈夫克，英语属于学习。",
+      "title": "天空属于哈夫克，知识属于学习。",
+      "caption": "天空属于哈夫克，知识属于学习。",
       "events": [
         "welcome"
       ],
@@ -2939,68 +3274,84 @@
       "duration": 3.894917,
       "cues": [
         {
-          "at": 0.0,
-          "visible": 1
+          "at": 0,
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.46,
-          "visible": 2
+          "visible": 2,
+          "text": "天"
         },
         {
           "at": 0.74,
-          "visible": 3
+          "visible": 3,
+          "text": "空"
         },
         {
           "at": 0.98,
-          "visible": 4
+          "visible": 4,
+          "text": "属"
         },
         {
           "at": 1.08,
-          "visible": 5
+          "visible": 5,
+          "text": "于"
         },
         {
           "at": 1.3,
-          "visible": 6
+          "visible": 6,
+          "text": "哈"
         },
         {
           "at": 1.5,
-          "visible": 7
+          "visible": 7,
+          "text": "夫"
         },
         {
           "at": 1.5,
-          "visible": 8
+          "visible": 8,
+          "text": "克"
         },
         {
           "at": 2.06,
-          "visible": 9
+          "visible": 9,
+          "text": "，"
         },
         {
           "at": 2.32,
-          "visible": 10
+          "visible": 10,
+          "text": "知"
         },
         {
           "at": 2.5,
-          "visible": 11
+          "visible": 11,
+          "text": "识"
         },
         {
           "at": 2.74,
-          "visible": 12
+          "visible": 12,
+          "text": "属"
         },
         {
           "at": 2.88,
-          "visible": 13
+          "visible": 13,
+          "text": "于"
         },
         {
           "at": 3.1,
-          "visible": 14
+          "visible": 14,
+          "text": "学"
         },
         {
           "at": 3.3,
-          "visible": 15
+          "visible": 15,
+          "text": "习"
         },
         {
           "at": 3.5,
-          "visible": 16
+          "visible": 16,
+          "text": "。"
         }
       ],
       "audio_kind": "source_recording",
@@ -3085,8 +3436,8 @@
     },
     {
       "id": "guide_plan_alt",
-      "title": "先选词书，再看今天的计划。别光看，动手记。",
-      "caption": "先选词书，再看今天的计划。别光看，动手记。",
+      "title": "先选题包，再看今天的计划。别光看，动手做。",
+      "caption": "先选题包，再看今天的计划。别光看，动手做。",
       "events": [
         "plan_select"
       ],
@@ -3097,87 +3448,108 @@
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "先"
         },
         {
           "at": 0.24,
-          "visible": 2
+          "visible": 2,
+          "text": "选"
         },
         {
           "at": 0.4,
-          "visible": 3
+          "visible": 3,
+          "text": "题"
         },
         {
           "at": 0.56,
-          "visible": 4
+          "visible": 4,
+          "text": "包"
         },
         {
           "at": 0.88,
-          "visible": 5
+          "visible": 5,
+          "text": "，"
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "再"
         },
         {
           "at": 1.04,
-          "visible": 7
+          "visible": 7,
+          "text": "看"
         },
         {
           "at": 1.2,
-          "visible": 8
+          "visible": 8,
+          "text": "今"
         },
         {
           "at": 1.36,
-          "visible": 9
+          "visible": 9,
+          "text": "天"
         },
         {
           "at": 1.52,
-          "visible": 10
+          "visible": 10,
+          "text": "的"
         },
         {
           "at": 1.6,
-          "visible": 11
+          "visible": 11,
+          "text": "计"
         },
         {
           "at": 1.76,
-          "visible": 12
+          "visible": 12,
+          "text": "划"
         },
         {
-          "at": 2.0,
-          "visible": 13
+          "at": 2,
+          "visible": 13,
+          "text": "。"
         },
         {
-          "at": 2.0,
-          "visible": 14
+          "at": 2,
+          "visible": 14,
+          "text": "别"
         },
         {
           "at": 2.16,
-          "visible": 15
+          "visible": 15,
+          "text": "光"
         },
         {
           "at": 2.32,
-          "visible": 16
+          "visible": 16,
+          "text": "看"
         },
         {
           "at": 2.56,
-          "visible": 17
+          "visible": 17,
+          "text": "，"
         },
         {
           "at": 2.56,
-          "visible": 18
+          "visible": 18,
+          "text": "动"
         },
         {
           "at": 2.72,
-          "visible": 19
+          "visible": 19,
+          "text": "手"
         },
         {
           "at": 2.88,
-          "visible": 20
+          "visible": 20,
+          "text": "做"
         },
         {
           "at": 2.88,
-          "visible": 21
+          "visible": 21,
+          "text": "。"
         }
       ],
       "audio_kind": "reference_synthesis",
@@ -3188,8 +3560,8 @@
     },
     {
       "id": "guide_new",
-      "title": "今天先学这组新词。看清词义，听完读音，等会儿遮住英文再写一遍。",
-      "caption": "今天先学这组新词。看清词义，听完读音，等会儿遮住英文再写一遍。",
+      "title": "今天先学一组新题。看清题干，一道一道来。",
+      "caption": "今天先学一组新题。看清题干，一道一道来。",
       "events": [
         "daily_new"
       ],
@@ -3200,127 +3572,158 @@
       "cues": [
         {
           "at": 0.16,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.32,
-          "visible": 2
+          "visible": 2,
+          "text": "今"
         },
         {
           "at": 0.48,
-          "visible": 3
+          "visible": 3,
+          "text": ""
         },
         {
           "at": 0.72,
-          "visible": 4
+          "visible": 4,
+          "text": "天"
         },
         {
           "at": 0.88,
-          "visible": 5
+          "visible": 5,
+          "text": "先"
         },
         {
           "at": 1.12,
-          "visible": 6
+          "visible": 6,
+          "text": ""
         },
         {
           "at": 1.28,
-          "visible": 7
+          "visible": 7,
+          "text": "学"
         },
         {
           "at": 1.44,
-          "visible": 8
+          "visible": 8,
+          "text": "一"
         },
         {
-          "at": 2.0,
-          "visible": 9
+          "at": 2,
+          "visible": 9,
+          "text": ""
         },
         {
-          "at": 2.0,
-          "visible": 10
+          "at": 2,
+          "visible": 10,
+          "text": "组"
         },
         {
           "at": 2.24,
-          "visible": 11
+          "visible": 11,
+          "text": "新"
         },
         {
           "at": 2.48,
-          "visible": 12
+          "visible": 12,
+          "text": ""
         },
         {
           "at": 2.64,
-          "visible": 13
+          "visible": 13,
+          "text": "题"
         },
         {
           "at": 2.88,
-          "visible": 14
+          "visible": 14,
+          "text": "。"
         },
         {
           "at": 2.88,
-          "visible": 15
+          "visible": 15,
+          "text": ""
         },
         {
           "at": 3.12,
-          "visible": 16
+          "visible": 16,
+          "text": "看"
         },
         {
           "at": 3.28,
-          "visible": 17
+          "visible": 17,
+          "text": ""
         },
         {
           "at": 3.44,
-          "visible": 18
+          "visible": 18,
+          "text": "清"
         },
         {
           "at": 3.84,
-          "visible": 19
+          "visible": 19,
+          "text": "题"
         },
         {
           "at": 3.84,
-          "visible": 20
+          "visible": 20,
+          "text": ""
         },
         {
           "at": 4.08,
-          "visible": 21
+          "visible": 21,
+          "text": "干"
         },
         {
           "at": 4.16,
-          "visible": 22
+          "visible": 22,
+          "text": "，"
         },
         {
           "at": 4.32,
-          "visible": 23
+          "visible": 23,
+          "text": ""
         },
         {
           "at": 4.48,
-          "visible": 24
+          "visible": 24,
+          "text": "一"
         },
         {
           "at": 4.64,
-          "visible": 25
+          "visible": 25,
+          "text": "道"
         },
         {
           "at": 4.8,
-          "visible": 26
+          "visible": 26,
+          "text": ""
         },
         {
           "at": 5.04,
-          "visible": 27
+          "visible": 27,
+          "text": "一"
         },
         {
           "at": 5.28,
-          "visible": 28
+          "visible": 28,
+          "text": "道"
         },
         {
           "at": 5.52,
-          "visible": 29
+          "visible": 29,
+          "text": ""
         },
         {
           "at": 5.68,
-          "visible": 30
+          "visible": 30,
+          "text": "来"
         },
         {
           "at": 5.68,
-          "visible": 31
+          "visible": 31,
+          "text": "。"
         }
       ],
       "audio_kind": "reference_synthesis",
@@ -3466,8 +3869,8 @@
     },
     {
       "id": "guide_due",
-      "title": "先把到期的词复习了。遮住英文，想起来再写，别急着翻答案。",
-      "caption": "先把到期的词复习了。遮住英文，想起来再写，别急着翻答案。",
+      "title": "先把到期题复习完。这些是最容易忘的。",
+      "caption": "先把到期题复习完。这些是最容易忘的。",
       "events": [
         "daily_due"
       ],
@@ -3478,115 +3881,143 @@
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": ""
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "先"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": ""
         },
         {
           "at": 0.56,
-          "visible": 4
+          "visible": 4,
+          "text": "把"
         },
         {
           "at": 0.72,
-          "visible": 5
+          "visible": 5,
+          "text": "到"
         },
         {
           "at": 0.8,
-          "visible": 6
+          "visible": 6,
+          "text": ""
         },
         {
           "at": 0.96,
-          "visible": 7
+          "visible": 7,
+          "text": "期"
         },
         {
           "at": 1.2,
-          "visible": 8
+          "visible": 8,
+          "text": "题"
         },
         {
           "at": 1.36,
-          "visible": 9
+          "visible": 9,
+          "text": ""
         },
         {
           "at": 1.6,
-          "visible": 10
+          "visible": 10,
+          "text": "复"
         },
         {
           "at": 1.6,
-          "visible": 11
+          "visible": 11,
+          "text": "习"
         },
         {
           "at": 1.84,
-          "visible": 12
+          "visible": 12,
+          "text": ""
         },
         {
           "at": 1.92,
-          "visible": 13
+          "visible": 13,
+          "text": "完"
         },
         {
           "at": 2.08,
-          "visible": 14
+          "visible": 14,
+          "text": "。"
         },
         {
           "at": 2.24,
-          "visible": 15
+          "visible": 15,
+          "text": ""
         },
         {
           "at": 2.24,
-          "visible": 16
+          "visible": 16,
+          "text": "这"
         },
         {
           "at": 2.4,
-          "visible": 17
+          "visible": 17,
+          "text": ""
         },
         {
           "at": 2.56,
-          "visible": 18
+          "visible": 18,
+          "text": "些"
         },
         {
           "at": 2.72,
-          "visible": 19
+          "visible": 19,
+          "text": "是"
         },
         {
           "at": 2.8,
-          "visible": 20
+          "visible": 20,
+          "text": ""
         },
         {
           "at": 3.04,
-          "visible": 21
+          "visible": 21,
+          "text": "最"
         },
         {
           "at": 3.04,
-          "visible": 22
+          "visible": 22,
+          "text": "容"
         },
         {
           "at": 3.2,
-          "visible": 23
+          "visible": 23,
+          "text": ""
         },
         {
           "at": 3.36,
-          "visible": 24
+          "visible": 24,
+          "text": "易"
         },
         {
           "at": 3.52,
-          "visible": 25
+          "visible": 25,
+          "text": "忘"
         },
         {
           "at": 3.6,
-          "visible": 26
+          "visible": 26,
+          "text": ""
         },
         {
           "at": 3.76,
-          "visible": 27
+          "visible": 27,
+          "text": "的"
         },
         {
           "at": 3.76,
-          "visible": 28
+          "visible": 28,
+          "text": "。"
         }
       ],
       "audio_kind": "reference_synthesis",
@@ -3833,7 +4264,7 @@
       "scope": "all",
       "group": "学习引导",
       "file": "guide_done.ogg",
-      "duration": 4.0,
+      "duration": 4,
       "cues": [
         {
           "at": 0.08,
@@ -3940,8 +4371,8 @@
     },
     {
       "id": "guide_custom",
-      "title": "自主练习，按你的需要选词。到期词和错词，还是要遮住英文默写。",
-      "caption": "自主练习，按你的需要选词。到期词和错词，还是要遮住英文默写。",
+      "title": "自主练习，按你的需要选题。到期题和错题，还是要独立再做一遍。",
+      "caption": "自主练习，按你的需要选题。到期题和错题，还是要独立再做一遍。",
       "events": [
         "daily_custom"
       ],
@@ -3952,123 +4383,153 @@
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "自"
         },
         {
           "at": 0.16,
-          "visible": 2
+          "visible": 2,
+          "text": "主"
         },
         {
           "at": 0.32,
-          "visible": 3
+          "visible": 3,
+          "text": "练"
         },
         {
           "at": 0.48,
-          "visible": 4
+          "visible": 4,
+          "text": "习"
         },
         {
           "at": 0.96,
-          "visible": 5
+          "visible": 5,
+          "text": "，"
         },
         {
           "at": 0.96,
-          "visible": 6
+          "visible": 6,
+          "text": "按"
         },
         {
           "at": 1.52,
-          "visible": 7
+          "visible": 7,
+          "text": "你"
         },
         {
           "at": 1.68,
-          "visible": 8
+          "visible": 8,
+          "text": "的"
         },
         {
           "at": 1.76,
-          "visible": 9
+          "visible": 9,
+          "text": "需"
         },
         {
           "at": 1.92,
-          "visible": 10
+          "visible": 10,
+          "text": "要"
         },
         {
           "at": 2.08,
-          "visible": 11
+          "visible": 11,
+          "text": "选"
         },
         {
           "at": 2.32,
-          "visible": 12
+          "visible": 12,
+          "text": "题"
         },
         {
           "at": 3.2,
-          "visible": 13
+          "visible": 13,
+          "text": "。"
         },
         {
           "at": 3.2,
-          "visible": 14
+          "visible": 14,
+          "text": "到"
         },
         {
           "at": 3.44,
-          "visible": 15
+          "visible": 15,
+          "text": "期"
         },
         {
           "at": 3.76,
-          "visible": 16
+          "visible": 16,
+          "text": "题"
         },
         {
           "at": 3.84,
-          "visible": 17
+          "visible": 17,
+          "text": "和"
         },
         {
           "at": 3.92,
-          "visible": 18
+          "visible": 18,
+          "text": "错"
         },
         {
           "at": 4.16,
-          "visible": 19
+          "visible": 19,
+          "text": "题"
         },
         {
           "at": 4.56,
-          "visible": 20
+          "visible": 20,
+          "text": "，"
         },
         {
           "at": 4.56,
-          "visible": 21
+          "visible": 21,
+          "text": "还"
         },
         {
           "at": 4.8,
-          "visible": 22
+          "visible": 22,
+          "text": "是"
         },
         {
           "at": 4.88,
-          "visible": 23
+          "visible": 23,
+          "text": "要"
         },
         {
           "at": 5.12,
-          "visible": 24
+          "visible": 24,
+          "text": "独"
         },
         {
           "at": 5.28,
-          "visible": 25
+          "visible": 25,
+          "text": "立"
         },
         {
           "at": 5.44,
-          "visible": 26
+          "visible": 26,
+          "text": "再"
         },
         {
           "at": 5.52,
-          "visible": 27
+          "visible": 27,
+          "text": "做"
         },
         {
           "at": 5.68,
-          "visible": 28
+          "visible": 28,
+          "text": "一"
         },
         {
           "at": 5.84,
-          "visible": 29
+          "visible": 29,
+          "text": "遍"
         },
         {
           "at": 5.84,
-          "visible": 30
+          "visible": 30,
+          "text": "。"
         }
       ],
       "audio_kind": "reference_synthesis",
@@ -4079,8 +4540,8 @@
     },
     {
       "id": "guide_continue",
-      "title": "这轮还没结束，先把剩下的单词完成，再来打卡。",
-      "caption": "这轮还没结束，先把剩下的单词完成，再来打卡。",
+      "title": "这轮还没结束，先把剩下的题目完成，再来打卡。",
+      "caption": "这轮还没结束，先把剩下的题目完成，再来打卡。",
       "events": [
         "daily_continue"
       ],
@@ -4091,91 +4552,113 @@
       "cues": [
         {
           "at": 0.08,
-          "visible": 1
+          "visible": 1,
+          "text": "这"
         },
         {
           "at": 0.24,
-          "visible": 2
+          "visible": 2,
+          "text": "轮"
         },
         {
           "at": 0.4,
-          "visible": 3
+          "visible": 3,
+          "text": "还"
         },
         {
           "at": 0.56,
-          "visible": 4
+          "visible": 4,
+          "text": "没"
         },
         {
           "at": 0.72,
-          "visible": 5
+          "visible": 5,
+          "text": "结"
         },
         {
           "at": 0.88,
-          "visible": 6
+          "visible": 6,
+          "text": "束"
         },
         {
           "at": 1.28,
-          "visible": 7
+          "visible": 7,
+          "text": "，"
         },
         {
           "at": 1.28,
-          "visible": 8
+          "visible": 8,
+          "text": "先"
         },
         {
           "at": 1.44,
-          "visible": 9
+          "visible": 9,
+          "text": "把"
         },
         {
           "at": 1.6,
-          "visible": 10
+          "visible": 10,
+          "text": "剩"
         },
         {
           "at": 1.76,
-          "visible": 11
+          "visible": 11,
+          "text": "下"
         },
         {
           "at": 1.92,
-          "visible": 12
+          "visible": 12,
+          "text": "的"
         },
         {
-          "at": 2.0,
-          "visible": 13
+          "at": 2,
+          "visible": 13,
+          "text": "题"
         },
         {
           "at": 2.16,
-          "visible": 14
+          "visible": 14,
+          "text": "目"
         },
         {
           "at": 2.32,
-          "visible": 15
+          "visible": 15,
+          "text": "完"
         },
         {
           "at": 2.4,
-          "visible": 16
+          "visible": 16,
+          "text": "成"
         },
         {
           "at": 2.72,
-          "visible": 17
+          "visible": 17,
+          "text": "，"
         },
         {
           "at": 2.72,
-          "visible": 18
+          "visible": 18,
+          "text": "再"
         },
         {
           "at": 2.88,
-          "visible": 19
+          "visible": 19,
+          "text": "来"
         },
         {
           "at": 3.04,
-          "visible": 20
+          "visible": 20,
+          "text": "打"
         },
         {
           "at": 3.2,
-          "visible": 21
+          "visible": 21,
+          "text": "卡"
         },
         {
           "at": 3.2,
-          "visible": 22
+          "visible": 22,
+          "text": "。"
         }
       ],
       "audio_kind": "reference_synthesis",
@@ -4186,7 +4669,7 @@
     }
   ],
   "groups": [
-    "考研复刻",
+    "课堂原声",
     "德穆兰原声",
     "课堂原声",
     "用户原声",
@@ -4215,12 +4698,9 @@
         "delta_command",
         "local_03",
         "local_06",
-        "local_08"
-      ],
-      "ky": [
+        "local_08",
         "ky_books",
-        "ky_start_two",
-        "local_08"
+        "ky_start_two"
       ]
     },
     "books": {
@@ -4228,12 +4708,9 @@
         "delta_cet",
         "local_06",
         "delta_exam",
-        "local_08"
-      ],
-      "ky": [
+        "local_08",
         "ky_books",
-        "ky_start_two",
-        "local_08"
+        "ky_start_two"
       ]
     },
     "map": {
@@ -4241,13 +4718,9 @@
         "delta_dam",
         "local_03",
         "delta_command",
-        "local_08"
-      ],
-      "ky": [
+        "local_08",
         "ky_map",
-        "ky_start",
-        "local_03",
-        "local_08"
+        "ky_start"
       ]
     },
     "warehouse": {
@@ -4255,12 +4728,7 @@
         "delta_score",
         "local_14",
         "local_16",
-        "local_06"
-      ],
-      "ky": [
-        "delta_score",
-        "local_14",
-        "local_16",
+        "local_06",
         "ky_books"
       ]
     },
@@ -4268,57 +4736,37 @@
       "general": [
         "delta_practice",
         "local_25",
-        "local_06"
-      ],
-      "ky": [
+        "local_06",
         "ky_collection",
         "ky_hint",
-        "ky_miss_again",
-        "delta_practice"
+        "ky_miss_again"
       ]
     },
     "saved": {
       "general": [
         "local_25",
-        "local_06"
-      ],
-      "ky": [
-        "ky_hint",
-        "local_25",
-        "local_06"
+        "local_06",
+        "ky_hint"
       ]
     },
     "operators": {
       "general": [
         "delta_squad",
         "local_08",
-        "delta_command"
-      ],
-      "ky": [
-        "ky_operators",
-        "delta_squad",
-        "local_08"
+        "delta_command",
+        "ky_operators"
       ]
     },
     "arsenal": {
       "general": [
         "local_08",
         "delta_squad",
-        "delta_command"
-      ],
-      "ky": [
-        "ky_operators",
-        "local_08",
-        "delta_squad"
+        "delta_command",
+        "ky_operators"
       ]
     },
     "voices": {
       "general": [
-        "local_27",
-        "local_01",
-        "local_28"
-      ],
-      "ky": [
         "local_27",
         "local_01",
         "local_28"
@@ -4328,22 +4776,17 @@
       "general": [
         "local_25",
         "delta_practice",
-        "local_06"
-      ],
-      "ky": [
+        "local_06",
         "ky_miss_again",
         "ky_hint",
-        "ky_start_two",
-        "delta_practice"
+        "ky_start_two"
       ]
     },
     "study_all": {
       "general": [
         "local_06",
         "local_08",
-        "delta_command"
-      ],
-      "ky": [
+        "delta_command",
         "ky_start_two",
         "ky_books",
         "ky_start"
@@ -4352,20 +4795,13 @@
     "checkin": {
       "general": [
         "local_01",
-        "local_28"
-      ],
-      "ky": [
+        "local_28",
         "ky_combo_two",
-        "ky_combo",
-        "local_01"
+        "ky_combo"
       ]
     },
     "daily_due": {
       "general": [
-        "guide_due",
-        "guide_due_alt"
-      ],
-      "ky": [
         "guide_due",
         "guide_due_alt"
       ]
@@ -4373,16 +4809,10 @@
     "daily_done": {
       "general": [
         "guide_done"
-      ],
-      "ky": [
-        "guide_done"
       ]
     },
     "daily_custom": {
       "general": [
-        "guide_custom"
-      ],
-      "ky": [
         "guide_custom"
       ]
     },
@@ -4390,17 +4820,10 @@
       "general": [
         "guide_new",
         "guide_new_alt"
-      ],
-      "ky": [
-        "guide_new",
-        "guide_new_alt"
       ]
     },
     "daily_checkin": {
       "general": [
-        "guide_checkin"
-      ],
-      "ky": [
         "guide_checkin"
       ]
     },
@@ -4408,17 +4831,10 @@
       "general": [
         "guide_plan",
         "guide_plan_alt"
-      ],
-      "ky": [
-        "guide_plan",
-        "guide_plan_alt"
       ]
     },
     "daily_continue": {
       "general": [
-        "guide_continue"
-      ],
-      "ky": [
         "guide_continue"
       ]
     }

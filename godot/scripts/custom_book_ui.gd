@@ -25,11 +25,11 @@ static func count(book:Dictionary, difficulty:String) -> int:
 
 func open(h) -> void:
 	var saved=h.data.get("customBook")
-	title_draft=str(saved.name) if saved is Dictionary else "自定义词书"
+	title_draft=str(saved.name) if saved is Dictionary else "自编练习册"
 	words_draft=saved.text if saved is Dictionary else ""
 	preview_only=words_draft==null
 	preview_lines=""
-	message="当前词书已保存 %d 词，可重新导入替换整本。" % saved.count if preview_only else ""
+	message="当前题包已保存 %d 词，可重新导入替换整本。" % saved.count if preview_only else ""
 	import_failed=false
 	opened=true
 	h.error_text=""
@@ -65,7 +65,7 @@ func build(h) -> void:
 	single.size=Vector2(width,38)
 	single.max_length=16
 	single.text=title_draft
-	single.placeholder_text="词书名称"
+	single.placeholder_text="练习册名称"
 	single.name="CustomBookName"
 	single.add_theme_font_override("font",h.font)
 	single.add_theme_font_size_override("font_size",17)
@@ -100,7 +100,7 @@ func build(h) -> void:
 		import_button.focus_mode=Control.FOCUS_NONE
 		mount_web_picker(h,import_rect)
 	h.button("取消",Rect2(x+width-action_width*2-10,bottom,action_width,39),func():close(h)).name="CancelCustomBook"
-	var save_button=h.button("保存词书",Rect2(x+width-action_width,bottom,action_width,39),func():
+	var save_button=h.button("保存题包",Rect2(x+width-action_width,bottom,action_width,39),func():
 		if h.bridge.busy or import_pending or import_failed:return
 		h.error_text=""
 		message=""
@@ -115,7 +115,7 @@ func draw(h) -> void:
 	h.draw_rect(Rect2(Vector2.ZERO,canvas),T.INK)
 	h.panel(r,T.SURFACE,T.EDGE)
 	h.draw_rect(Rect2(r.position,Vector2(r.size.x,3)),T.GREEN)
-	h.text_at("自定义词书",r.position.x+18,r.position.y+39,25,T.TEXT)
+	h.text_at("自编练习册",r.position.x+18,r.position.y+39,25,T.TEXT)
 	if r.size.x>=500:
 		h.text_at("TXT / CSV / TSV / JSON · UTF-8",r.position.x+198,r.position.y+37,14,T.MUTED,r.size.x-218)
 	else:
@@ -135,7 +135,7 @@ func mount_web_picker(h,rect:Rect2) -> void:
 			input.type = 'file';
 			input.id = 'word-book-file';
 			input.accept = '.txt,.csv,.tsv,.json,text/plain,text/csv,text/tab-separated-values,application/json';
-			input.setAttribute('aria-label', '导入词书文件');
+			input.setAttribute('aria-label', '导入练习册文件');
 			control.htmlFor = input.id;
 			control.id = 'word-book-file-control';
 			Object.assign(control.style, {position:'fixed', zIndex:'12', opacity:'0', cursor:'pointer'});
@@ -182,10 +182,10 @@ func mount_web_picker(h,rect:Rect2) -> void:
 func pick_file(h) -> void:
 	if OS.has_feature("web"):return
 	var dialog=FileDialog.new()
-	dialog.title="导入自定义词书"
+	dialog.title="导入自编练习册"
 	dialog.file_mode=FileDialog.FILE_MODE_OPEN_FILE
 	dialog.access=FileDialog.ACCESS_FILESYSTEM
-	dialog.filters=PackedStringArray(["*.txt,*.csv,*.tsv,*.json ; 词书文件"])
+	dialog.filters=PackedStringArray(["*.txt,*.csv,*.tsv,*.json ; 练习册文件"])
 	h.add_child(dialog)
 	dialog.canceled.connect(dialog.queue_free)
 	dialog.file_selected.connect(func(path):
@@ -228,9 +228,9 @@ func receive_preview(h,result:Dictionary) -> void:
 	preview_lines=str(result.text)
 	preview_only=bool(result.previewOnly)
 	words_draft=imported_text if preview_only else preview_lines
-	if title_draft=="自定义词书" and not imported_name.is_empty():
+	if title_draft=="自编练习册" and not imported_name.is_empty():
 		title_draft=imported_name.get_basename().strip_edges().left(16)
-		if title_draft.is_empty():title_draft="自定义词书"
+		if title_draft.is_empty():title_draft="自编练习册"
 		var single=h.ui.get_node_or_null("CustomBookName")
 		if single:single.text=title_draft
 	imported_text=""

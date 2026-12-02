@@ -15,7 +15,7 @@ export function restoreCloudSave(bundle,options){
   if(!bundle||bundle.schema!==CLOUD_SCHEMA||bundle.version!==1)throw Error('不支持的云存档格式。');
   const profile=parseBackup(JSON.stringify(bundle.profile)),study=bundle.study;
   if(study?.version!==1||!study.settings||!study.cards||!study.days||!study.evidence||[study.cards,study.days,study.evidence].some(v=>typeof v!=='object'||Array.isArray(v)))throw Error('学习存档不完整，保留云端原数据。');
-  const id=study.settings.selectedBook??bundle.bookSettings?.selected??'cet4';
+  const id=study.settings.selectedBook??bundle.bookSettings?.selected??'';
   if(id!==CUSTOM_BOOK_ID||!profile.notebook?.customBookLocal)requireBook(id,profile);
   if(![5,10,15].includes(study.settings.batch)||![5,10,20,30].includes(study.settings.goal))throw Error('学习计划无法识别。');
   if(study.settings.answerMode!==undefined&&!Object.hasOwn(ANSWER_MODES,study.settings.answerMode))throw Error('答题方式无法识别。');
@@ -24,7 +24,7 @@ export function restoreCloudSave(bundle,options){
   session.study.data.settings.answerMode??='spelling';
   if(!Object.hasOwn(WORD_DIFFICULTIES,session.study.data.settings.difficulty))session.study.data.settings.difficulty='all';
   session.study.data.settings.selectedBook=id;
-  session.bookSettings={selected:id===CUSTOM_BOOK_ID&&!hasCustomBook(profile)?'cet4':id,recall:!!bundle.bookSettings?.recall};
+  session.bookSettings={selected:id===CUSTOM_BOOK_ID&&!hasCustomBook(profile)?'':id,recall:!!bundle.bookSettings?.recall};
   session.profile=migrateProgression(migrateRecruitment(profile,session.study));
   return session;
 }

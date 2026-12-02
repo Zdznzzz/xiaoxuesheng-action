@@ -14,7 +14,7 @@ static func build(h) -> void:
 		var step=634.0/h.data.books.size()
 		var selected=h.data.bookSettings.selected==book.id
 		if selected:available=CUSTOM.count(book,difficulty)
-		var label="自定义" if book.id=="custom" else str(book.name).replace("大学英语","").replace("英语","")
+		var label="自编" if book.id=="custom" else str(book.name)
 		h.button(label,Rect2(592+i*step,208,step-8,44),func(): h.bridge.request("book_select",{"id":book.id}),selected).add_theme_font_size_override("font_size",16)
 	h.button("中文默写",Rect2(592,296,304,44),func(): h.boss_recall=true;h.rebuild(),h.boss_recall)
 	h.button("看词练习",Rect2(912,296,306,44),func(): h.boss_recall=false;h.rebuild(),not h.boss_recall)
@@ -31,12 +31,12 @@ static func draw(h) -> void:
 	h.text_at("百词挑战",34,208,24,T.ORANGE)
 	h.draw_character("director","taunt",fmod(h.ui_time,6.0),Rect2(88,115,460,460))
 	h.panel(Rect2(32,548,500,54),T.SURFACE,T.EDGE)
-	h.text_at("100 个不同单词  /  5,000 血量",48,580,20,T.TEXT)
+	h.text_at("100 道不同题目  /  5,000 血量",48,580,20,T.TEXT)
 	h.panel(Rect2(568,134,680,468),T.SURFACE,T.EDGE)
 	h.draw_rect(Rect2(568,134,680,3),T.ORANGE)
 	var difficulty=str(h.data.study.settings.get("difficulty","all"))
 	var level=CUSTOM.LEVELS.find(difficulty)
-	h.text_at("挑战词书  /  %s  /  需 100 词" % CUSTOM.LEVEL_LABELS[maxi(0,level)],592,181,15,T.ORANGE)
+	h.text_at("挑战题包  /  %s  /  需 100 题" % CUSTOM.LEVEL_LABELS[maxi(0,level)],592,181,15,T.ORANGE)
 	h.text_at("02 / 回忆方式",592,280,15,T.ORANGE)
 	h.text_at("中文默写计独立回忆；看词、提示与纠错单独记录。",592,370,14,T.MUTED)
 	h.draw_line(Vector2(592,390),Vector2(1218,390),T.EDGE)
@@ -57,7 +57,7 @@ static func hud(h) -> void:
 	h.text_at("HP %04d / %04d" % [s.botHp,s.enemyMaxHp],432,198,11,T.MUTED,-1,true)
 	h.text_at("词汇护甲 %03d 层" % b.remaining,733,198,11,T.MUTED)
 	if b.action=="charge":
-		h.text_at("正在蓄力 · 拼对单词打断",446,293,19,T.ORANGE)
+		h.text_at("正在蓄力 · 答对题目打断",446,293,19,T.ORANGE)
 		h.bar(Rect2(446,307,342,4),1500-b.attackIn,1500,T.ORANGE)
 	elif b.staggered:
 		h.text_at("攻击已打断",504,288,22,T.GREEN)

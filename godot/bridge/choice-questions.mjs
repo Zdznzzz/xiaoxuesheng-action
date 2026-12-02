@@ -1,5 +1,5 @@
 import {wordsAtDifficulty} from './wordbooks.mjs';
-export const ANSWER_MODES=Object.freeze({spelling:'拼写单词',choose_meaning:'看单词选意思',choose_word:'看意思选单词'});
+export const ANSWER_MODES=Object.freeze({spelling:'输入作答',choose_meaning:'看题干选答案',choose_word:'看答案选题干'});
 export const isChoice=mode=>mode==='choose_meaning'||mode==='choose_word';
 /**
  * 输入模式：numkey 表示用数字键盘作答（题包里的 calc 题）。
@@ -72,7 +72,7 @@ export function publicDrag(question){
 
 /**
  * 题包题：直接使用题目自带的 options / answer。
- * 英文词书的干扰项是运行时从词池随机取的，对中文题会取到完全不相关的字，
+ * 英文题包的干扰项是运行时从词池随机取的，对中文题会取到完全不相关的字，
  * 甚至让正确答案被 shortMeaning 切碎而丢失（实测出现过选项里没有正确答案）。
  */
 export function createPackChoice(word,token){
@@ -103,9 +103,7 @@ export function createChoice(word,book,mode,token,rng=Math.random,{profile,diffi
     }
   };
   addDistractors(wordsAtDifficulty(book,profile,difficulty));
-  if(wrong.length<3&&(book==='custom'||difficulty!=='all'))
-    addDistractors(wordsAtDifficulty(difficulty==='basic'?'zk':'cet4',profile,difficulty));
-  if(wrong.length!==3)throw Error('当前词书没有足够的不同选项，请换一本词书。');
+  if(wrong.length!==3)throw Error('当前范围没有足够的不同选项，请调整难度。');
   const choices=shuffle([word,...wrong],rng).map((w,index)=>({id:token+':'+index,label:mode==='choose_meaning'?shortMeaning(w):w.word,correct:w.id===word.id}));
   return {token,mode,prompt:mode==='choose_meaning'?word.word:shortMeaning(word),phonetic:mode==='choose_meaning'?word.phonetic??'':'',options:choices,
     answered:false,selected:null,correctId:choices.find(o=>o.correct).id};

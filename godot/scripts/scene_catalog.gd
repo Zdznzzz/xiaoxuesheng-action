@@ -9,7 +9,7 @@ const SCENES={
 
 static func key_for(stage:Dictionary) -> String:
 	if stage.get("bossMode",false): return "director"
-	if stage.get("bookMode",false): return {"cet4":"dam","cet6":"valley","ky":"city"}.get(stage.get("pack","cet4"),"dam")
+	if stage.get("bookMode",false): return {"yw-g1-s1":"valley","sx-g1-s1":"dam"}.get(stage.get("pack",""),"dam")
 	var id=str(stage.get("id",""))
 	for entry in [["forest","valley"],["harbor","city"],["tower","spaceport"]]:
 		if id.begins_with(entry[0]): return entry[1]

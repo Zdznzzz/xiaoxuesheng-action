@@ -1,5 +1,5 @@
 /**
- * 题包桥接层：把 godot/data/packs/*.json 接进引擎的词书体系。
+ * 题包桥接层：把 godot/data/packs/*.json 接进引擎的题包体系。
  *
  * 引擎（wordbooks.mjs / choice-questions.mjs / session.mjs）只认识
  * {id, word, meaning, frequency, ...} 这种「单词记录」。本模块负责把
@@ -8,7 +8,7 @@
  *
  * 设计约束（需求文档 §13.5）：
  *   - 旧三枚举保留，不删不改
- *   - 题包作为独立 book id 出现，不污染英语词书
+ *   - 题包作为独立 book id 出现，不污染英语题包
  *   - 投影是有损的：drag_build / drag_sort / calc 无法用现有三模式承载，
  *     它们被标记 playable=false，留给 M2 的新 UI
  *

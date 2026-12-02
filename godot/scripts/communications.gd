@@ -5,7 +5,7 @@ const C=preload("res://scripts/currency_ui.gd")
 const SYSTEM_WIDTH=280.0
 const SYSTEM_GAP=12.0
 static var caption_cache:Dictionary={}
-const IDLE_HINTS={"battle":"看词义，记读音；完整拼写后开火。","books":"选择学习内容，确认本轮词单。","memory":"先复习到期词，再学习新词。","spirits":"查看干员战技，选择出战搭档。","collection":"回看词义与读音，把薄弱词加入复习。","result":"查看本轮表现，继续巩固薄弱词。"}
+const IDLE_HINTS={"battle":"看清题干，想好再选；答对就开火。","books":"选择题包与战区，确认本轮题目。","memory":"先复习到期题，再学习新题。","spirits":"查看干员战技，选择出战搭档。","collection":"回看词义与读音，把薄弱词加入复习。","result":"查看本轮表现，继续巩固薄弱点。"}
 
 static func presentation(h) -> Dictionary:
 	var v=h.mentor_voice

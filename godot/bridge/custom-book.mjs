@@ -2,7 +2,7 @@ import {editorLine,parseWordbook} from './wordbook-import.mjs';
 
 export {MAX_BOOK_WORDS} from './wordbook-import.mjs';
 export const CUSTOM_BOOK_ID = 'custom';
-export const CUSTOM_BOOK_NAME = '自定义词书';
+export const CUSTOM_BOOK_NAME = '自编练习册';
 const localBooks = new WeakMap();
 
 export function attachCustomBook(profile, book) {
@@ -35,9 +35,9 @@ export function activeCustomWords(profile) {
 const wordId = word => 'custom:term-' + word.replaceAll("'", '0').replaceAll(' ', '1');
 
 export function editCustomBook(previous, {name, text}, lookup = () => null) {
-  if (typeof name !== 'string') throw Error('请填写词书名称。');
+  if (typeof name !== 'string') throw Error('请填写练习册名称。');
   name = name.trim();
-  if (!name || name.length > 16 || /[\r\n]/.test(name)) throw Error('词书名称需要 1 至 16 个字符。');
+  if (!name || name.length > 16 || /[\r\n]/.test(name)) throw Error('练习册名称需要 1 至 16 个字符。');
   if (text===null && previous) return {...previous,name};
   const {rows} = parseWordbook(text,previous?.words ?? [],lookup);
   const words = rows.map(({word,meaning,old})=>({...old,id:old?.id ?? wordId(word),

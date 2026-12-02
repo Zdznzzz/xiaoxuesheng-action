@@ -14,7 +14,7 @@ static func build(h) -> void:
 		b.tooltip_text=item.status+" · "+item.meaning
 	h.button("‹ 上页",Rect2(888,516,86,26),func(): h.bridge.request("memory_page",{"page":int(m.page)-1}),false,m.get("page",0)==0).add_theme_font_size_override("font_size",13)
 	h.button("下页 ›",Rect2(1138,516,86,26),func(): h.bridge.request("memory_page",{"page":int(m.page)+1}),false,m.get("page",0)>=m.get("pages",1)-1).add_theme_font_size_override("font_size",13)
-	h.button("复习本书到期词  ›" if m.get("due",0)>0 else "当前没有到期词",Rect2(888,556,336,38),func(): h.bridge.request("review_start"),true,m.get("due",0)==0).add_theme_font_size_override("font_size",18)
+	h.button("复习本书到期题  ›" if m.get("due",0)>0 else "当前没有到期题",Rect2(888,556,336,38),func(): h.bridge.request("review_start"),true,m.get("due",0)==0).add_theme_font_size_override("font_size",18)
 
 static func draw(h) -> void:
 	var m:Dictionary=h.data.get("memory",{})
@@ -53,7 +53,7 @@ static func draw(h) -> void:
 		h.text_at("有效独立回忆 %d 次 · 跨 %d 天 · 间隔复习 %d 次" % [detail.independent,detail.recallDays,detail.spaced],64,451,13,T.GREEN)
 	else:
 		h.text_at("先学习，再绘制你的曲线。",64,224,30,T.TEXT)
-		h.wrapped("先去学习中心完成一组单词。这里会显示每个词的复习时间，跟打不直接算记牢。",Rect2(64,280,700,72),18,T.MUTED)
+		h.wrapped("先去学习中心完成一组题目。这里会显示每道题的复习时间。",Rect2(64,280,700,72),18,T.MUTED)
 	h.panel(Rect2(32,482,804,124),T.SURFACE)
 	h.text_at("未来 7 天 / 当前排期",52,507,14,T.TEXT)
 	h.text_at("曲线为估算，不是实测记忆率；排期随复习更新。",390,507,12,T.MUTED)

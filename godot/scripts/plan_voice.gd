@@ -1,14 +1,11 @@
 extends "res://scripts/voice_pack.gd"
 
-var book_id="cet4"
+## 英语题包与考试分组已移除；语音包不再按考试类型过滤。
 
-func suitable(clips_for_event:Array,book:String) -> Array:
-	if book not in ["zk","gk"]:return clips_for_event
-	return clips_for_event.filter(func(clip):
-		var caption=str(clip.get("caption",""))
-		for exam in ["四六级","四级","六级","考研"]:
-			if exam in caption:return false
-		return true)
+var book_id=""
+
+func suitable(clips_for_event:Array,_book:String) -> Array:
+	return clips_for_event
 
 func page_candidates(key:String,book:String) -> Array:
 	return suitable(super.page_candidates(key,book),book)

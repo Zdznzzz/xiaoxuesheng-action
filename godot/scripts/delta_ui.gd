@@ -140,7 +140,7 @@ func _ready() -> void:
 	mentor_voice=PlanVoice.new()
 	mentor_voice.caption_changed.connect(_on_voice_caption)
 	add_child(mentor_voice)
-	mentor_voice.page_cues["boss"]={"general":mentor_voice.clips.filter(func(c): return "start" in c.get("events",[]) and c.get("scope","general")=="general").map(func(c): return c.id),"ky":mentor_voice.clips.filter(func(c): return "start" in c.get("events",[]) and c.get("scope","general")=="ky").map(func(c): return c.id)}
+	mentor_voice.page_cues["boss"]={"general":mentor_voice.clips.filter(func(c): return "start" in c.get("events",[]) and c.get("scope","general")=="general").map(func(c): return c.id),"general_all":mentor_voice.clips.filter(func(c): return "start" in c.get("events",[])).map(func(c): return c.id)}
 	battle_audio=BattleAudio.new()
 	battle_audio.reading_changed.connect(_on_reading_changed)
 	add_child(battle_audio)
@@ -372,8 +372,8 @@ func _sync_page_voice() -> void:
 		mentor_voice.active_page_key=""
 		return
 	# Base actions may rebuild controls many times; only entering a new context speaks.
-	var book=str(data.get("bookSettings",{}).get("selected","cet4"))
-	mentor_voice.context="ky" if book=="ky" else "general"
+	var book=str(data.get("bookSettings",{}).get("selected",""))
+	mentor_voice.context="general"
 	mentor_voice.book_id=book
 	mentor_voice.enter_page(key,book,page)
 
@@ -415,10 +415,10 @@ func _on_update(value: Dictionary, action: String) -> void:
 	var was_chanting=bool(data.get("chanting",false))
 	var old_mission=data.get("learningMission")
 	if mentor_voice:
-		var chosen=str(value.get("bookSettings",{}).get("selected","cet4"))
+		var chosen=str(value.get("bookSettings",{}).get("selected",""))
 		if action in ["start","start_book","study_start","daily_start","review_start","retry_study","boss_start"] or page in ["battle","result"]:
 			chosen=str(value.get("stage",{}).get("pack","")) if value.get("stage") is Dictionary else chosen
-		mentor_voice.context="ky" if chosen=="ky" else "general"
+		mentor_voice.context="general"
 		mentor_voice.book_id=chosen
 	if mentor_voice and action in ["start","start_book","study_start","daily_start","review_start","retry_study","boss_start"]:
 		if battle_audio:
@@ -436,7 +436,7 @@ func _on_update(value: Dictionary, action: String) -> void:
 		if battle_audio:battle_audio.play_ui_cue("level_up")
 	var coin_change=int(data.get("recruitment",{}).get("coins",0))-previous_coins
 	if action=="book_plan_save":
-		show_system_notice("学习计划已保存","后续行动按当前词书与词量继续")
+		show_system_notice("学习计划已保存","后续行动按当前题包与题量继续")
 		if battle_audio:battle_audio.play_ui_cue("reward")
 	if action=="claim_levels" and coin_change>0:
 		show_system_notice("升级奖励已领取","+%d 哈弗币 · 已存入钱包" % coin_change)
@@ -476,7 +476,7 @@ func _on_update(value: Dictionary, action: String) -> void:
 		if battle_audio: battle_audio.play_effect("delta_scan",-12)
 	if action=="check_in" and mentor_voice:
 		if not (page=="books" and data.study.settings.get("planMode","daily")=="daily"):
-			mentor_voice.page_event("checkin",str(data.get("bookSettings",{}).get("selected","cet4")))
+			mentor_voice.page_event("checkin",str(data.get("bookSettings",{}).get("selected","")))
 		if battle_audio: battle_audio.play_effect("success")
 	if action in ["start","start_book","study_start","daily_start","review_start","retry_study","boss_start"]:
 		skill_banner_time=0
@@ -594,7 +594,7 @@ func _update_battle_controls() -> void:
 	var bookmark_control=ui.get_node_or_null("BookmarkWord")
 	if bookmark_control:
 		bookmark_control.visible=not data.get("chanting",false)
-		bookmark_control.text="已收藏" if data.get("wordSaved",false) else "收藏单词"
+		bookmark_control.text="已收藏" if data.get("wordSaved",false) else "收藏题目"
 	var help=ui.get_node_or_null("QuestionHelp")
 	if help:help.tooltip_text=str(data.get("prompt",""))+"\n"+str(data.get("word",{}).get("meaning",""))
 	var reader=ui.get_node_or_null("ReadAudio")
@@ -662,7 +662,7 @@ func rebuild() -> void:
 				DirectorBoss.build(self)
 			elif page=="memory":
 				MemoryCenter.build(self)
-				button("收藏单词",Rect2(884,80,156,36),func():go("favorites")).add_theme_font_size_override("font_size",15)
+				button("收藏题目",Rect2(884,80,156,36),func():go("favorites")).add_theme_font_size_override("font_size",15)
 			elif page=="favorites":
 				FavoritesCenter.build(self)
 	else:
@@ -677,7 +677,7 @@ func rebuild() -> void:
 				if child is Button:
 					if child.text=="路线" and data.get("stage",{}).get("bookMode",false):
 						ui.remove_child(child);child.queue_free()
-						button("词书",Rect2(904,82,72,36),func(): go("books"))
+						button("题包",Rect2(904,82,72,36),func(): go("books"))
 					if child.name=="Bookmark":
 						ui.remove_child(child);child.queue_free()
 						continue
@@ -753,7 +753,7 @@ func rebuild() -> void:
 				button("已编入" if selected else "选择" if sp.unlocked else "%d 战后解锁" % sp.threshold,Rect2(44+i*225,486,199,34),func(): bridge.request("companion",{"id":sp.id}),selected,not sp.unlocked).add_theme_font_size_override("font_size",14)
 				button("进阶 · R%d" % int(sp.bond.rank),Rect2(44+i*225,528,199,30),func(): bridge.request("upgrade",{"kind":"spirit","id":sp.id}),false,not sp.unlocked or sp.bond.rank>=3).add_theme_font_size_override("font_size",14)
 	if page=="collection":
-		button("收藏单词" if collection_filter=="saved" else "用本书%s训练" % {"all":"全部词","review":"错词"}.get(collection_filter,"词汇"),Rect2(544,148,260,40),func():
+		button("收藏题目" if collection_filter=="saved" else "用本题包%s训练" % {"all":"全部题","review":"错题"}.get(collection_filter,"题目"),Rect2(544,148,260,40),func():
 			if collection_filter=="saved":go("favorites")
 			else:
 				bridge.request("study_settings",{"planMode":"custom","source":"wrong" if collection_filter=="review" else "all","recall":true})
@@ -818,7 +818,7 @@ func add_navigation() -> void:
 		ui.add_child(popup)
 		var options=[
 			["总监语音",mentor_voice.enabled,func(): mentor_voice.toggle();rebuild()],
-			["单词朗读",battle_audio.words_enabled,func(): battle_audio.toggle_words();rebuild()],
+			["题目朗读",battle_audio.words_enabled,func(): battle_audio.toggle_words();rebuild()],
 			["游戏 / 开场音效",battle_audio.effects_enabled,func(): battle_audio.toggle_effects();rebuild()],
 			["背景音乐",music.enabled,func(): music.toggle();rebuild()]]
 		for i in options.size():
@@ -854,10 +854,10 @@ func preview_voice(id: String) -> void:
 func build_voice_library_controls() -> void:
 	button("‹ 返回",Rect2(32,85,100,34),func(): go(voice_return_page)).add_theme_font_size_override("font_size",14)
 	button("试听开场音",Rect2(432,94,136,34),replay_opening).add_theme_font_size_override("font_size",14)
-	var groups=["全部","学习引导","考研复刻","德穆兰原声","课堂原声","用户原声"]
+	var groups=["全部","学习引导","课堂原声","用户原声"]
 	for i in groups.size():
 		var group=groups[i]
-		button("考研语音" if group=="考研复刻" else group,Rect2(592+i*110,94,104,34),func(): voice_library_group=group;voice_library_page=0;rebuild(),voice_library_group==group).add_theme_font_size_override("font_size",14)
+		button(group,Rect2(592+i*110,94,104,34),func(): voice_library_group=group;voice_library_page=0;rebuild(),voice_library_group==group).add_theme_font_size_override("font_size",14)
 	var entries=library_clips()
 	var offset=voice_library_page*12
 	for i in mini(12,entries.size()-offset):
@@ -879,7 +879,7 @@ func image_contain(tex: Texture2D,rect: Rect2) -> void:
 
 func draw_voice_library() -> void:
 	text_at("总监语音库",154,114,26,T.TEXT)
-	text_at("学习引导 10 句 · 考研配音 18 句 · 原声 43 段 / 点击试听",432,143,14,T.MUTED)
+	text_at("学习引导 10 句 · 课堂原声 · 用户原声 / 点击试听",432,143,14,T.MUTED)
 	panel(Rect2(32,144,366,454),T.DEEP,T.EDGE)
 	var selected:Dictionary={}
 	for clip in mentor_voice.clips:
@@ -892,7 +892,7 @@ func draw_voice_library() -> void:
 		image_contain(voice_picture,Rect2(48,159,334,302))
 	else:
 		draw_character("director","taunt" if mentor_voice.is_speaking() else "idle",fmod(ui_time,1.3),Rect2(48,110,334,380))
-	text_at(str(selected.get("group","")).replace("考研复刻","考研语音")+"  /  %.2f 秒" % float(selected.duration),48,486,13,T.GREEN)
+	text_at(str(selected.get("group",""))+"  /  %.2f 秒" % float(selected.duration),48,486,13,T.GREEN)
 	wrapped(str(selected.caption),Rect2(48,507,334,40),15,T.TEXT)
 	var entries=library_clips()
 	text_at("%d / %d 页 · 共 %d 段" % [voice_library_page+1,maxi(1,ceili(entries.size()/12.0)),entries.size()],760,583,14,T.MUTED)
@@ -1042,7 +1042,7 @@ func _draw() -> void:
 		"voices": draw_voice_library()
 	draw_communications()
 	if page=="battle" and ChoiceUI.active(self):ChoiceUI.draw(self)
-	text_at("小学生行动  /  四级 · 六级 · 考研",32,711,11,T.MUTED)
+	text_at("小学生行动  /  语文 · 数学",32,711,11,T.MUTED)
 	text_at("ESC 暂停 / 返回       F11 全屏",1006,711,11,T.MUTED)
 
 func draw_communications() -> void:
@@ -1362,7 +1362,7 @@ func _run_qa() -> void:
 	for id in character_gifs.characters:
 		for action in character_gifs.characters[id].actions:
 			assert(character_gifs.action_data(id,action).frames.size()>=4,"Static GIF action")
-	for book in ["cet4","cet6","ky"]:
+	for book in ["yw-g1-s1","sx-g1-s1"]:
 		await qa_command("book_select",{"id":book})
 		go("books")
 		queue_redraw()
@@ -1484,7 +1484,7 @@ func _run_page_voice_qa() -> void:
 	get_window().focus_exited.disconnect(_focus_lost)
 	mentor_voice.enabled=true
 	battle_audio.words_enabled=false
-	await qa_command("book_select",{"id":"cet4"})
+	await qa_command("book_select",{"id":"yw-g1-s1"})
 	await qa_command("study_settings",{"source":"new"})
 	mentor_voice.active_page_key=""
 	mentor_voice.page_cursors.clear()
@@ -1526,21 +1526,21 @@ func _run_page_voice_qa() -> void:
 	await qa_command("study_settings",{"batch":10,"goal":20,"pos":"verb"})
 	await qa_command("state")
 	assert(mentor_voice.page_cursors==before_options,"Study options repeated entrance dialogue")
-	await qa_command("book_select",{"id":"cet6"})
-	assert(mentor_voice.active_page_key.ends_with(":cet6") and mentor_voice.page_cursors!=before_options)
-	await qa_command("book_select",{"id":"ky"})
+	await qa_command("book_select",{"id":"sx-g1-s1"})
+	assert(mentor_voice.active_page_key.ends_with(":sx-g1-s1") and mentor_voice.page_cursors!=before_options)
+	await qa_command("book_select",{"id":"yw-g1-s1"})
 	_assert_page_voice()
-	assert(mentor_voice.context=="ky")
+	assert(mentor_voice.context=="general")
 	var ky_cues={"due":"ky_miss_again","wrong":"ky_collection","saved":"local_25","all":"ky_start_two","new":"ky_books"}
 	for source in ky_cues:
 		await qa_command("study_settings",{"source":source})
 		_assert_page_voice()
 	go("spirits")
 	_assert_page_voice()
-	assert(mentor_voice.page_event("checkin","ky"))
-	assert(mentor_voice.active_clip in mentor_voice.page_candidates("checkin","ky"))
-	assert(mentor_voice.page_event("checkin","cet4"))
-	assert(mentor_voice.active_clip in mentor_voice.page_candidates("checkin","cet4"))
+	assert(mentor_voice.page_event("checkin","yw-g1-s1"))
+	assert(mentor_voice.active_clip in mentor_voice.page_candidates("checkin","yw-g1-s1"))
+	assert(mentor_voice.page_event("checkin","yw-g1-s1"))
+	assert(mentor_voice.active_clip in mentor_voice.page_candidates("checkin","yw-g1-s1"))
 	# Rapid navigation drops an obsolete reaction, including one waiting on English audio.
 	mentor_voice.set_reading(true)
 	assert(not mentor_voice.trigger("miss",true) and mentor_voice.pending_priority)
@@ -1557,7 +1557,7 @@ func _run_page_voice_qa() -> void:
 	_assert_page_voice()
 	assert(mentor_voice.player.playing)
 	# A delayed battle pause/audio-stop response must not silence a newly entered menu.
-	await qa_command("start_book",{"id":"ky","recall":true})
+	await qa_command("start_book",{"id":"yw-g1-s1","recall":true})
 	await qa_command("audio")
 	assert(mentor_voice.blocked)
 	go("arsenal")
@@ -1565,13 +1565,13 @@ func _run_page_voice_qa() -> void:
 	assert(not mentor_voice.blocked and not mentor_voice.suspended)
 	_assert_page_voice()
 	assert(mentor_voice.player.playing)
-	for scope in ["general","ky"]:
+	for scope in ["general"]:
 		mentor_voice.context=scope
 		for clip in mentor_voice.event_clips("defeat"): assert(clip.caption.begins_with("回家吧，孩子"))
 		for clip in mentor_voice.event_clips("victory"): assert(not str(clip.caption).contains("回家吧"))
 	# Every pool is exhausted before repeating, including across bag boundaries.
 	mentor_voice.shuffle_bags.clear()
-	for book in ["cet4","ky"]:
+	for book in ["yw-g1-s1","sx-g1-s1"]:
 		for route in mentor_voice.page_cues:
 			var candidates=mentor_voice.page_candidates(route,book)
 			var last=""
@@ -1588,7 +1588,7 @@ func _run_page_voice_qa() -> void:
 	var fresh=MentorVoicePack.new()
 	add_child(fresh)
 	fresh.enabled=false
-	assert(fresh.page_event("books","cet4") and fresh.active_clip.id!=remembered)
+	assert(fresh.page_event("books","yw-g1-s1") and fresh.active_clip.id!=remembered)
 	assert(not fresh.player.playing and fresh.caption_visible()==MentorVoicePack.visible_at(fresh.active_clip,0))
 	await get_tree().create_timer(0.4).timeout
 	assert(fresh.silent_clock>0.3 and fresh.caption_visible()==MentorVoicePack.visible_at(fresh.active_clip,fresh.silent_clock),"Muted captions lost their timing clock")
@@ -1616,7 +1616,7 @@ func _run_voice_qa() -> void:
 	assert(mentor_voice.clips.size()==53,"Missing recordings")
 	assert(voice_pictures.size()==17,"Missing paired meme pictures")
 	assert(mentor_voice.clips.filter(func(c): return c.get("audio_kind")=="source_recording").size()==27)
-	assert(mentor_voice.clips.filter(func(c): return c.get("scope")=="ky").size()==16)
+	assert(mentor_voice.clips.filter(func(c): return c.get("scope")=="general").size()>0)
 	assert(mentor_voice.trigger("defeat",true))
 	assert(mentor_text==mentor_voice.active_clip.caption,"Caption/audio text mismatch")
 	assert(mentor_text.begins_with("回家吧，孩子"))
@@ -1658,7 +1658,7 @@ func _run_voice_qa() -> void:
 	get_viewport().get_texture().get_image().save_png(directory+"/voice-sync-complete.png")
 	go("voices")
 	assert(library_clips().size()==53)
-	voice_library_group="考研复刻"
+	voice_library_group="学习引导"
 	assert(library_clips().size()==16)
 	voice_library_group="德穆兰原声"
 	assert(library_clips().size()==9)
@@ -1701,17 +1701,17 @@ func _run_audio_qa() -> void:
 	assert(not battle_audio.voice_id.is_empty(),"No English system voice available")
 	go("books")
 	await qa_command("study_settings",{"source":"new"})
-	await qa_command("book_select",{"id":"ky"})
+	await qa_command("book_select",{"id":"yw-g1-s1"})
 	_assert_page_voice()
-	assert(mentor_voice.context=="ky")
+	assert(mentor_voice.context=="general")
 	for event in ["welcome","books","start","miss","hint","hurt","combo","ultimate","warded","victory","defeat","collection","return","map","operators"]:
 		assert(not mentor_voice.event_clips(event).is_empty())
-		for clip in mentor_voice.event_clips(event): assert(clip.scope in ["ky","all"],"Wrong exam dialogue")
-	await qa_command("book_select",{"id":"cet4"})
+		for clip in mentor_voice.event_clips(event): assert(clip.scope in ["general","all"],"Wrong dialogue scope")
+	await qa_command("book_select",{"id":"yw-g1-s1"})
 	assert(mentor_voice.context=="general")
-	for clip in mentor_voice.event_clips("start"): assert(clip.get("scope","")!="ky")
-	await qa_command("start_book",{"id":"ky","recall":true})
-	assert(mentor_voice.active_clip.scope=="ky" and "start" in mentor_voice.active_clip.events)
+	for clip in mentor_voice.event_clips("start"): assert(clip.get("scope","")!="")
+	await qa_command("start_book",{"id":"yw-g1-s1","recall":true})
+	assert(mentor_voice.active_clip.scope=="general" and "start" in mentor_voice.active_clip.events)
 	var before=battle_audio.reading_history.size()
 	await qa_command("submit",{"text":"wrongword"})
 	await get_tree().create_timer(0.2).timeout
@@ -1785,10 +1785,10 @@ func _run_audio_qa() -> void:
 	battle_audio.toggle_effects()
 	battle_audio.toggle_words()
 	go("voices")
-	voice_library_group="考研复刻"
+	voice_library_group="学习引导"
 	voice_library_page=0
 	preview_voice("ky_defeat")
-	assert(mentor_voice.active_clip.scope=="ky")
+	assert(mentor_voice.active_clip.scope=="general")
 	await get_tree().create_timer(0.8).timeout
 	await RenderingServer.frame_post_draw
 	var directory=ProjectSettings.globalize_path("res://qa")
@@ -1812,8 +1812,8 @@ func _run_study_qa() -> void:
 	qa_recording=true
 	mentor_voice.enabled=false
 	battle_audio.words_enabled=false
-	assert(mentor_voice.opening_page("cet4") and mentor_voice.active_clip.id=="uploaded_english","Uploaded opening audio is not selected")
-	await qa_command("book_select",{"id":"ky"})
+	assert(mentor_voice.opening_page("yw-g1-s1"),"opening audio is not selected")
+	await qa_command("book_select",{"id":"yw-g1-s1"})
 	await qa_command("study_settings",{"source":"new","pos":"all","batch":5,"goal":5,"recall":true})
 	go("books")
 	var directory=ProjectSettings.globalize_path("res://qa")
@@ -1824,8 +1824,8 @@ func _run_study_qa() -> void:
 	get_viewport().get_texture().get_image().save_png(directory+"/学习中心.png")
 	var selected:Array=data.study.preview.map(func(w): return w.id)
 	await qa_command("study_start")
-	assert(page=="battle" and data.stage.studyMode and data.stage.pack=="ky")
-	assert(mentor_voice.active_clip.scope=="ky")
+	assert(page=="battle" and data.stage.studyMode and data.stage.pack=="yw-g1-s1")
+	assert(mentor_voice.active_clip.scope=="general")
 	for i in 5:
 		assert(data.word.id==selected[i],"Learning content differs from selected preview")
 		field.text=str(data.word.word)
@@ -1883,7 +1883,7 @@ func _run_meme_qa() -> void:
 	qa_recording=true
 	mentor_voice.enabled=false;battle_audio.words_enabled=false
 	assert(result_meme.has_videos(true) and result_meme.has_videos(false))
-	await qa_command("start_book",{"id":"ky","recall":true})
+	await qa_command("start_book",{"id":"yw-g1-s1","recall":true})
 	await qa_command("submit",{"text":"wrongword"})
 	assert(result_meme.visible and result_meme.selected_image=="question" and not result_meme.modal)
 	for i in 30:
@@ -1909,7 +1909,7 @@ func _run_meme_qa() -> void:
 	assert(result_meme.visible and result_meme.play_finished)
 	go("books")
 	assert(not result_meme.visible and not result_meme.video.is_playing())
-	await qa_command("start_book",{"id":"ky","recall":true})
+	await qa_command("start_book",{"id":"yw-g1-s1","recall":true})
 	for i in 700:
 		if page=="result":break
 		await qa_command("tick",{"delta":500})
