@@ -16,6 +16,8 @@ register('file:///D:/xiaoxuesheng-action/godot/bridge/loader.mjs', pathToFileURL
 const {Session} = await import('../godot/bridge/session.mjs');
 const {bookCatalog} = await import('../godot/bridge/wordbooks.mjs');
 const {loadPack} = await import('../godot/bridge/packs-node.mjs');
+const {toWordRecord} = await import('../godot/bridge/packs.mjs');
+const {createPackChoice} = await import('../godot/bridge/choice-questions.mjs');
 
 let pass = 0;
 const fails = [];
@@ -212,6 +214,49 @@ try {
     const yw = cat.find(b => b.id === 'yw-g1-s1');
     // study_center.is_pack_book 的判据：units 数组非空
     assert.ok(Array.isArray(yw.units) && yw.units.length > 0);
+  });
+
+  // ============================================================ 题包选项
+  t('题包选择题使用自带选项，答案必在选项中', () => {
+    const {pack} = loadPack('yw-g1-s1');
+    for (const q of pack.questions.filter(x => x.type === 'choice')) {
+      const w = toWordRecord(q, pack.id);
+      const cq = createPackChoice(w, 'tok');
+      const correct = cq.options.find(o => o.correct);
+      assert.ok(correct, `${q.id} 没有正确项`);
+      assert.strictEqual(correct.label, String(q.options[q.answer]),
+        `${q.id} 正确项标签不符`);
+      // 选项必须与题包完全一致（不允许引擎另造干扰项）
+      assert.deepStrictEqual(cq.options.map(o => o.label), q.options.map(String),
+        `${q.id} 选项被篡改`);
+    }
+  });
+
+  t('题包选择题判题：点正确项判对', () => {
+    const {pack} = loadPack('yw-g1-s1');
+    const probe = newSession();
+    probe.selectBook('yw-g1-s1');
+    probe.selectUnit('u1');
+    probe.startBook('yw-g1-s1');
+    const ids = probe.pool.filter(w => w.questionType === 'choice').map(w => w.id);
+    let checked = 0;
+    for (const id of ids.slice(0, 20)) {
+      const s = newSession();
+      s.selectBook('yw-g1-s1');
+      s.selectUnit('u1');
+      s.startBook('yw-g1-s1');
+      const target = s.pool.find(w => w.id === id);
+      if (!target) continue;
+      s.pool = [target, ...s.pool.filter(w => w.id !== id)];
+      s.index = 0;
+      s.choiceQuestion = null;
+      const q = s.choice();
+      const correct = q.options.find(o => o.correct);
+      s.command('choose', {token: q.token, option: correct.id});
+      assert.strictEqual(q.correct, true, `${id} 正确项被判错`);
+      checked++;
+    }
+    assert.ok(checked >= 10, `实际只检查了 ${checked} 题`);
   });
 
   // ============================================================ 默认书

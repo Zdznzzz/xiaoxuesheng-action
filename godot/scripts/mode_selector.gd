@@ -7,17 +7,39 @@ const MODES=[
 	{"title":"记忆训练","page":"memory","scene":"city","caption":"到期复习 / 薄弱词","detail":"查看到期词与记忆曲线，巩固尚未记稳的单词。","rect":Rect2(442,T.MODE_MINOR_Y,394,T.MODE_MINOR_H)},
 	{"title":"行动基地","page":"home","scene":"dam","caption":"干员 / 装备 / 档案","detail":"整备出战干员，查看学习档案和当前行动。","rect":Rect2(852,T.MODE_MINOR_Y,396,T.MODE_MINOR_H)}]
 
+## 题包模式下第一张卡的文案（语文/数学），与英文词书区分。
+const PACK_MODES=[
+	{"title":"闯关行动","page":"books","scene":"valley","caption":"语文 · 数学 · 按单元推进","detail":"选定题包与战区，点选、数字键盘或拖拽作答；错题自动进保险箱。","rect":Rect2(Vector2(32,T.MODE_CARD_Y),T.MODE_MAIN_SIZE)},
+	{"title":"远征战场","page":"map","scene":"spaceport","caption":"四大战区 / 十二关远征","detail":"跟随路线推进，搭配干员技能，逐关突破防线。","rect":Rect2(Vector2(648,T.MODE_CARD_Y),T.MODE_MAIN_SIZE)},
+	{"title":"语文总监","page":"boss","scene":"director","caption":"单元综合 / 逐步解锁","detail":"完成本战区题目后挑战总监，检验整单元掌握情况。","rect":Rect2(32,T.MODE_MINOR_Y,394,T.MODE_MINOR_H)},
+	{"title":"记忆训练","page":"memory","scene":"city","caption":"到期复习 / 薄弱题","detail":"查看到期题与记忆曲线，巩固尚未记稳的知识点。","rect":Rect2(442,T.MODE_MINOR_Y,394,T.MODE_MINOR_H)},
+	{"title":"行动基地","page":"home","scene":"dam","caption":"干员 / 装备 / 档案","detail":"整备出战干员，查看学习档案和当前行动。","rect":Rect2(852,T.MODE_MINOR_Y,396,T.MODE_MINOR_H)}]
+
+## 当前是否在用题包（语文/数学）而非英文词书。
+static func is_pack(h) -> bool:
+	var sel=str(h.data.get("bookSettings",{}).get("selected",""))
+	for book in h.data.get("books",[]):
+		if str(book.get("id",""))==sel:
+			var u=book.get("units",[])
+			return u is Array and u.size()>0
+	return false
+
+## 按当前书目返回对应的卡片配置。
+static func modes_for(h) -> Array:
+	return PACK_MODES if is_pack(h) else MODES
+
+
 static func choose(h,index:int) -> void:
-	h.mode_choice=clampi(index,0,MODES.size()-1)
+	h.mode_choice=clampi(index,0,modes_for(h).size()-1)
 	h.mode_age=0
 	h.rebuild()
 
 static func enter(h) -> void:
-	h.go(MODES[h.mode_choice].page)
+	h.go(modes_for(h)[h.mode_choice].page)
 
 static func prepare(h) -> void:
 	if h.mode_weights.is_empty():
-		for i in MODES.size():h.mode_weights.append(1.0 if i==h.mode_choice else 0.0)
+		for i in modes_for(h).size():h.mode_weights.append(1.0 if i==h.mode_choice else 0.0)
 	if not h.textures.has("mode_text_shade"):
 		var gradient=Gradient.new()
 		gradient.offsets=PackedFloat32Array([0.0,0.46,1.0])
@@ -29,20 +51,20 @@ static func prepare(h) -> void:
 
 static func advance(h,delta:float) -> void:
 	prepare(h)
-	for i in MODES.size():
+	for i in modes_for(h).size():
 		h.mode_weights[i]=move_toward(h.mode_weights[i],1.0 if i==h.mode_choice else 0.0,delta/T.MODE_FADE_SECONDS)
 
 static func build(h) -> void:
 	prepare(h)
-	for i in MODES.size():
+	for i in modes_for(h).size():
 		var idx=i
-		var b=h.button("",MODES[i].rect,func():choose(h,idx))
+		var b=h.button("",modes_for(h)[i].rect,func():choose(h,idx))
 		b.name="ModeCard"+str(i)
-		b.tooltip_text=MODES[i].detail
+		b.tooltip_text=modes_for(h)[i].detail
 		b.add_theme_stylebox_override("normal",T.style(Color.TRANSPARENT,T.GREEN if i==h.mode_choice else T.EDGE,2 if i==h.mode_choice else 1))
 		b.add_theme_stylebox_override("hover",T.style(Color(0.7,1,0.8,0.035),T.TEXT,2))
 		b.add_theme_stylebox_override("pressed",T.style(Color(0.7,1,0.8,0.08),T.GREEN,2))
-	var b=h.button("进入"+MODES[h.mode_choice].title,Rect2(974,649,260,34),func():enter(h),true)
+	var b=h.button("进入"+modes_for(h)[h.mode_choice].title,Rect2(974,649,260,34),func():enter(h),true)
 	b.name="EnterMode"
 	b.add_theme_font_size_override("font_size",17)
 	if not h.state().is_empty() and h.state().get("outcome")==null:
@@ -56,8 +78,8 @@ static func draw(h) -> void:
 	prepare(h)
 	h.text_at("选择行动",32,119,28,T.TEXT)
 	h.text_at("选择模式，进入战场。",182,116,14,T.MUTED)
-	for i in MODES.size():
-		var m=MODES[i]
+	for i in modes_for(h).size():
+		var m=modes_for(h)[i]
 		var r:Rect2=m.rect
 		var selected=i==h.mode_choice
 		var weight:float=h.mode_weights[i]
@@ -85,4 +107,4 @@ static func draw(h) -> void:
 			h.draw_rect(Rect2(r.position+Vector2(T.MODE_CARD_PAD,12),Vector2(66,22)),T.GREEN)
 			h.text_at("已选择",r.position.x+T.MODE_CARD_PAD+12,r.position.y+28,12,T.INK)
 	h.panel(Rect2(960,614,288,78),T.SURFACE,T.GREEN)
-	h.text_at(MODES[h.mode_choice].caption,974,637,13,T.MUTED,260)
+	h.text_at(modes_for(h)[h.mode_choice].caption,974,637,13,T.MUTED,260)

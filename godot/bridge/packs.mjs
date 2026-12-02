@@ -108,8 +108,17 @@ export function toWordRecord(question, packId) {
     difficulty: question.difficulty ?? 1,
     playable: support.playable,
     engineMode: support.mode,
-    // 数字键盘题需要原文答案；choice 题由引擎自行生成干扰项
+    // 数字键盘题需要原文答案
     ...(question.type === 'calc' ? {inputMode: 'numkey', answer: String(question.answer ?? '')} : {}),
+    // 选择题：必须保留题目自带的选项与答案下标，
+    // 否则引擎会从词池随机造干扰项，中文题会取到无关字甚至丢掉正确答案。
+    ...(question.type === 'choice' && Array.isArray(question.options)
+      ? {inputMode: 'choice', options: [...question.options], answer: question.answer}
+      : {}),
+    // 比大小题：answer 是 > < = 符号，选项固定为三者
+    ...(question.type === 'compare'
+      ? {inputMode: 'choice', options: ['>', '<', '='], answer: ['>', '<', '='].indexOf(question.answer)}
+      : {}),
     // 拖拽题：把原题结构带到词记录上，供 createDrag 使用
     ...(question.type === 'drag_build'
       ? {inputMode: 'drag', slots: question.slots, dragOptions: question.options,

@@ -70,6 +70,26 @@ export function publicDrag(question){
   return {...rest,placement:[...(question.placement??[])]};
 }
 
+/**
+ * 题包题：直接使用题目自带的 options / answer。
+ * 英文词书的干扰项是运行时从词池随机取的，对中文题会取到完全不相关的字，
+ * 甚至让正确答案被 shortMeaning 切碎而丢失（实测出现过选项里没有正确答案）。
+ */
+export function createPackChoice(word,token){
+  const options=Array.isArray(word.options)?word.options:null;
+  const answer=word.answer;
+  if(!options||options.length<2)throw Error('这道题缺少选项。');
+  if(typeof answer!=='number'||answer<0||answer>=options.length){
+    throw Error('这道题的答案下标越界。');
+  }
+  const choices=options.map((label,index)=>({
+    id:token+':'+index, label:String(label), correct:index===answer,
+  }));
+  return {token,mode:'choose_meaning',inputMode:'choice',prompt:word.stem??word.word,
+    phonetic:'',options:choices,answered:false,selected:null,
+    correctId:choices.find(o=>o.correct).id};
+}
+
 export function createChoice(word,book,mode,token,rng=Math.random,{profile,difficulty='all'}={}){
   if(!isChoice(mode))throw Error('请选择有效的选择题型。');
   const label=w=>normal(mode==='choose_meaning'?shortMeaning(w):w.word);

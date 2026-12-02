@@ -271,7 +271,7 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		BookLibrary.close(self);get_viewport().set_input_as_handled();return
 	if not startup_locked and page=="modes" and event is InputEventKey and event.pressed and not event.echo:
 		if event.keycode in [KEY_LEFT,KEY_RIGHT,KEY_UP,KEY_DOWN]:
-			ModeSelector.choose(self,wrapi(mode_choice+(-1 if event.keycode in [KEY_LEFT,KEY_UP] else 1),0,ModeSelector.MODES.size()))
+			ModeSelector.choose(self,wrapi(mode_choice+(-1 if event.keycode in [KEY_LEFT,KEY_UP] else 1),0,ModeSelector.modes_for(self).size()))
 			get_viewport().set_input_as_handled()
 			return
 		if event.keycode==KEY_ENTER or event.keycode==KEY_KP_ENTER:

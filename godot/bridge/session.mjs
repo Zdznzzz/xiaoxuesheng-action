@@ -8,7 +8,7 @@ import {StudyPlanner} from './study.mjs';
 import {StudyMission} from './study-mission.mjs';
 import {migrateProgression,progressionSummary,claimLevels,setSupplyEnabled,applyLevelPerks,recordWallet,learningLevel,leaderboardWorshipStatus,claimLeaderboardWorship} from './progression.mjs';
 import {migrateRecruitment,recruitmentSummary,awardRecall,awardRecognition,isUnlocked,recruit,drawRecruit,buySupply,deploySupplies} from './recruitment.mjs';
-import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey,createDrag,judgeDrag,publicDrag} from './choice-questions.mjs';
+import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey,createDrag,judgeDrag,publicDrag,createPackChoice} from './choice-questions.mjs';
 import {resolveUnit,filterByUnit,listUnits,unitProgress} from './units.mjs';
 import {PACK_UNITS} from './wordbooks.mjs';
 import {DIRECTOR_RULES,directorPool,createDirector,directorCast,advanceDirector,directorIntent,directorSnapshot} from './director-boss.mjs';
@@ -93,12 +93,13 @@ export class Session {
       }
       const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
       const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'cet4':active;
-      // 题包的 choice/compare 题：题干在 word，正确项是 answer 指向的选项，
-      // 语义等同 choose_meaning（看题干选答案），不受英文词库的 answerMode 影响。
-      const mode=this.word.questionType&&isChoice(this.stage.answerMode)
-        ?this.stage.answerMode
-        :this.word.questionType?'choose_meaning':this.stage.answerMode;
-      this.choiceQuestion=createChoice(this.word,book,mode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
+      // 题包题：必须用题目自带的选项。英文词库的干扰项是从整个词池随机取的，
+      // 对中文题会取到无关汉字，且 shortMeaning 会切碎正确答案（实测丢过答案）。
+      if(this.word.questionType && this.word.options){
+        this.choiceQuestion=createPackChoice(this.word,token);
+        return this.choiceQuestion;
+      }
+      this.choiceQuestion=createChoice(this.word,book,this.stage.answerMode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
     }
     return this.choiceQuestion;
   }
