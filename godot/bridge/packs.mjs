@@ -30,8 +30,8 @@ export const TYPE_SUPPORT = Object.freeze({
   choice: {playable: true, mode: 'choose_meaning'},
   compare: {playable: true, mode: 'choose_meaning'},
   calc: {playable: true, mode: 'numkey'},
-  drag_build: {playable: false, mode: null},
-  drag_sort: {playable: false, mode: null},
+  drag_build: {playable: true, mode: 'drag'},
+  drag_sort: {playable: true, mode: 'drag'},
 });
 
 /**
@@ -108,6 +108,15 @@ export function toWordRecord(question, packId) {
     engineMode: support.mode,
     // 数字键盘题需要原文答案；choice 题由引擎自行生成干扰项
     ...(question.type === 'calc' ? {inputMode: 'numkey', answer: String(question.answer ?? '')} : {}),
+    // 拖拽题：把原题结构带到词记录上，供 createDrag 使用
+    ...(question.type === 'drag_build'
+      ? {inputMode: 'drag', slots: question.slots, dragOptions: question.options,
+         answer: Array.isArray(question.answer) ? [...question.answer] : question.answer}
+      : {}),
+    ...(question.type === 'drag_sort'
+      ? {inputMode: 'drag', items: question.items,
+         answer: Array.isArray(question.answer) ? [...question.answer] : question.answer}
+      : {}),
   };
 }
 

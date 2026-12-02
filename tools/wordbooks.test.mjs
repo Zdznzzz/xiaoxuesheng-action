@@ -91,6 +91,9 @@ t('可玩题目标的 engineMode 均为引擎已有模式', () => {
       if (w.playable && w.engineMode === 'numkey') {
         // 数字键盘：不走三枚举，但必须有答案
         assert.ok(w.answer, `${w.id} numkey 缺 answer`);
+      } else if (w.playable && w.engineMode === 'drag') {
+        // 拖拽：不走三枚举，但必须有答案
+        assert.ok(w.answer, `${w.id} drag 缺 answer`);
       } else if (w.playable) {
         assert.ok(modes.includes(w.engineMode), `${w.id} 的 mode 非法: ${w.engineMode}`);
       } else {

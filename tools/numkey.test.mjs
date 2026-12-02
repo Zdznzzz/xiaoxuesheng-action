@@ -105,12 +105,12 @@ t('calc 投影后答案与题包一致', () => {
   }
 });
 
-t('拖动题为 false 但没有被误标 numkey', () => {
+t('拖动题标 drag，不应被误标 numkey', () => {
   const {pack} = loadPack('yw-g1-s1');
   for (const q of pack.questions.filter(x => x.type.startsWith('drag'))) {
     const w = toWordRecord(q, pack.id);
-    assert.strictEqual(w.playable, false);
-    assert.strictEqual(w.inputMode, undefined, `${q.id} 不该有 inputMode`);
+    assert.strictEqual(w.playable, true, `${q.id} 应可玩`);
+    assert.strictEqual(w.inputMode, 'drag', `${q.id} 应为 drag`);
   }
 });
 

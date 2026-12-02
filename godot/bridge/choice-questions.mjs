@@ -24,6 +24,52 @@ export function judgeNumKey(question,value){
   const gn=Number(got),wn=Number(want);
   return Number.isFinite(gn)&&Number.isFinite(wn)?gn===wn:got===want;
 }
+
+/**
+ * 拖拽题（drag_build / drag_sort）。
+ *
+ * 出题时不带 answer，玩家提交后由 judgeDrag 判定。
+ * 注意：drag_sort 的 items 可能含重复项（如「横、横、撇、捺」），
+ * 因此判题必须逐位比较，不能用 indexOf 判断归属。
+ */
+export function createDrag(word,token){
+  // 兼容两种来源：原始题目用 type，投影后的词记录用 questionType
+  const type=word.type??word.questionType;
+  if(type==='drag_build'){
+    if(!Array.isArray(word.slots)||!word.slots.length)throw Error('这道拖拽题缺少槽位。');
+    return {token,mode:'drag_build',inputMode:'drag',prompt:word.stem??word.word,
+      slots:[...word.slots],pool:word.options??word.dragOptions??{},
+      placement:new Array(word.slots.length).fill(null),
+      answered:false,selected:null};
+  }
+  if(type==='drag_sort'){
+    if(!Array.isArray(word.items)||!word.items.length)throw Error('这道排序题缺少素材。');
+    return {token,mode:'drag_sort',inputMode:'drag',prompt:word.stem??word.word,
+      items:[...word.items],placement:[],answered:false,selected:null};
+  }
+  throw Error('不支持的拖拽题型：'+String(type));
+}
+
+/** 判题：placement 是玩家排好的结果 */
+export function judgeDrag(word,placement){
+  const answer=word.answer;
+  if(!Array.isArray(answer)||!Array.isArray(placement))return false;
+  if(placement.length!==answer.length)return false;
+  for(let i=0;i<answer.length;i++){
+    // 空槽位视为未答
+    if(placement[i]===null||placement[i]===undefined)return false;
+    // 逐位比较：drag_sort 允许重复项，不能靠 indexOf
+    if(String(placement[i])!==String(answer[i]))return false;
+  }
+  return true;
+}
+
+export function publicDrag(question){
+  if(!question)return null;
+  const {answer,expected,correctId,...rest}=question;
+  return {...rest,placement:[...(question.placement??[])]};
+}
+
 export function createChoice(word,book,mode,token,rng=Math.random,{profile,difficulty='all'}={}){
   if(!isChoice(mode))throw Error('请选择有效的选择题型。');
   const label=w=>normal(mode==='choose_meaning'?shortMeaning(w):w.word);

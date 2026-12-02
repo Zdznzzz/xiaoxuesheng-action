@@ -127,14 +127,16 @@ t('题包 id 与英语词书不冲突', () => {
 });
 
 // ---------- 可玩性统计 ----------
-t('语文题包可玩性统计正确', () => {
+t('语文题包全部可玩（含拖拽题）', () => {
   const {pack} = loadPack('yw-g1-s1');
   const p = playability(pack);
   assert.strictEqual(p.total, 260);
-  assert.strictEqual(p.playable, 156); // 156 道 choice
-  assert.strictEqual(p.blocked, 104); // 52 drag_build + 52 drag_sort
+  // 156 choice + 52 drag_build + 52 drag_sort
+  assert.strictEqual(p.playable, 260);
+  assert.strictEqual(p.blocked, 0);
   assert.strictEqual(p.byType.choice.playable, 156);
-  assert.strictEqual(p.byType.drag_build.playable, 0);
+  assert.strictEqual(p.byType.drag_build.playable, 52);
+  assert.strictEqual(p.byType.drag_sort.playable, 52);
 });
 
 t('数字题包全部可玩（calc 走数字键盘）', () => {
@@ -160,7 +162,7 @@ t('TYPE_SUPPORT 覆盖全部五种题型', () => {
 
 t('所有引擎模式都合法', () => {
   // numkey 是本项目新增的输入模式（数字键盘），不属于原引擎三枚举
-  const EXTRA = ['numkey'];
+  const EXTRA = ['numkey', 'drag'];
   for (const [type, s] of Object.entries(TYPE_SUPPORT)) {
     if (s.mode) {
       assert.ok(

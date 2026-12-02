@@ -8,7 +8,7 @@ import {StudyPlanner} from './study.mjs';
 import {StudyMission} from './study-mission.mjs';
 import {migrateProgression,progressionSummary,claimLevels,setSupplyEnabled,applyLevelPerks,recordWallet,learningLevel,leaderboardWorshipStatus,claimLeaderboardWorship} from './progression.mjs';
 import {migrateRecruitment,recruitmentSummary,awardRecall,awardRecognition,isUnlocked,recruit,drawRecruit,buySupply,deploySupplies} from './recruitment.mjs';
-import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey} from './choice-questions.mjs';
+import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey,createDrag,judgeDrag,publicDrag} from './choice-questions.mjs';
 import {DIRECTOR_RULES,directorPool,createDirector,directorCast,advanceDirector,directorIntent,directorSnapshot} from './director-boss.mjs';
 const root = '../legacy/packages/client/src/academy/';
 const [duel, learning, expedition, data, words, growth, combat, notebook, audio, chars] = await Promise.all([
@@ -72,6 +72,11 @@ export class Session {
       // 题包里的 calc 题走数字键盘，不生成四选一选项
       if(this.word.inputMode==='numkey'){
         this.choiceQuestion=createNumKey(this.word,token);
+        return this.choiceQuestion;
+      }
+      // 题包里的拖拽题走拖拽 UI
+      if(this.word.inputMode==='drag'){
+        this.choiceQuestion=createDrag(this.word,token);
         return this.choiceQuestion;
       }
       const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
@@ -212,8 +217,16 @@ export class Session {
     if(action==='choose'){
       const q=this.choice();
       if(!q||q.token!==p.token)throw Error('题目已更新，请选择当前选项。');
-      // 数字键盘题：p.value 为玩家输入的数字串
-      if(q.inputMode==='numkey'){
+      // 拖拽题：p.placement 为玩家排好的数组
+      if(q.inputMode==='drag'){
+        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
+        const placement=Array.isArray(p.placement)?p.placement:[];
+        const ok=judgeDrag(this.word,placement);
+        q.answered=true;q.placement=placement;q.correct=ok;q.selected=null;
+        choiceAnswer={correct:ok};
+        action='submit';p={text:ok?this.expected:'__incorrect_choice__'};
+      }else if(q.inputMode==='numkey'){
+        // 数字键盘题：p.value 为玩家输入的数字串
         if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
         const ok=judgeNumKey(q,p.value);
         q.answered=true;q.entered=String(p.value??'');q.selected=null;q.correct=ok;
@@ -432,7 +445,7 @@ export class Session {
       ...(this.drawOnly?{favorites:this.favorites(),wordSaved:(this.profile.notebook?.saved??[]).includes(this.word?.id)}:{}),
       boss:this.stage?.bossMode?directorSnapshot(s,this.attempts):null,
       answerFeedback:!!((this.stage?.studyMode||this.stage?.bossMode)&&this.cooldownKind==='word'&&this.cooldown>0&&this.lastAnswer?.correct&&!this.chanting),
-      choice:publicChoice(this.choice()),
+      choice:this.choice()?.inputMode==='drag'?publicDrag(this.choice()):publicChoice(this.choice()),
       prompt:this.chanting||this.hinted||(this.stage?.lesson!=='listening'&&!this.recalling)?this.expected??'':this.stage?.lesson==='sentence'?this.word?.translation:this.stage?.lesson==='listening'?'听音后拼写':this.word?.meaning,
       index:this.index, chanting:this.chanting, hinted:this.hinted, heard:this.heard, playing:this.playing, paused:this.paused, stopped:this.stopped, cooldown:this.cooldown,
       attempts:this.attempts, peak:this.peak, result:finalFeedback?null:this.result, intent:s?(this.stage?.bossMode?directorIntent(s):duel.enemyIntent(s)):null,

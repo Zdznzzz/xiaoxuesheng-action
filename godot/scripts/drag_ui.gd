@@ -1,0 +1,232 @@
+extends RefCounted
+## 拖拽答题 UI（题包 drag_build / drag_sort 题专用）。
+##
+## drag_build：按槽位拼装（如 声母+韵母+声调）
+## drag_sort ：给素材排序（如 笔画笔顺）
+##
+## 交互设计（需求文档 §4.1「零输入门槛」）：
+##   - 只用点选，不做真正的拖拽手势：先点素材、再点槽位即可放入
+##     （低龄操作更稳，且触屏与鼠标行为一致）
+##   - 点已放入的槽位可取出
+##   - 全部槽位填满后才允许提交
+##
+## 判题在 bridge 侧（session.mjs 的 choose 分支，p.placement）。
+
+const T = preload("res://scripts/design_tokens.gd")
+
+static func active(h) -> bool:
+	if not (h.data.get("choice") is Dictionary):
+		return false
+	if h.data.get("chanting", false):
+		return false
+	return str(h.data.choice.get("inputMode", "")) == "drag"
+
+static func locked(h) -> bool:
+	var q: Dictionary = h.data.choice
+	return bool(q.answered) or h.data.get("paused", false) or h.data.get("stopped", false)
+
+static func is_build(h) -> bool:
+	return str(h.data.choice.get("mode", "")) == "drag_build"
+
+## 当前 placement（build 是定长 null 数组，sort 是变长数组）
+static func placement(h) -> Array:
+	var q: Dictionary = h.data.choice
+	var p = q.get("placement", [])
+	return p if p is Array else []
+
+## drag_build：当前选中的素材
+static func sel(h) -> Dictionary:
+	var q: Dictionary = h.data.choice
+	var s = q.get("sel", {})
+	return s if s is Dictionary else {}
+
+## drag_sort：已放入顺序区的下标（相对 items）
+static func order(h) -> Array:
+	return placement(h)
+
+## 把素材放进槽位 / 追加到顺序区
+static func place(h, token: String) -> void:
+	if not active(h) or locked(h):
+		return
+	var q: Dictionary = h.data.choice
+	if is_build(h):
+		var s := sel(h)
+		if str(s.get("token", "")) != token:
+			return
+		# 找第一个空槽
+		var arr := placement(h).duplicate()
+		for i in arr.size():
+			if arr[i] == null:
+				arr[i] = str(s.get("value", ""))
+				break
+		q["placement"] = arr
+		q["sel"] = {}
+	else:
+		var arr2 := placement(h).duplicate()
+		# token 是 items 的下标字符串；允许移动已放入的项
+		if not token.is_valid_int():
+			return
+		var idx := token.to_int()
+		arr2.erase(idx)
+		arr2.append(idx)
+		q["placement"] = arr2
+	h.data["choice"] = q
+
+## 从槽位取出
+static func remove_at(h, index: int) -> void:
+	if not active(h) or locked(h):
+		return
+	var q: Dictionary = h.data.choice
+	var arr := placement(h).duplicate()
+	if index < 0 or index >= arr.size():
+		return
+	if is_build(h):
+		arr[index] = null
+	else:
+		arr.remove_at(index)
+	q["placement"] = arr
+	h.data["choice"] = q
+
+## 选中某个候选素材（drag_build）
+static func select(h, slot: String, value: String) -> void:
+	if not active(h) or locked(h):
+		return
+	var q: Dictionary = h.data.choice
+	q["sel"] = {"slot": slot, "value": value, "token": slot + ":" + value}
+	h.data["choice"] = q
+
+## drag_sort：尚未放入的顺序区候选
+static func remaining(h) -> Array:
+	var used := {}
+	for v in placement(h):
+		used[int(v)] = true
+	var out := []
+	var items: Array = h.data.choice.get("items", [])
+	for i in items.size():
+		if not used.has(i):
+			out.append(i)
+	return out
+
+static func submit(h) -> void:
+	if not active(h) or locked(h):
+		return
+	var q: Dictionary = h.data.choice
+	var arr := placement(h)
+	if is_build(h):
+		for v in arr:
+			if v == null:
+				return
+	elif arr.size() != int((h.data.choice.get("items", []) as Array).size()):
+		return
+	h.bridge.request("choose", {"token": q.token, "placement": arr})
+
+static func build(h) -> void:
+	if not active(h):
+		return
+	for child in h.ui.get_children():
+		if child is Control and child.position.y >= 420 and child.position.y < 604:
+			h.ui.remove_child(child)
+			child.queue_free()
+	h.field = null
+	var is_locked := locked(h)
+	var q: Dictionary = h.data.choice
+
+	if is_build(h):
+		var slots: Array = q.get("slots", [])
+		# 槽位区（上半）：每个槽位一个按钮
+		for i in slots.size():
+			var arr := placement(h)
+			var filled: bool = i < arr.size() and arr[i] != null
+			var caption: String = str(arr[i]) if filled else str(slots[i])
+			var rect := Rect2(648 + i * 196, 452, 188, 48)
+			var b: Button = h.button(caption, rect, func(): remove_at(h, i), filled, is_locked)
+			b.name = "DragSlot_%d" % i
+			b.add_theme_font_size_override("font_size", 20)
+		# 候选区（下半）：按槽位分组
+		var pool: Dictionary = q.get("pool", {})
+		var s := sel(h)
+		var y := 512
+		for slot_name in slots:
+			var values: Array = pool.get(str(slot_name), [])
+			var x := 648
+			for v in values:
+				var token := str(slot_name) + ":" + str(v)
+				var chosen := str(s.get("token", "")) == token
+				var vb: Button = h.button(str(v), Rect2(x, y, 88, 36), func(): select(h, str(slot_name), str(v)), chosen, is_locked)
+				vb.name = "DragOpt_%s_%s" % [slot_name, v]
+				vb.add_theme_font_size_override("font_size", 16)
+				x += 96
+			y += 44
+	else:
+		# 顺序区
+		var arr2 := placement(h)
+		var items: Array = q.get("items", [])
+		for i in arr2.size():
+			var idx := int(arr2[i])
+			var label: String = str(items[idx]) if idx < items.size() else "?"
+			var rb: Button = h.button(label, Rect2(648 + i * 100, 452, 92, 48), func(): remove_at(h, i), false, is_locked)
+			rb.name = "DragSeq_%d" % i
+			rb.add_theme_font_size_override("font_size", 18)
+		# 候选区
+		var x2 := 648
+		var y2 := 512
+		for idx2 in remaining(h):
+			var lbl: String = str(items[int(idx2)]) if int(idx2) < items.size() else "?"
+			var cb: Button = h.button(lbl, Rect2(x2, y2, 92, 38), func(): place(h, str(idx2)), false, is_locked)
+			cb.name = "DragPick_%d" % int(idx2)
+			cb.add_theme_font_size_override("font_size", 18)
+			x2 += 100
+			if x2 > 1180:
+				x2 = 648
+				y2 += 44
+
+	# 提交按钮
+	var ready := false
+	if is_build(h):
+		var arr3 := placement(h)
+		ready = arr3.size() > 0
+		for v in arr3:
+			if v == null:
+				ready = false
+	var sb: Button = h.button("提交", Rect2(1084, 560, 148, 42), func(): submit(h), true, is_locked or not ready)
+	sb.name = "DragSubmit"
+	sb.add_theme_font_size_override("font_size", 18)
+
+static func _refresh(h) -> void:
+	build(h)
+
+static func draw(h) -> void:
+	if not active(h):
+		return
+	h.draw_rect(Rect2(32, 420, 1216, 184), T.INK)
+	h.panel(Rect2(32, 420, 584, 184), T.SURFACE)
+	h.panel(Rect2(632, 420, 616, 184), T.SURFACE)
+
+	var q: Dictionary = h.data.choice
+	var hint := "先点素材，再点上方槽位放入" if is_build(h) else "按顺序点选素材"
+	h.text_at(hint, 48, 447, 15, T.GREEN)
+
+	var status := "作答中"
+	if bool(q.answered):
+		status = "回答正确" if bool(q.correct) else "正确答案已标出"
+	elif is_build(h):
+		var s := sel(h)
+		status = ("已选：" + str(s.get("value", ""))) if s.get("token", "") != "" else "未选择素材"
+	h.text_at(status, 648, 428, 13, T.GREEN if not bool(q.answered) or bool(q.correct) else T.RED)
+
+	h.wrapped(str(q.get("prompt", "")), Rect2(48, 486, 548, 56), 24, T.TEXT)
+
+	if is_build(h):
+		var arr := placement(h)
+		var shown := PackedStringArray()
+		for v in arr:
+			shown.append("＿" if v == null else str(v))
+		h.text_at(" + ".join(shown), 48, 556, 22, T.TEXT)
+	else:
+		var arr2 := placement(h)
+		var items: Array = q.get("items", [])
+		var shown2 := PackedStringArray()
+		for v in arr2:
+			var i2 := int(v)
+			shown2.append(str(items[i2]) if i2 < items.size() else "?")
+		h.text_at(" → ".join(shown2) if shown2.size() > 0 else "（尚未排列）", 48, 556, 20, T.TEXT)
