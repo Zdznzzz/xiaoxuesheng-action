@@ -1,6 +1,6 @@
-﻿import * as esbuild from 'esbuild';
+import * as esbuild from 'esbuild';
 import {createHash} from 'node:crypto';
-import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,existsSync,readdirSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const here=path.dirname(fileURLToPath(import.meta.url));
@@ -30,7 +30,19 @@ await esbuild.build({entryPoints:[path.join(here,'entry.mjs')],bundle:true,forma
       ...catalog.map((book,i)=>`import pool${i} from '../data/books/${book.id}.json';`),
     ];
     code=code.replace(/const read=name=>[^\n]+/,`const bundled={'catalog.json':catalog,'archived-words.json':archivedWords,${catalog.map((book,i)=>`'${book.id}.json':pool${i}`).join(',')}};\nconst read=name=>bundled[name];`);
-    return {contents:imports.join('\n')+'\n'+code,loader:'js',resolveDir:path.dirname(args.path)};
+    // 题包：浏览器端不能读文件系统，因此在这里把题包 JSON 内联进产物，
+    // 并把 loadAllPacks() 换成由内联数据直接构造的等价结果。
+    const packsDir=path.join(game,'data/packs');
+    const packIds=existsSync(packsDir)
+      ? readdirSync(packsDir).filter(f=>f.endsWith('.json')&&f!=='catalog.json').map(f=>f.replace(/\.json$/,'')).sort()
+      : [];
+    const packImports=packIds.map((id,i)=>`import pack${i} from '../data/packs/${id}.json';`);
+    const packEntries=packIds.map((id,i)=>`${JSON.stringify(id)}:pack${i}`).join(',');
+    code=code.replace(/import \{loadAllPacks, initNodePacks\} from '\.\/packs-node\.mjs';/,
+      `import {setPackSource,toBookEntry,toWordRecord} from './packs.mjs';\nconst PACKS={${packEntries}};`);
+    code=code.replace(/initNodePacks\(\);\s*const packData=loadAllPacks\(\);/,
+      `setPackSource({packs:PACKS,catalog:null});\nconst packData={errors:[],books:Object.values(PACKS).map(toBookEntry),pools:new Map(Object.entries(PACKS).map(([id,pack])=>[id,pack.questions.map(q=>toWordRecord(q,id))]))};`);
+    return {contents:imports.concat(packImports).join('\n')+'\n'+code,loader:'js',resolveDir:path.dirname(args.path)};
   });
  }}]});
 const out=path.resolve(here,'../dist');

@@ -6,13 +6,10 @@
  */
 
 import assert from 'node:assert';
+import {loadPack, loadCatalog, listPackIds, loadAllPacks} from '../godot/bridge/packs-node.mjs';
 import {
-  loadPack,
-  loadCatalog,
-  listPackIds,
   toWordRecord,
   toBookEntry,
-  loadAllPacks,
   playability,
   TYPE_SUPPORT,
   ENGINE_MODES,

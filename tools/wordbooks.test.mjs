@@ -20,7 +20,8 @@ const t = (name, fn) => {
 
 // wordbooks.mjs 依赖 TS 源（words.ts），Node 直接 import 会失败，
 // 因此这里只验证纯数据面：题包加载与 id 隔离。
-import {loadAllPacks, toWordRecord, loadPack} from '../godot/bridge/packs.mjs';
+import {loadAllPacks, loadPack} from '../godot/bridge/packs-node.mjs';
+import {toWordRecord} from '../godot/bridge/packs.mjs';
 
 const ENGLISH_BOOK_IDS = ['zk', 'gk', 'cet4', 'cet6', 'ky'];
 

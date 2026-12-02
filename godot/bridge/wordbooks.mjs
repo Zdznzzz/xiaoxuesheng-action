@@ -1,13 +1,14 @@
 import {readFileSync} from 'node:fs';
 import {WORDS,ARCHIVED_WORD_IDS} from '../legacy/packages/client/src/academy/words.ts';
 import {activeCustomWords,CUSTOM_BOOK_ID,getCustomBook,hasCustomBook} from './custom-book.mjs';
-import {loadAllPacks} from './packs.mjs';
+import {loadAllPacks, initNodePacks} from './packs-node.mjs';
 
 const read=name=>JSON.parse(readFileSync(new URL('../data/books/'+name,import.meta.url),'utf8'));
 for(const id of read('archived-words.json'))ARCHIVED_WORD_IDS.add(id);
 
 // 本项目题包（godot/data/packs）投影成引擎可消费的词条，接在英语词书之后。
 // 题包与英语词书 id 不重叠，因此不会互相污染；加载失败不影响原有词书可用。
+initNodePacks();
 const packData=loadAllPacks();
 export const PACK_ERRORS=Object.freeze([...packData.errors]);
 export const BOOKS=[...read('catalog.json'),...packData.books];

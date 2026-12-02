@@ -11,11 +11,12 @@
  *   - 题包作为独立 book id 出现，不污染英语词书
  *   - 投影是有损的：drag_build / drag_sort / calc 无法用现有三模式承载，
  *     它们被标记 playable=false，留给 M2 的新 UI
+ *
+ * 双端加载：
+ *   - Node（测试 / 脚本）：本模块直接读文件系统
+ *   - 浏览器（esbuild 打包）：web/build.mjs 在 wordbooks.mjs 的 onLoad
+ *     钩子里把题包 JSON 内联，不再打入本模块的文件系统调用
  */
-
-import {readFileSync, readdirSync, existsSync} from 'node:fs';
-
-const PACKS_DIR_URL = new URL('../data/packs/', import.meta.url);
 
 /** 引擎现有答题模式（choice_ui.gd MODES） */
 export const ENGINE_MODES = Object.freeze(['spelling', 'choose_meaning', 'choose_word']);
@@ -33,46 +34,44 @@ export const TYPE_SUPPORT = Object.freeze({
   drag_sort: {playable: false, mode: null},
 });
 
-const isStr = v => typeof v === 'string' && v.trim() !== '';
-
 /**
- * 把单个题包读成内存结构。
- * @returns {{pack: object|null, error: string|null}}
+ * 注入式数据源（浏览器打包时由 build.mjs 注入）。
+ * 形状：{packs: Record<string, packObject>, catalog: object[]}
  */
-export function loadPack(id) {
-  const url = new URL(id + '.json', PACKS_DIR_URL);
-  if (!existsSync(url)) return {pack: null, error: `题包不存在: ${id}`};
-  try {
-    const pack = JSON.parse(readFileSync(url, 'utf8'));
-    if (!pack || !Array.isArray(pack.questions)) {
-      return {pack: null, error: `题包格式非法: ${id}`};
-    }
-    return {pack, error: null};
-  } catch (e) {
-    return {pack: null, error: `题包解析失败: ${id} (${e.message})`};
-  }
+let INJECTED = null;
+
+/** 设置题包数据源 */
+export function setPackSource(source) {
+  INJECTED = source && typeof source === 'object' ? source : null;
 }
 
-/** 读取 catalog.json（没有就返回空数组） */
+/** 是否已有注入数据源 */
+export function hasInjectedSource() {
+  return INJECTED !== null;
+}
+
+// ---------------------------------------------------------------- 注入源
+// 浏览器与 Node 都用同一个注入接口。
+
+/** 读取 catalog（仅注入源；Node 侧见 packs-node.mjs） */
 export function loadCatalog() {
-  const url = new URL('catalog.json', PACKS_DIR_URL);
-  if (!existsSync(url)) return [];
-  try {
-    const rows = JSON.parse(readFileSync(url, 'utf8'));
-    return Array.isArray(rows) ? rows : [];
-  } catch {
-    return [];
-  }
+  return INJECTED && Array.isArray(INJECTED.catalog) ? INJECTED.catalog : [];
 }
 
-/** 列出目录下全部题包 id */
+/** 列出全部题包 id（仅注入源；Node 侧见 packs-node.mjs） */
 export function listPackIds() {
-  if (!existsSync(PACKS_DIR_URL)) return [];
-  return readdirSync(PACKS_DIR_URL)
-    .filter(f => f.endsWith('.json') && f !== 'catalog.json')
-    .map(f => f.replace(/\.json$/, ''))
-    .sort();
+  return INJECTED ? Object.keys(INJECTED.packs || {}).sort() : [];
 }
+
+/** 读取单个题包（仅注入源；Node 侧见 packs-node.mjs） */
+export function loadPack(id) {
+  const pack = INJECTED && (INJECTED.packs || {})[id];
+  if (!pack) return {pack: null, error: `题包不存在: ${id}`};
+  if (!Array.isArray(pack.questions)) return {pack: null, error: `题包格式非法: ${id}`};
+  return {pack, error: null};
+}
+
+// ---------------------------------------------------------------- 投影
 
 /**
  * 题目 → 引擎单词记录（有损投影）。
@@ -86,7 +85,7 @@ export function toWordRecord(question, packId) {
   const options = Array.isArray(question.options) ? question.options : [];
   const correctText = Number.isInteger(question.answer) ? options[question.answer] : undefined;
 
-  // compare 题没有 options 数组，用三个比较符
+  // compare 题没有 options 数组，用比较符作为答案文本
   let meaning = correctText;
   if (question.type === 'compare') meaning = String(question.answer);
 
@@ -157,9 +156,7 @@ export function loadAllPacks() {
 /** 统计某个题包有多少题能被现有引擎直接玩 */
 export function playability(pack) {
   const total = pack.questions.length;
-  const playable = pack.questions.filter(
-    q => (TYPE_SUPPORT[q.type] || {}).playable,
-  ).length;
+  const playable = pack.questions.filter(q => (TYPE_SUPPORT[q.type] || {}).playable).length;
   const byType = {};
   for (const q of pack.questions) {
     const t = q.type;
