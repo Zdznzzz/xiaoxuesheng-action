@@ -130,10 +130,17 @@ static func draw(h) -> void:
 	# 题干
 	h.wrapped(str(q.get("prompt", "")), Rect2(48, 486, 548, 48), 30, T.TEXT)
 
-	# 输入回显：大号，右对齐，带下划线
+	# 输入回显：大号，垂直居中于输入框
 	var shown := entered(h)
 	if shown == "":
 		shown = "—"
 	var box := Rect2(48, 540, 548, 46)
 	h.draw_rect(box, T.DEEP)
-	h.text_at(shown, 48, 544, 32, T.TEXT if not bool(q.answered) else (T.GREEN if bool(q.correct) else T.RED), 548)
+	# 原先写死基线 544（框顶+4），而 draw_string 的 y 是基线：
+	# 32px 字的 ascent=38，文字实际占 506..554，上沿溢出框外 34px。
+	# 改用 text_in_box 按框中心自动换算基线。
+	# 字号取 30：NotoSansSC 在 32px 时行高约 48，超过框高 46 会溢出；
+	# 30px 行高约 45，留 1px 余量，配合 text_in_box 可真正居中。
+	h.text_in_box(shown, box, 30,
+		T.TEXT if not bool(q.answered) else (T.GREEN if bool(q.correct) else T.RED),
+		box.size.x, false, 16)

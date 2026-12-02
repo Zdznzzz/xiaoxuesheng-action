@@ -49,8 +49,10 @@ static func draw(h) -> void:
 static func hud(h) -> void:
 	var b:Dictionary=h.data.boss
 	var s=h.state()
-	h.panel(Rect2(418,140,450,65),T.SURFACE,T.ORANGE)
-	h.text_at("语文总监",432,163,20,T.TEXT)
+	var hud_box:=Rect2(418,140,450,65)
+	h.panel(hud_box,T.SURFACE,T.ORANGE)
+	# 标题行：框内上部（用统一换算，避免手写基线偏出）
+	h.text_in_box("语文总监",Rect2(hud_box.position.x+14,hud_box.position.y+6,hud_box.size.x-28,30),20,T.TEXT)
 	h.text_at("阶段 %s / %s" % [["Ⅰ","Ⅱ","Ⅲ"][int(b.phase)-1],b.attackName],630,161,12,T.ORANGE,222)
 	h.bar(Rect2(432,176,420,6),s.botHp,s.enemyMaxHp,T.ORANGE)
 	h.hit_feedback.hp_trail(h,Rect2(432,176,420,6))

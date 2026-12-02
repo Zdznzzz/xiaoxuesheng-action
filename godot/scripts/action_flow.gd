@@ -94,8 +94,9 @@ static func draw(h) -> void:
 	if h.page in ["battle","modes"] or not h.bridge.ready_to_play: return
 	if h.page=="books" and h.book_setup_open:return
 	var next=describe(h)
-	h.panel(Rect2(960,614,288,78),T.SURFACE,T.GREEN)
-	h.text_at(next.context,974,637,13,T.MUTED,260)
+	var tip_box:=Rect2(960,614,288,78)
+	h.panel(tip_box,T.SURFACE,T.GREEN)
+	h.text_in_box(next.context,tip_box,13,T.MUTED,260,false,14)
 
 static func memory_for_mission(h) -> void:
 	if h.data.get("stage") is Dictionary and h.data.stage.get("bookMode",false):

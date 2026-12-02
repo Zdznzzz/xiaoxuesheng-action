@@ -344,16 +344,45 @@ func text_at(value: String, x: float, y: float, size_px: int = T.FONT_BODY, colo
 	var face=mono if is_mono else display_font if size_px>=T.FONT_DISPLAY_THRESHOLD else font
 	draw_string(face, Vector2(x, y), value, HORIZONTAL_ALIGNMENT_LEFT, width, size_px, color)
 
+## 把文字垂直居中画进一个背景框里。
+##
+## 为什么需要它：draw_string 的 y 是「基线」，不是顶边、也不是中心。
+## 直接把框的 y（或 y+4 之类的手写偏移）当基线传进去，文字会整体偏上：
+##   32px 字号的 ascent=38，基线取 544 时文字实际占 506..554，
+##   而输入框是 540..586 —— 上沿溢出 34px，看起来就是「字浮在框外」。
+## 正确基线 = 框中心 + (ascent - descent) / 2，随字号自动换算。
+func text_in_box(value: String, box: Rect2, size_px: int = T.FONT_BODY, color: Color = T.TEXT,
+		width: float = -1, is_mono: bool = false, pad_x: float = 0.0) -> void:
+	var face=mono if is_mono else display_font if size_px>=T.FONT_DISPLAY_THRESHOLD else font
+	var ascent=face.get_ascent(size_px)
+	var descent=face.get_descent(size_px)
+	var baseline=box.position.y+box.size.y*0.5+(ascent-descent)*0.5
+	draw_string(face, Vector2(box.position.x+pad_x, baseline), value,
+		HORIZONTAL_ALIGNMENT_LEFT, width, size_px, color)
+
+## 同 text_in_box，但右对齐（用于输入回显等需要贴右侧的场合）。
+func text_in_box_right(value: String, box: Rect2, size_px: int = T.FONT_BODY, color: Color = T.TEXT,
+		is_mono: bool = false, pad_x: float = 0.0) -> void:
+	var face=mono if is_mono else display_font if size_px>=T.FONT_DISPLAY_THRESHOLD else font
+	var ascent=face.get_ascent(size_px)
+	var descent=face.get_descent(size_px)
+	var baseline=box.position.y+box.size.y*0.5+(ascent-descent)*0.5
+	draw_string(face, Vector2(box.position.x+pad_x, baseline), value,
+		HORIZONTAL_ALIGNMENT_RIGHT, box.size.x-pad_x*2, size_px, color)
+
 func wrapped(value: String, rect: Rect2, size_px: int = T.FONT_BODY, color: Color = T.TEXT) -> void:
 	var line = ""
-	var y = rect.position.y
+	# 从 rect 顶边开始排版：首行基线要下移一个 ascent，
+	# 否则第一行会整体画到框外上方（draw_string 的 y 是基线，不是顶边）。
+	var ascent = font.get_ascent(size_px)
+	var y = rect.position.y + ascent
 	for ch in value:
 		if ch == "\n" or font.get_string_size(line + ch, HORIZONTAL_ALIGNMENT_LEFT, -1, size_px).x > rect.size.x:
 			text_at(line, rect.position.x, y, size_px, color)
 			y += size_px * 1.6
 			line = "" if ch == "\n" else ch
 		else: line += ch
-		if y > rect.end.y: return
+		if y - ascent > rect.end.y: return
 	text_at(line, rect.position.x, y, size_px, color)
 
 func panel(rect: Rect2, color: Color = T.PANEL, edge: Color = T.EDGE) -> void:

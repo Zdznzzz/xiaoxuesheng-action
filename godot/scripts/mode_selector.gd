@@ -90,5 +90,6 @@ static func draw(h) -> void:
 		if selected:
 			h.draw_rect(Rect2(r.position+Vector2(T.MODE_CARD_PAD,12),Vector2(66,22)),T.GREEN)
 			h.text_at("已选择",r.position.x+T.MODE_CARD_PAD+12,r.position.y+28,12,T.INK)
-	h.panel(Rect2(960,614,288,78),T.SURFACE,T.GREEN)
-	h.text_at(modes_for(h)[h.mode_choice].caption,974,637,13,T.MUTED,260)
+	var tip_box:=Rect2(960,614,288,78)
+	h.panel(tip_box,T.SURFACE,T.GREEN)
+	h.text_in_box(modes_for(h)[h.mode_choice].caption,tip_box,13,T.MUTED,260,false,14)
