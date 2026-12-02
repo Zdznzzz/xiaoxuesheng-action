@@ -97,6 +97,8 @@ export function toWordRecord(question, packId) {
     translation: '',
     pack: packId,
     phonetic: '',
+    // 战区：GDD 的「据点」，与引擎的 chapter（每 100 词翻页）正交
+    unit: question.unit ?? '',
     // 引擎按 frequency 排序取池；题包没有词频概念，统一给 0
     frequency: 0,
     // ---- 以下为保留字段，供 M2 使用 ----

@@ -7,14 +7,33 @@ const CODES={"zk":"中考","gk":"高考","cet4":"CET / 04","cet6":"CET / 06","ky
 const NOTES={"zk":"初中阶段常用词汇","gk":"高中阶段常用词汇","cet4":"从基础词汇开始，建立日常积累。","cet6":"扩展词汇范围，巩固辨析与拼写。","ky":"面向考研词汇标签的系统学习。"}
 
 static func open(h) -> void:
-	h.book_draft={"id":h.data.bookSettings.selected,"batch":h.data.study.settings.batch,"goal":h.data.study.settings.goal,"difficulty":h.data.study.settings.get("difficulty","all")}
+	h.book_draft={"id":h.data.bookSettings.selected,"batch":h.data.study.settings.batch,"goal":h.data.study.settings.goal,"difficulty":h.data.study.settings.get("difficulty","all"),"unit":h.data.bookSettings.get("unit",null)}
 	h.book_setup_open=true;h.rebuild()
 
 static func close(h) -> void:
 	h.book_setup_open=false;h.rebuild()
 
 static func choose(h,key:String,value) -> void:
-	h.book_draft[key]=value;h.rebuild()
+	h.book_draft[key]=value
+	# 换书目时战区回到该书的第一个战区
+	if key=="id":
+		var units:=units_of(h,value)
+		h.book_draft["unit"]=units[0].id if units.size()>0 else null
+	h.rebuild()
+
+## 取某本题包的战区列表（英语词书没有 units，返回空）
+static func units_of(h,book_id) -> Array:
+	for book in h.data.books:
+		if book.id==book_id:
+			var u=book.get("units",[])
+			return u if u is Array else []
+	return []
+
+## 提交战区给 bridge
+static func pick_unit(h,unit_id) -> void:
+	h.book_draft["unit"]=unit_id
+	h.bridge.request("unit_select",{"unit":unit_id})
+	h.rebuild()
 
 static func card_rect(index:int,total:int) -> Rect2:
 	var step=1216.0/total
@@ -43,6 +62,15 @@ static func build(h) -> void:
 		var amount=[5,10,20,30][i]
 		var b=h.button("%d 词" % amount,Rect2(452+i*100,529,90,42),func():choose(h,"goal",amount),h.book_draft.goal==amount)
 		b.name="Goal_"+str(amount);b.add_theme_font_size_override("font_size",17)
+	# 战区选择（仅题包有 units）
+	var units:=units_of(h,h.book_draft.id)
+	if units.size()>0:
+		for i in units.size():
+			var u:Dictionary=units[i]
+			var active=str(h.book_draft.get("unit",""))==str(u.id)
+			var ub=h.button(str(u.name),Rect2(48+i*240,336,228,40),func():pick_unit(h,u.id),active)
+			ub.name="Unit_"+str(u.id)
+			ub.add_theme_font_size_override("font_size",14)
 	var save=h.button("保存词书与计划",Rect2(920,529,304,42),func():h.bridge.request("book_plan_save",h.book_draft.duplicate()),true)
 	save.name="SaveBookPlan";save.add_theme_font_size_override("font_size",19)
 
@@ -67,6 +95,18 @@ static func draw(h) -> void:
 		var sample:PackedStringArray=[]
 		for j in mini(3,book.preview.size()):sample.append(book.preview[j].word)
 		h.text_at(" · ".join(sample),x+13,y+224,12,T.MUTED,r.size.x-23,true)
+	var units2:=units_of(h,h.book_draft.id)
+	if units2.size()>0:
+		h.text_at("战区 / 据点",48,306,18,T.TEXT)
+		h.text_at("选定战区后，本轮只练该单元的知识点",268,306,13,T.MUTED)
+		var cur:=str(h.book_draft.get("unit",""))
+		var cur_name:=""
+		var cur_code:=""
+		for u in units2:
+			if str(u.id)==cur:
+				cur_name=str(u.name);cur_code=str(u.get("codename",""));break
+		if cur_code!="":
+			h.text_at(cur_code,48,392,13,T.GREEN,1200)
 	h.text_at("词汇难度",48,452,18,T.TEXT)
 	h.text_at("基础词按常用词频前 2000 名筛选",804,452,13,T.MUTED)
 	h.panel(Rect2(32,485,1216,117),T.SURFACE)

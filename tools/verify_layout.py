@@ -189,7 +189,7 @@ def check_packs() -> None:
 
     for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs",
                    "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs",
-                   "numkey.test.mjs", "drag.test.mjs"):
+                   "numkey.test.mjs", "drag.test.mjs", "units.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
     # 原词书不能被误删（引擎仍依赖）
@@ -210,6 +210,11 @@ def check_packs() -> None:
     dg = REPO / "godot" / "scripts" / "drag_ui.gd"
     check("scripts/drag_ui.gd 存在", dg.is_file())
     check("choice_ui 已转发 drag", "DragUI" in cup)
+
+    # 战区
+    check("bridge/units.mjs 存在", (REPO / "godot" / "bridge" / "units.mjs").is_file())
+    bl = read("godot/scripts/book_library.gd")
+    check("book_library 有战区选择", "units_of" in bl and "unit_select" in bl)
     wb = read("godot/bridge/wordbooks.mjs")
     check("wordbooks 已接入题包", "loadAllPacks" in wb and "packData.books" in wb)
 
@@ -230,6 +235,7 @@ def check_node_suite() -> None:
         ("tools/build.test.mjs", "构建回归"),
         ("tools/numkey.test.mjs", "数字键盘题"),
         ("tools/drag.test.mjs", "拖拽题"),
+        ("tools/units.test.mjs", "战区推进"),
     ):
         code, out = run([node, script], cwd=REPO)
         check(f"{label}通过", code == 0, out.strip().splitlines()[-1] if out.strip() else f"exit {code}")

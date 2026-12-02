@@ -9,6 +9,8 @@ import {StudyMission} from './study-mission.mjs';
 import {migrateProgression,progressionSummary,claimLevels,setSupplyEnabled,applyLevelPerks,recordWallet,learningLevel,leaderboardWorshipStatus,claimLeaderboardWorship} from './progression.mjs';
 import {migrateRecruitment,recruitmentSummary,awardRecall,awardRecognition,isUnlocked,recruit,drawRecruit,buySupply,deploySupplies} from './recruitment.mjs';
 import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey,createDrag,judgeDrag,publicDrag} from './choice-questions.mjs';
+import {resolveUnit,filterByUnit,listUnits,unitProgress} from './units.mjs';
+import {PACK_UNITS} from './wordbooks.mjs';
 import {DIRECTOR_RULES,directorPool,createDirector,directorCast,advanceDirector,directorIntent,directorSnapshot} from './director-boss.mjs';
 const root = '../legacy/packages/client/src/academy/';
 const [duel, learning, expedition, data, words, growth, combat, notebook, audio, chars] = await Promise.all([
@@ -29,10 +31,10 @@ export class Session {
     }else this.customBook=getCustomBook(this.profile);
     attachCustomBook(this.profile,this.customBook);
     const available=id=>BOOKS.some(b=>b.id===id)||(id===CUSTOM_BOOK_ID&&hasCustomBook(this.profile));
-    this.bookSettings={selected:'cet4',recall:false};
+    this.bookSettings={selected:'cet4',recall:false,unit:null};
     if(savePath&&existsSync(savePath+'.books.json')){
       const stored=JSON.parse(readFileSync(savePath+'.books.json','utf8'));
-      if(available(stored.selected))this.bookSettings={selected:stored.selected,recall:!!stored.recall};
+      if(available(stored.selected))this.bookSettings={selected:stored.selected,recall:!!stored.recall,unit:stored.unit??null};
     }
     this.study=new StudyPlanner(savePath?savePath+'.study.json':null);
     if(available(this.study.data.settings.selectedBook))this.bookSettings.selected=this.study.data.settings.selectedBook;
@@ -112,11 +114,24 @@ export class Session {
   }
   selectBook(id,recall=this.bookSettings.recall){
     requireBook(id,this.profile);
-    if(id!==this.bookSettings.selected)
+    const switching=id!==this.bookSettings.selected;
+    if(switching)
       this.study.configure({selectedBook:id,chapter:0},this.profile);
-    this.bookSettings={selected:id,recall:!!recall};
+    // 换书时重置战区；同书内保留当前战区
+    this.bookSettings={selected:id,recall:!!recall,unit:switching?null:this.bookSettings.unit};
     if(this.savePath){
       mkdirSync(dirname(this.savePath),{recursive:true});
+      writeFileSync(this.savePath+'.books.json.tmp',JSON.stringify(this.bookSettings));
+      renameSync(this.savePath+'.books.json.tmp',this.savePath+'.books.json');
+    }
+  }
+  /** 切战区；非法 id 回退到该题包第一个战区 */
+  selectUnit(unit){
+    const id=this.bookSettings.selected;
+    const entry=PACK_UNITS.get(id);
+    if(!entry) throw Error('当前内容不是题包，没有战区可选。');
+    this.bookSettings={...this.bookSettings,unit:resolveUnit({units:entry.units},unit)};
+    if(this.savePath){
       writeFileSync(this.savePath+'.books.json.tmp',JSON.stringify(this.bookSettings));
       renameSync(this.savePath+'.books.json.tmp',this.savePath+'.books.json');
     }
@@ -126,18 +141,38 @@ export class Session {
     if(![5,10,15].includes(batch)||![5,10,20,30].includes(goal))throw Error('请选择支持的每轮词数与每日目标。');
     // The study file is authoritative for the saved plan. The book file remains a legacy mirror.
     this.study.configure({selectedBook:id,batch,goal,difficulty,chapter:0,planMode:'daily'},this.profile);
-    this.bookSettings={...this.bookSettings,selected:id};
+    this.bookSettings={...this.bookSettings,selected:id,unit:id!==this.bookSettings.selected?null:this.bookSettings.unit};
     if(this.savePath){
       writeFileSync(this.savePath+'.books.json.tmp',JSON.stringify(this.bookSettings));
       renameSync(this.savePath+'.books.json.tmp',this.savePath+'.books.json');
     }
+  }
+  /**
+   * 当前激活题包的战区列表（非题包返回空数组）。
+   * 战区与 chapter 正交：chapter 是每 100 词翻页，战区是教材单元。
+   */
+  units(id=this.bookSettings.selected){
+    const entry=PACK_UNITS.get(id);
+    return entry?entry.units:[];
+  }
+  /**
+   * 把词池收敛到某个战区。
+   * 必须在「全量」上过滤后再切片，否则先取 60 条再过滤会因样本不含该战区而落空。
+   * 未指定战区、或题包本身没有战区时原样返回。
+   */
+  unitPool(id,rows,unit){
+    const entry=PACK_UNITS.get(id);
+    if(!entry||!unit||!entry.units.length)return rows;
+    const ids=entry.idsByUnit.get(unit);
+    return ids?rows.filter(w=>ids.has(w.id)):[];
   }
   startBook(id,recall=false,keepPlan=false,difficulty=this.study.data.settings.difficulty){
     const book=requireBook(id,this.profile);
     if(!keepPlan)this.selectBook(id,recall);
     this.start('bridge-1');
     this.stage={...this.stage,id:'book:'+id,name:book.name,region:'词书训练',pack:id,bookMode:true,difficulty,recall:!!recall,reward:0,answerMode:this.phoneLayout?this.phoneMode:this.study.data.settings.answerMode??'spelling'};
-    this.pool=bookPool(id,this.profile,60,difficulty);
+    const scoped=this.unitPool(id,wordsAtDifficulty(id,this.profile,difficulty),this.bookSettings.unit);
+    this.pool=[...scoped].sort((a,b)=>(this.profile.words[a.id]?.due??0)-(this.profile.words[b.id]?.due??0)||a.frequency-b.frequency||a.word.localeCompare(b.word)).slice(0,60);
     this.id='wordbook:'+id+':'+randomUUID();
   }
   startStudy(retry=false,planned=null){
@@ -245,7 +280,11 @@ export class Session {
       if(!this.leaderboardWorshipEnabled)throw Error('请在已登录的 B 站 Toy 内领取膜拜奖励。');
       this.save(claimLeaderboardWorship(this.profile,p.rank,this.study.now()),'排行榜膜拜');
     }
-    if (action === 'book_select') this.selectBook(p.id,p.recall??this.bookSettings.recall);
+    if (action === 'book_select') {
+      this.selectBook(p.id,p.recall??this.bookSettings.recall);
+      if(p.unit!==undefined) this.selectUnit(p.unit);
+    }
+    if (action === 'unit_select') this.selectUnit(p.unit);
     if (action === 'book_plan_save') this.saveBookPlan(p);
     if (action === 'custom_book_preview') {
       let result;

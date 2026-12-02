@@ -19,6 +19,8 @@ await esbuild.build({entryPoints:[path.join(here,'entry.mjs')],bundle:true,forma
     const names=['duel','learning','expedition','data','words','growth','combat','notebook','audio','chars'];
     const files=['duel-engine','learning-core','expedition-core','expedition-data','words','growth-core','combat-skills','notebook-data','audio-library-data','character-data'];
     code=code.replace(/const root = [\s\S]*?\.map\(name => import\(root \+ name \+ '\.ts'\)\)\);/,names.map((n,i)=>`import * as ${n} from '../legacy/packages/client/src/academy/${files[i]}.ts';`).join('\n'));
+    // 题包数据由 wordbooks.mjs 统一内联（PACK_UNITS），session 不再读文件系统，
+    // 因此这里不需要再做注入替换。
     return {contents:code,loader:'js',resolveDir:path.dirname(args.path)};
   });
   build.onLoad({filter:/[\\/]bridge[\\/]wordbooks\.mjs$/},args=>{

@@ -63,6 +63,16 @@ t('产物不含 readdirSync', () => {
   assert.ok(!bundle.includes('readdirSync'), '产物里残留 readdirSync');
 });
 
+t('产物不含 packs-node（Node 专用模块不得进浏览器包）', () => {
+  assert.ok(!bundle.includes('packs-node'), '产物里残留 packs-node');
+});
+
+t('session.mjs 不得静态 import packs-node', () => {
+  const src = readFileSync(path.join(REPO, 'godot', 'bridge', 'session.mjs'), 'utf8');
+  const bad = /^\s*import\s+[^;]*from\s+['"]\.\/packs-node\.mjs['"]/m.test(src);
+  assert.strictEqual(bad, false, 'session.mjs 又静态引入了 packs-node');
+});
+
 t('产物含两个题包 id', () => {
   assert.ok(bundle.includes('yw-g1-s1'), '产物缺语文题包');
   assert.ok(bundle.includes('sx-g1-s1'), '产物缺数学题包');

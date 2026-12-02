@@ -14,6 +14,25 @@ export const PACK_ERRORS=Object.freeze([...packData.errors]);
 export const BOOKS=[...read('catalog.json'),...packData.books];
 const pools=new Map(read('catalog.json').map(book=>[book.id,read(book.id+'.json')]));
 for(const [id,rows] of packData.pools)pools.set(id,rows);
+
+/**
+ * 题包战区索引（纯数据，供 session 使用）。
+ * 只依赖已加载的 BOOKS / pools，不再触碰文件系统，
+ * 因此可以安全地进入浏览器产物。
+ * 形状：Map<bookId, {units: [{id,name,codename,count}], idsByUnit: Map<unitId, Set<qid>>, total}>
+ */
+export const PACK_UNITS=new Map();
+for(const book of packData.books){
+  const rows=pools.get(book.id)??[];
+  const idsByUnit=new Map();
+  for(const row of rows){
+    const unit=row.unit??'';
+    if(!unit)continue;
+    if(!idsByUnit.has(unit))idsByUnit.set(unit,new Set());
+    idsByUnit.get(unit).add(row.id);
+  }
+  PACK_UNITS.set(book.id,{units:book.units??[],idsByUnit,total:rows.length});
+}
 // The original engine intentionally reads its extensible StudyWord array at runtime.
 // Extend its contents without changing any source file, function or record schema.
 const known=new Set(WORDS.map(word=>word.id));
