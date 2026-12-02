@@ -8,7 +8,7 @@ import {StudyPlanner} from './study.mjs';
 import {StudyMission} from './study-mission.mjs';
 import {migrateProgression,progressionSummary,claimLevels,setSupplyEnabled,applyLevelPerks,recordWallet,learningLevel,leaderboardWorshipStatus,claimLeaderboardWorship} from './progression.mjs';
 import {migrateRecruitment,recruitmentSummary,awardRecall,awardRecognition,isUnlocked,recruit,drawRecruit,buySupply,deploySupplies} from './recruitment.mjs';
-import {createChoice,publicChoice,isChoice} from './choice-questions.mjs';
+import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey} from './choice-questions.mjs';
 import {DIRECTOR_RULES,directorPool,createDirector,directorCast,advanceDirector,directorIntent,directorSnapshot} from './director-boss.mjs';
 const root = '../legacy/packages/client/src/academy/';
 const [duel, learning, expedition, data, words, growth, combat, notebook, audio, chars] = await Promise.all([
@@ -69,6 +69,11 @@ export class Session {
     if(!this.choiceMode||this.chanting||!this.word)return null;
     const token=this.id+':'+this.index;
     if(this.choiceQuestion?.token!==token){
+      // 题包里的 calc 题走数字键盘，不生成四选一选项
+      if(this.word.inputMode==='numkey'){
+        this.choiceQuestion=createNumKey(this.word,token);
+        return this.choiceQuestion;
+      }
       const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
       const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'cet4':active;
       this.choiceQuestion=createChoice(this.word,book,this.stage.answerMode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
@@ -207,11 +212,20 @@ export class Session {
     if(action==='choose'){
       const q=this.choice();
       if(!q||q.token!==p.token)throw Error('题目已更新，请选择当前选项。');
-      const selected=q.options.find(o=>o.id===p.option);
-      if(!selected)throw Error('请选择当前题目的一个选项。');
-      if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
-      q.answered=true;q.selected=selected.id;q.correct=selected.correct;
-      choiceAnswer=selected;action='submit';p={text:selected.correct?this.expected:'__incorrect_choice__'};
+      // 数字键盘题：p.value 为玩家输入的数字串
+      if(q.inputMode==='numkey'){
+        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
+        const ok=judgeNumKey(q,p.value);
+        q.answered=true;q.entered=String(p.value??'');q.selected=null;q.correct=ok;
+        choiceAnswer={correct:ok};
+        action='submit';p={text:ok?this.expected:'__incorrect_choice__'};
+      }else{
+        const selected=q.options.find(o=>o.id===p.option);
+        if(!selected)throw Error('请选择当前题目的一个选项。');
+        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
+        q.answered=true;q.selected=selected.id;q.correct=selected.correct;
+        choiceAnswer=selected;action='submit';p={text:selected.correct?this.expected:'__incorrect_choice__'};
+      }
     }else if(action==='submit'&&this.choiceMode&&!this.chanting)throw Error('当前为选择题，请点选答案。');
     if (action === 'start') this.start(p.id);
     if (action === 'leaderboard_worship') {

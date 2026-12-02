@@ -29,7 +29,7 @@ export const ENGINE_MODES = Object.freeze(['spelling', 'choose_meaning', 'choose
 export const TYPE_SUPPORT = Object.freeze({
   choice: {playable: true, mode: 'choose_meaning'},
   compare: {playable: true, mode: 'choose_meaning'},
-  calc: {playable: false, mode: null},
+  calc: {playable: true, mode: 'numkey'},
   drag_build: {playable: false, mode: null},
   drag_sort: {playable: false, mode: null},
 });
@@ -106,6 +106,8 @@ export function toWordRecord(question, packId) {
     difficulty: question.difficulty ?? 1,
     playable: support.playable,
     engineMode: support.mode,
+    // 数字键盘题需要原文答案；choice 题由引擎自行生成干扰项
+    ...(question.type === 'calc' ? {inputMode: 'numkey', answer: String(question.answer ?? '')} : {}),
   };
 }
 

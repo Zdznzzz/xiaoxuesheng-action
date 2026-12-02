@@ -188,7 +188,8 @@ def check_packs() -> None:
     check("数学题包存在", (packs / "sx-g1-s1.json").is_file())
 
     for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs",
-                   "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs"):
+                   "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs",
+                   "numkey.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
     # 原词书不能被误删（引擎仍依赖）
@@ -198,6 +199,12 @@ def check_packs() -> None:
     bridge = REPO / "godot" / "bridge" / "packs.mjs"
     check("bridge/packs.mjs 存在", bridge.is_file())
     check("bridge/packs-node.mjs 存在", (REPO / "godot" / "bridge" / "packs-node.mjs").is_file())
+
+    # 数字键盘 UI
+    nk = REPO / "godot" / "scripts" / "numkey_ui.gd"
+    check("scripts/numkey_ui.gd 存在", nk.is_file())
+    cup = read("godot/scripts/choice_ui.gd")
+    check("choice_ui 已转发 numkey", "NumKeyUI" in cup)
     wb = read("godot/bridge/wordbooks.mjs")
     check("wordbooks 已接入题包", "loadAllPacks" in wb and "packData.books" in wb)
 
@@ -216,6 +223,7 @@ def check_node_suite() -> None:
         ("tools/packs-bridge.test.mjs", "桥接层自测"),
         ("tools/wordbooks.test.mjs", "引擎接线回归"),
         ("tools/build.test.mjs", "构建回归"),
+        ("tools/numkey.test.mjs", "数字键盘题"),
     ):
         code, out = run([node, script], cwd=REPO)
         check(f"{label}通过", code == 0, out.strip().splitlines()[-1] if out.strip() else f"exit {code}")

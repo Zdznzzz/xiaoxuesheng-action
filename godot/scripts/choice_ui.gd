@@ -1,8 +1,10 @@
 extends RefCounted
 const T=preload("res://scripts/design_tokens.gd")
+const NumKeyUI=preload("res://scripts/numkey_ui.gd")
 const MODES=["spelling","choose_meaning","choose_word"]
 const NAMES=["拼写单词","看单词选意思","看意思选单词"]
 static func active(h) -> bool:return h.data.get("choice") is Dictionary and not h.data.get("chanting",false)
+static func is_numkey(h) -> bool:return active(h) and str(h.data.choice.get("inputMode",""))=="numkey"
 static func pick(h,token:String,option_id:String) -> void:
 	if not active(h) or h.data.choice.token!=token or h.data.choice.answered or h.data.paused:return
 	h.bridge.request("choose",{"token":token,"option":option_id})
@@ -39,6 +41,7 @@ static func option(h,item:Dictionary,index:int,rect:Rect2,size_px:int=16,touch:b
 	return b
 static func build(h) -> void:
 	if not active(h):return
+	if is_numkey(h):NumKeyUI.build(h);return
 	for child in h.ui.get_children():
 		if child is Control and child.position.y>=420 and child.position.y<604:
 			h.ui.remove_child(child);child.queue_free()
@@ -54,6 +57,7 @@ static func build(h) -> void:
 		b.name=["Surge","Ward","Tactic","Chant"][i];b.add_theme_font_size_override("font_size",12)
 static func draw(h) -> void:
 	if not active(h):return
+	if is_numkey(h):NumKeyUI.draw(h);return
 	var q:Dictionary=h.data.choice
 	h.draw_rect(Rect2(32,420,1216,184),T.INK)
 	h.panel(Rect2(32,420,584,184),T.SURFACE)

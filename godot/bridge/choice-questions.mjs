@@ -1,11 +1,29 @@
 import {wordsAtDifficulty} from './wordbooks.mjs';
 export const ANSWER_MODES=Object.freeze({spelling:'拼写单词',choose_meaning:'看单词选意思',choose_word:'看意思选单词'});
 export const isChoice=mode=>mode==='choose_meaning'||mode==='choose_word';
+/**
+ * 输入模式：numkey 表示用数字键盘作答（题包里的 calc 题）。
+ * 它不属于原引擎的三枚举，由 packs 投影时写入 word.inputMode。
+ */
+export const INPUT_MODES=Object.freeze({numkey:'数字键盘'});
 const normal=value=>String(value??'').normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
 const meanings=w=>new Set(normal(w.meaning).replace(/\b(?:n|v|vt|vi|adj|adv|a|prep|pron|conj|int)\./g,'').split(/[;；,，、\/\n]/).map(x=>x.trim()).filter(x=>x.length>=2));
 const overlaps=(a,b)=>{const x=meanings(a),y=meanings(b);return [...x].some(k=>y.has(k));};
 const shuffle=(rows,rng)=>{for(let i=rows.length-1;i>0;i--){const j=Math.floor(rng()*(i+1));[rows[i],rows[j]]=[rows[j],rows[i]];}return rows;};
 export const shortMeaning=w=>String(w.meaning).split(/[;；]/)[0].split(/[,，、]/).slice(0,3).join("，").trim();
+export function createNumKey(word,token){
+  const expected=String(word.answer??word.meaning??'').trim();
+  if(!expected)throw Error('这道题缺少答案，无法作答。');
+  return {token,mode:'numkey',inputMode:'numkey',prompt:word.word,phonetic:'',
+    options:[],answered:false,selected:null,entered:'',expected};
+}
+export function judgeNumKey(question,value){
+  const got=String(value??'').trim();
+  const want=String(question.expected??'').trim();
+  // 数字题按数值比较，避免 "15" vs "015" 之类的格式差异
+  const gn=Number(got),wn=Number(want);
+  return Number.isFinite(gn)&&Number.isFinite(wn)?gn===wn:got===want;
+}
 export function createChoice(word,book,mode,token,rng=Math.random,{profile,difficulty='all'}={}){
   if(!isChoice(mode))throw Error('请选择有效的选择题型。');
   const label=w=>normal(mode==='choose_meaning'?shortMeaning(w):w.word);
@@ -28,6 +46,6 @@ export function createChoice(word,book,mode,token,rng=Math.random,{profile,diffi
 }
 export function publicChoice(question){
   if(!question)return null;
-  const {correctId,...rest}=question;
+  const {correctId,expected,...rest}=question;
   return {...rest,options:question.options.map(({correct,...option})=>option),...(question.answered?{correctId}:{} )};
 }

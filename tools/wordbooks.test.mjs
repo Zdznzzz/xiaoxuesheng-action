@@ -66,10 +66,17 @@ t('所有题包词条的 meaning 均非空（否则选择题无正确答案）',
   const {pools} = loadAllPacks();
   for (const [packId, rows] of pools) {
     for (const w of rows) {
-      if (w.playable) {
+      // 选择题需要 meaning 作为正确答案文本；数字键盘题用 answer 判题
+      if (w.playable && w.engineMode === 'choose_meaning') {
         assert.ok(
           typeof w.meaning === 'string' && w.meaning.trim(),
           `${packId}/${w.id} 可玩但 meaning 为空`,
+        );
+      }
+      if (w.playable && w.engineMode === 'numkey') {
+        assert.ok(
+          typeof w.answer === 'string' && w.answer.trim(),
+          `${packId}/${w.id} 数字键盘题缺 answer`,
         );
       }
     }
@@ -81,7 +88,10 @@ t('可玩题目标的 engineMode 均为引擎已有模式', () => {
   const {pools} = loadAllPacks();
   for (const rows of pools.values()) {
     for (const w of rows) {
-      if (w.playable) {
+      if (w.playable && w.engineMode === 'numkey') {
+        // 数字键盘：不走三枚举，但必须有答案
+        assert.ok(w.answer, `${w.id} numkey 缺 answer`);
+      } else if (w.playable) {
         assert.ok(modes.includes(w.engineMode), `${w.id} 的 mode 非法: ${w.engineMode}`);
       } else {
         assert.strictEqual(w.engineMode, null, `${w.id} 不可玩却带 mode`);

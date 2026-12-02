@@ -63,12 +63,13 @@ t('choice 题投影后有 word 与 meaning', () => {
   assert.strictEqual(w.engineMode, 'choose_meaning');
 });
 
-t('calc 题投影后标记为不可玩', () => {
+t('calc 题投影后标记为 numkey 可玩', () => {
   const {pack} = loadPack('sx-g1-s1');
   const q = pack.questions.find(x => x.type === 'calc');
   const w = toWordRecord(q, pack.id);
-  assert.strictEqual(w.playable, false);
-  assert.strictEqual(w.engineMode, null);
+  assert.strictEqual(w.playable, true);
+  assert.strictEqual(w.engineMode, 'numkey');
+  assert.strictEqual(w.inputMode, 'numkey');
 });
 
 t('compare 题投影后 meaning 为比较符', () => {
@@ -136,13 +137,14 @@ t('语文题包可玩性统计正确', () => {
   assert.strictEqual(p.byType.drag_build.playable, 0);
 });
 
-t('数字题包可玩性统计正确', () => {
+t('数字题包全部可玩（calc 走数字键盘）', () => {
   const {pack} = loadPack('sx-g1-s1');
   const p = playability(pack);
   assert.strictEqual(p.total, 192);
-  // 96 choice + 36 compare = 132 可玩；60 calc 不可玩
-  assert.strictEqual(p.playable, 132);
-  assert.strictEqual(p.blocked, 60);
+  // 96 choice + 36 compare + 60 calc = 192
+  assert.strictEqual(p.playable, 192);
+  assert.strictEqual(p.blocked, 0);
+  assert.strictEqual(p.byType.calc.playable, 60);
 });
 
 // ---------- 枚举自检 ----------
@@ -157,8 +159,15 @@ t('TYPE_SUPPORT 覆盖全部五种题型', () => {
 });
 
 t('所有引擎模式都合法', () => {
+  // numkey 是本项目新增的输入模式（数字键盘），不属于原引擎三枚举
+  const EXTRA = ['numkey'];
   for (const [type, s] of Object.entries(TYPE_SUPPORT)) {
-    if (s.mode) assert.ok(ENGINE_MODES.includes(s.mode), `${type} 的 mode 非法: ${s.mode}`);
+    if (s.mode) {
+      assert.ok(
+        ENGINE_MODES.includes(s.mode) || EXTRA.includes(s.mode),
+        `${type} 的 mode 非法: ${s.mode}`,
+      );
+    }
   }
 });
 
