@@ -24,7 +24,9 @@
 │   ├── assets/               美术、音频、字体
 │   └── export_presets.cfg    Web 导出预设
 ├── web/                      浏览器适配层与打包脚本（esbuild）
-├── docs/                     Web 导出产物 = GitHub Pages 发布目录
+├── dist/                     本项目代码区的 Web 构建产物 = GitHub Pages 发布目录
+├── demo/                     上游 v58 原版参考导出（不托管、只读参考）
+│   └── 启动demo.bat          单独起 demo 预览（端口 8001）
 ├── requirements/             需求文档
 ├── tools/                    题库转换、校验等脚本
 └── .github/workflows/        Pages 自动构建发布
@@ -36,7 +38,7 @@
 
 双击仓库根目录的 **`启动游戏.bat`**。
 
-它自己完成三件事：找一个能用的 Python → 在 `docs/` 上起静态服务 → 打开浏览器。
+它自己完成三件事：找一个能用的 Python → 在 `dist/` 上起静态服务 → 打开浏览器。
 
 跑起来之后**别关那个黑窗口**，关掉就等于停服务。
 
@@ -53,20 +55,29 @@ Python 查找顺序：`py -3` → `python` → 常见安装目录（含 DSH 自�
 ### 手动起服务
 
 ```bash
-python tools/serve.py                      # 带 MIME 修正与禁缓存
-python -m http.server 8000 --bind 127.0.0.1 --directory docs   # 最朴素的版本
+python tools/serve.py                                        # 带 MIME 修正与禁缓存，默认 dist/ + 8000
+python tools/serve.py --root demo --port 8001                 # 起 demo 参考版
+python -m http.server 8000 --bind 127.0.0.1 --directory dist  # 最朴素的版本
 ```
 
 然后打开 <http://127.0.0.1:8000/>。
 
-> 必须走 HTTP。双击 `docs/index.html` 一定白屏——Godot 的 Web 版要用 `fetch` 加载 46MB 引擎包，`file://` 协议下会被浏览器拦掉。
+> 必须走 HTTP。双击 `dist/index.html` 一定白屏——Godot 的 Web 版要用 `fetch` 加载 46MB 引擎包，`file://` 协议下会被浏览器拦掉。
+
+### demo/ 参考版
+
+`demo/` 是《刘晓艳行动》v58 原版的 Web 导出，**只作参考**，不纳入 git 托管（见 `.gitignore`）。
+要对照上游实现或素材时看它；需要复用的内容请**复制到本项目代码区**（`godot/`、`web/`），不要直接改 `demo/`。
+
+双击 `demo/启动demo.bat` 可单独预览它，固定端口 **8001**，可与主项目的 8000 同时开。
 
 ### 自检
 
-改过 `serve.py` 或重新导出过 `docs/` 之后，跑一遍：
+改过 `serve.py` 或重新导出过 `dist/` 之后，跑一遍：
 
 ```bash
 python tools/selftest.py
+python tools/verify_layout.py   # 仓库布局/忽略规则/启动脚本自检
 ```
 
 它会自己起一个服务，逐条验证首页、`learning.js`、`index.js`、引擎包的 HTTP 状态码与 MIME，再确认端口能正常释放。退出码 0 才算过。
@@ -85,15 +96,15 @@ npm ci
 npm run build
 ```
 
-这一步会把 `web/entry.mjs` 打包成 `docs/learning.js`，并刷新 `docs/index.html` 里的资源版本号。
+这一步会把 `web/entry.mjs` 打包成 `dist/learning.js`，并刷新 `dist/index.html` 里的资源版本号。
 
-> 只有重新导出 Godot 工程（`docs/index.html`、`index.js`、`*.wasm`、`*.pck`）才需要装 Godot 和导出模板；只改 `web/` 不用。
+> 只有重新导出 Godot 工程（`dist/index.html`、`index.js`、`*.wasm`、`*.pck`）才需要装 Godot 和导出模板；只改 `web/` 不用。
 
 ## 发布
 
 线上地址：<https://zdznzzz.github.io/xiaoxuesheng-action/>
 
-推送到 `main` 后，GitHub Actions 自动执行 `web/` 构建并把 `docs/` 发布到 Pages（见 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml)）。
+推送到 `main` 后，GitHub Actions 自动执行 `web/` 构建并把 `dist/` 发布到 Pages（见 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml)）。
 
 ### 首次发布
 
@@ -107,14 +118,16 @@ npm run build
 3. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**。
 4. 等 Actions 跑完，访问上面的地址。
 
-> `docs/` 是提交进仓库的，所以 CI 不需要装 Godot，只重建 `web/` 的浏览器适配层。
+> `dist/` 是提交进仓库的，所以 CI 不需要装 Godot，只重建 `web/` 的浏览器适配层。
 > 只有重开 Godot 导出时，才需要本机装 Godot 4.5.1 和导出模板。
 
 ### 仓库体积
 
-当前约 410 MB（含 `.git`）。其中 `docs/` 占 109 MB —— 46 MB 是引擎数据包，44 MB 是 `docs/speech/` 里 6,156 个**英语**单词发音。
+`dist/` 约 109 MB 被跟踪 —— 46 MB 是引擎数据包，44 MB 是 `dist/speech/` 里 6,156 个**英语**单词发音。
 
-语文数学版落地后，`docs/speech/` 会被替换掉，仓库可以瘦身一半以上。
+`demo/` 是参考版，已排除在 git 之外，不会增加仓库体积；它仍然占用本地磁盘，不需要时可直接删除。
+
+语文数学版落地后，`dist/speech/` 会被替换掉，仓库可以瘦身一半以上。
 
 ## 改造范围
 
@@ -137,6 +150,6 @@ npm run build
 
 - [godot/ASSET_SOURCES.md](godot/ASSET_SOURCES.md) — 美术与音频出处
 - [godot/OPEN_SOURCE.md](godot/OPEN_SOURCE.md) — 开源依赖
-- [docs/licenses/](docs/licenses/) — 第三方许可原文
+- [dist/licenses/](dist/licenses/) — 第三方许可原文
 
 计划引入的外部题库与其许可，记录在需求文档 §5.5 与附录 C。

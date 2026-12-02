@@ -25,7 +25,7 @@ import time
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-DOCS = REPO / "docs"
+DOCS = REPO / "dist"
 SERVE = REPO / "tools" / "serve.py"
 
 
@@ -94,14 +94,14 @@ def probe(port: int, path: str) -> tuple[int, int, str]:
 
 def main() -> int:
     if not (DOCS / "index.html").is_file():
-        print("[FATAL] docs/index.html 不存在")
+        print("[FATAL] dist/index.html 不存在")
         return 1
 
     # 引擎包：标准导出的 index.pck，或上游定制的 *.data
     packs = sorted(list(DOCS.glob("*.pck")) + list(DOCS.glob("*.data")),
                    key=lambda p: p.stat().st_size, reverse=True)
     if not packs:
-        print("[FATAL] docs/ 里没有 .pck / .data 引擎包")
+        print("[FATAL] dist/ 里没有 .pck / .data 引擎包")
         return 1
     big_data = "/" + packs[0].name
 

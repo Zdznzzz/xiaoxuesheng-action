@@ -29,7 +29,7 @@ Copyright (c) 2026 Git源宝团队。
 - `godot/COPYRIGHT.md`
 - `godot/ASSET_SOURCES.md`
 - `godot/OPEN_SOURCE.md`
-- `docs/licenses/`
+- `dist/licenses/`
 
 ## 第三方素材
 

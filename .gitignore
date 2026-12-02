@@ -1,10 +1,49 @@
-.godot/
-node_modules/
-*.tmp
-.DS_Store
-.env
+# ===== demo/：上游参考基准，不纳入托管 =====
+# demo/ 是从《刘晓艳行动》v58 原版导出的只读参考，仅用于比对与查阅。
+# 需要复用的内容请复制到本项目代码区（godot/ + web/），不要直接改 demo/。
+demo/
 
-# 构建与下载临时文件
+# ===== Godot 引擎缓存 =====
+.godot/
+*.translation.tmp
+
+# ===== Node / 前端构建 =====
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ===== Python（tools/ 下的脚本） =====
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ===== 编辑器 / 操作系统 =====
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 环境变量与本地配置 =====
+.env
+.env.*
+!.env.example
+
+# ===== 临时与日志 =====
+*.tmp
+*.log
+*.bak
+*.orig
+*.rej
+
+# ===== 构建与下载临时文件 =====
 *.tar.gz
 *.zip
 *.tpz

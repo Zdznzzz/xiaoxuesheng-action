@@ -13,7 +13,7 @@ cd /d "%~dp0"
 
 set "PY="
 
-if not exist "docs\index.html" goto :no_docs
+if not exist "dist\index.html" goto :no_dist
 if not exist "tools\serve.py" goto :no_serve
 
 echo.
@@ -45,7 +45,8 @@ echo  Using: %PY%
 rem keep the console UTF-8 so Python can print Chinese
 chcp 65001 >nul 2>&1
 echo.
-%PY% "tools\serve.py" %*
+rem  This project's build output is dist/; pinned to port 8000.
+%PY% "tools\serve.py" --root "dist" --port 8000 %*
 set "RC=%ERRORLEVEL%"
 echo.
 if not "%RC%"=="0" echo  [warn] server exited with code %RC%
@@ -70,11 +71,15 @@ set "PY=%~1"
 goto :eof
 
 
-:no_docs
+:no_dist
 echo.
-echo  [ERROR] docs\index.html not found.
+echo  [ERROR] dist\index.html not found.
 echo.
-echo  Put this .bat in the repository root, next to docs, godot and web.
+echo  dist\ is this project's build output. Rebuild it first:
+echo.
+echo    cd web ^&^& npm ci ^&^& npm run build
+echo.
+echo  or re-export the Godot project into dist\index.html.
 echo.
 pause
 exit /b 1

@@ -1,4 +1,4 @@
-name: 构建并发布到 GitHub Pages
+﻿name: 鏋勫缓骞跺彂甯冨埌 GitHub Pages
 
 on:
   push:
@@ -18,30 +18,27 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: 检出仓库
-        uses: actions/checkout@v4
+      - name: 妫€鍑轰粨搴?        uses: actions/checkout@v4
 
-      - name: 准备 Node.js
+      - name: 鍑嗗 Node.js
         uses: actions/setup-node@v4
         with:
           node-version: '22'
           cache: npm
           cache-dependency-path: web/package-lock.json
 
-      - name: 构建浏览器适配层
-        working-directory: web
+      - name: 鏋勫缓娴忚鍣ㄩ€傞厤灞?        working-directory: web
         run: |
           npm ci
           npm run build
 
-      - name: 配置 Pages
+      - name: 閰嶇疆 Pages
         uses: actions/configure-pages@v5
 
-      - name: 上传发布产物
+      - name: 涓婁紶鍙戝竷浜х墿
         uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
-
+          path: dist
   deploy:
     needs: build
     runs-on: ubuntu-latest
@@ -49,6 +46,6 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: 发布
+      - name: 鍙戝竷
         id: deployment
         uses: actions/deploy-pages@v4

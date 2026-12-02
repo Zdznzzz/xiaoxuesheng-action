@@ -1,17 +1,17 @@
-import * as esbuild from 'esbuild';
+﻿import * as esbuild from 'esbuild';
 import {createHash} from 'node:crypto';
 import {readFileSync,writeFileSync,mkdirSync,existsSync} from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 const here=path.dirname(fileURLToPath(import.meta.url));
 const game=path.resolve(here,'../godot');
-mkdirSync(path.join(here,'../docs'),{recursive:true});
+mkdirSync(path.join(here,'../dist'),{recursive:true});
 const shims={
   'node:fs':path.join(here,'./storage.mjs'),
   'node:path':path.join(here,'./path-shim.mjs'),
   'node:crypto':path.join(here,'./crypto-shim.mjs'),
 };
-await esbuild.build({entryPoints:[path.join(here,'entry.mjs')],bundle:true,format:'iife',platform:'browser',target:'es2022',minify:true,outfile:path.join(here,'../docs/learning.js'),plugins:[{
+await esbuild.build({entryPoints:[path.join(here,'entry.mjs')],bundle:true,format:'iife',platform:'browser',target:'es2022',minify:true,outfile:path.join(here,'../dist/learning.js'),plugins:[{
  name:'native-to-browser-storage',setup(build){
   build.onResolve({filter:/^node:/},args=>({path:shims[args.path]??args.path}));
   build.onLoad({filter:/[\\/]bridge[\\/]session\.mjs$/},args=>{
@@ -33,11 +33,11 @@ await esbuild.build({entryPoints:[path.join(here,'entry.mjs')],bundle:true,forma
     return {contents:imports.join('\n')+'\n'+code,loader:'js',resolveDir:path.dirname(args.path)};
   });
  }}]});
-const docs=path.resolve(here,'../docs');
-const htmlFile=path.join(docs,'index.html');
-if(existsSync(htmlFile)&&existsSync(path.join(docs,'index.js'))){
+const out=path.resolve(here,'../dist');
+const htmlFile=path.join(out,'index.html');
+if(existsSync(htmlFile)&&existsSync(path.join(out,'index.js'))){
   const html=readFileSync(htmlFile,'utf8');
-  const versioned=name=>`${name}?v=${createHash('sha256').update(readFileSync(path.join(docs,name))).digest('hex').slice(0,16)}`;
+  const versioned=name=>`${name}?v=${createHash('sha256').update(readFileSync(path.join(out,name))).digest('hex').slice(0,16)}`;
   const updated=html.replace(/const learningFile='learning\.js(?:\?v=[a-f0-9]+)?',engineFile='index\.js(?:\?v=[a-f0-9]+)?';/,
     () => `const learningFile='${versioned('learning.js')}',engineFile='${versioned('index.js')}';`);
   if(updated!==html)writeFileSync(htmlFile,updated);

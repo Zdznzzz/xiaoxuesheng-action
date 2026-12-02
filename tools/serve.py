@@ -1,18 +1,19 @@
 #!/usr/bin/env python3
 """小学生行动 · 本地静态服务器
 
-Godot 的 Web 导出版必须走 HTTP 才能加载：双击 docs/index.html 会因为
+Godot 的 Web 导出版必须走 HTTP 才能加载：双击 index.html 会因为
 fetch 与 CORS 限制直接白屏。这个脚本只做三件事——
 
-  1. 把 docs/ 目录用 HTTP 提供出来
+  1. 把构建产物目录（默认 dist/）用 HTTP 提供出来
   2. 给 .wasm / .data / .js 之类补上正确的 MIME
   3. 顺手打开浏览器
 
 用法:
-    python tools/serve.py              # 服务 docs/，端口 8000
+    python tools/serve.py              # 服务 dist/，端口 8000
     python tools/serve.py --port 9000
     python tools/serve.py --no-open    # 不自动开浏览器
-    python tools/serve.py --root docs --verbose
+    python tools/serve.py --root demo --port 8001
+    python tools/serve.py --root dist --verbose
 
 只用标准库，不需要 pip 安装任何东西。
 """
@@ -105,7 +106,7 @@ def main() -> int:
 
     repo = Path(__file__).resolve().parent.parent
     ap = argparse.ArgumentParser(description="小学生行动 本地预览服务器")
-    ap.add_argument("--root", default=str(repo / "docs"), help="服务目录，默认 docs/")
+    ap.add_argument("--root", default=str(repo / "dist"), help="服务目录，默认 dist/")
     ap.add_argument("--port", type=int, default=8000, help="端口，默认 8000")
     ap.add_argument("--host", default="127.0.0.1", help="监听地址，默认 127.0.0.1")
     ap.add_argument("--no-open", action="store_true", help="不自动打开浏览器")
@@ -116,7 +117,7 @@ def main() -> int:
     index = root / "index.html"
     if not index.is_file():
         print(f"[错误] 找不到 {index}", file=sys.stderr)
-        print("       请先确认 docs/ 里有 Godot 的 Web 导出产物。", file=sys.stderr)
+        print("       请先确认该目录里有 Godot 的 Web 导出产物。", file=sys.stderr)
         return 1
 
     Handler.verbose = args.verbose
