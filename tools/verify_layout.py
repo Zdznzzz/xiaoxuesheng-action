@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import contextlib
+import os
 import re
 import subprocess
 import sys
@@ -178,6 +179,72 @@ def check_toolchain() -> None:
 
 
 # ---------------------------------------------------------------- 总闸门
+def check_packs() -> None:
+    """题包闸门：目录、catalog、必填文件、Node 侧校验器与测试。"""
+    packs = REPO / "godot" / "data" / "packs"
+    check("godot/data/packs 存在", packs.is_dir())
+    check("packs/catalog.json 存在", (packs / "catalog.json").is_file())
+    check("语文题包存在", (packs / "yw-g1-s1.json").is_file())
+    check("数学题包存在", (packs / "sx-g1-s1.json").is_file())
+
+    for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs"):
+        check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
+
+    # 原词书不能被误删（引擎仍依赖）
+    check("原词书 catalog 保留", (REPO / "godot" / "data" / "books" / "catalog.json").is_file())
+
+
+def check_node_suite() -> None:
+    """跑 Node 测试；找不到 node 时给明确失败而不是静默跳过。"""
+    node = find_node()
+    if not node:
+        check("找到 node 可执行文件", False, "PATH 与 DSH 运行时中均未找到 node.exe")
+        return
+    check("找到 node 可执行文件", True)
+
+    for script, label in (
+        ("tools/validate-pack.test.mjs", "校验器自测"),
+        ("tools/gen-calc.test.mjs", "生成器自测"),
+    ):
+        code, out = run([node, script], cwd=REPO)
+        check(f"{label}通过", code == 0, out.strip().splitlines()[-1] if out.strip() else f"exit {code}")
+
+    code, out = run([node, "tools/validate-pack.mjs"], cwd=REPO)
+    check("题包校验通过", code == 0, out.strip().splitlines()[-1] if out.strip() else f"exit {code}")
+
+
+def find_node() -> str | None:
+    for name in ("node", "node.exe"):
+        code, _ = run([name, "--version"], cwd=REPO)
+        if code == 0:
+            return name
+    candidates = [
+        Path(os.environ.get("LOCALAPPDATA", "")) / "Programs" / "nodejs" / "node.exe",
+        Path(os.environ.get("ProgramFiles", "")) / "nodejs" / "node.exe",
+        Path(os.environ.get("USERPROFILE", ""))
+        / ".dsh" / "dsh-runtimes" / "dsh-primary-runtime"
+        / "dependencies" / "node" / "bin" / "node.exe",
+    ]
+    for c in candidates:
+        if c.is_file():
+            return str(c)
+    return None
+
+
+def run(cmd: list[str], cwd: Path) -> tuple[int, str]:
+    try:
+        p = subprocess.run(
+            cmd, cwd=cwd, capture_output=True, text=True,
+            encoding="utf-8", errors="replace", timeout=180,
+            shell=False,
+        )
+        return p.returncode, (p.stdout or "") + (p.stderr or "")
+    except FileNotFoundError:
+        return 127, "command not found"
+    except subprocess.TimeoutExpired:
+        return 124, "timeout"
+
+
 def check_no_leaks() -> None:
     # 一次调用拿全：被跟踪但同时命中忽略规则的文件
     code, out = git("ls-files", "-ci", "--exclude-standard")
@@ -204,6 +271,8 @@ def main() -> int:
     check_gitignore()
     check_launchers()
     check_toolchain()
+    check_packs()
+    check_node_suite()
     check_no_leaks()
 
     if args.verbose:
