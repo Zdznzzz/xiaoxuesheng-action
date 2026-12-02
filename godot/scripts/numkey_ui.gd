@@ -108,7 +108,9 @@ static func build(h) -> void:
 
 static func _on_key(h, key: String) -> void:
 	press(h, key)
-	build(h)
+	# 必须延后重建：build() 会 queue_free 掉包括「刚被点击的按钮」在内的整个答题区，
+	# 在 pressed 信号派发过程中销毁自身会导致后续点击全部失效（实测键盘点不动）。
+	h.call_deferred("rebuild")
 
 static func draw(h) -> void:
 	if not active(h):

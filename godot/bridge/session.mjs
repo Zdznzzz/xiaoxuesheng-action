@@ -202,8 +202,10 @@ export class Session {
     if(!keepPlan)this.selectBook(id,recall);
     // 题书训练不需要先走一遍远征关卡（那道关依赖英语词表，已移除）。
     // 直接建一个最小 stage 与战斗状态即可。
+    // monster 必须给：character_gifs.queue_battle(avatar, monster) 靠它取敌人形象，
+    // 缺了会导致战斗界面没有敌人。study 模式统一用 crystal（与远征首关一致）。
     this.stage={id:'book:'+id,name:book.name,region:'题包训练',pack:id,bookMode:true,
-      difficulty,recall:!!recall,reward:0,
+      difficulty,recall:!!recall,reward:0,monster:'crystal',hp:60,
       answerMode:this.phoneLayout?this.phoneMode:this.study.data.settings.answerMode??'spelling'};
     this.index=0;this.attempts=[];this.result=null;this.peak=0;this.lesson=null;
     this.lastAnswer=null;this.mission=null;this.choiceQuestion=null;
@@ -221,7 +223,27 @@ export class Session {
     this.id='wordbook:'+id+':'+randomUUID();
   }
   startStudy(retry=false,planned=null){
-    const selected=planned??(retry?{pool:this.pool.filter(w=>this.mission?.summary(this.index).weakWords.some(x=>x.id===w.id)),settings:{source:'session',recall:true},sourceLabel:'本局薄弱词'}:this.study.selection(this.bookSettings.selected,this.profile)),pool=[...selected.pool];
+    const selected=planned??(retry?{pool:this.pool.filter(w=>this.mission?.summary(this.index).weakWords.some(x=>x.id===w.id)),settings:{source:'session',recall:true},sourceLabel:'本局薄弱词'}:this.study.selection(this.bookSettings.selected,this.profile));
+    // study.selection 不认识「战区」：它按 batch 先从整册取 10 道，
+    // 之后按战区过滤会只剩零星几道。正确顺序是「先限定战区，再按 batch 取」。
+    let pool=[...selected.pool];
+    const unit=this.bookSettings.unit;
+    if(unit&&!retry){
+      const entry=PACK_UNITS.get(this.bookSettings.selected);
+      const ids=entry?.idsByUnit?.get(unit);
+      if(ids){
+        const all=PACK_WORDS[this.bookSettings.selected]??[];
+        // 战区内的全部题，按与 selection 相同的排序口径（到期优先、再按原顺序）
+        const bias=selected.settings.source;
+        const inUnit=all.filter(w=>ids.has(w.id));
+        // 优先沿用 selection 里同源的题，其次是战区内其余题
+        const preferred=pool.filter(w=>ids.has(w.id));
+        const rest=inUnit.filter(w=>!preferred.some(p=>p.id===w.id));
+        const batch=Math.max(1,this.study.data.settings.batch??10);
+        pool=[...preferred,...rest].slice(0,batch);
+        if(!pool.length)pool=inUnit.slice(0,batch);
+      }
+    }
     if(!pool.length)throw Error('当前范围没有可练题目，请调整难度或学习范围。');
     const recall=selected.settings.recall,id=retry?this.stage.pack:this.bookSettings.selected;
     const difficulty=selected.settings.source==='saved'?'all':retry?this.stage.difficulty:selected.settings.difficulty;

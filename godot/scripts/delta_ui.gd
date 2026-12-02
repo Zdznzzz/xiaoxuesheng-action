@@ -46,13 +46,13 @@ var sound_menu_open=false
 
 # Presentation layer only. Every gameplay command still uses the original bridge.
 const OPS = [
-	{"id":"mage", "name":"红狼", "en":"D-WOLF", "role":"突击", "asset":1, "skill":"动力突击", "ultimate":"集中火力"},
-	{"id":"knight", "name":"牧羊人", "en":"SHEPHERD", "role":"工程", "asset":2, "skill":"声波防御", "ultimate":"防线压制"},
-	{"id":"ranger", "name":"露娜", "en":"LUNA", "role":"侦察", "asset":3, "skill":"战场侦察", "ultimate":"追踪射击"},
-	{"id":"scholar", "name":"骇爪", "en":"HACKCLAW", "role":"侦察", "asset":6, "skill":"情报解析", "ultimate":"精准打击"},
-	{"id":"bard", "name":"蜂医", "en":"STINGER", "role":"支援", "asset":4, "skill":"战地医疗", "ultimate":"救援火力"},
-	{"id":"alchemist", "name":"威龙", "en":"VYRON", "role":"突击", "asset":5, "skill":"动能突破", "ultimate":"爆破突进"},
-	{"id":"wildfire", "name":"野火", "en":"MARTELO", "role":"突击", "asset":7, "skill":"环形烟幕", "ultimate":"盾式破障器"}
+	{"id":"mage", "name":"红狼", "role":"突击", "asset":1, "skill":"动力突击", "ultimate":"集中火力"},
+	{"id":"knight", "name":"牧羊人", "role":"工程", "asset":2, "skill":"声波防御", "ultimate":"防线压制"},
+	{"id":"ranger", "name":"露娜", "role":"侦察", "asset":3, "skill":"战场侦察", "ultimate":"追踪射击"},
+	{"id":"scholar", "name":"骇爪", "role":"侦察", "asset":6, "skill":"情报解析", "ultimate":"精准打击"},
+	{"id":"bard", "name":"蜂医", "role":"支援", "asset":4, "skill":"战地医疗", "ultimate":"救援火力"},
+	{"id":"alchemist", "name":"威龙", "role":"突击", "asset":5, "skill":"动能突破", "ultimate":"爆破突进"},
+	{"id":"wildfire", "name":"野火", "role":"突击", "asset":7, "skill":"环形烟幕", "ultimate":"盾式破障器"}
 ]
 const FX_STEP = 0.065
 const HEADER_NAV_X = 238.0
@@ -395,6 +395,15 @@ func _on_update(value: Dictionary, action: String) -> void:
 	if action=="recruit_draw":recruit_center.receive(self,value)
 	if action in ["daily_start","study_start"]:mobile_ui.start_pending=false
 	if OS.has_feature("web") and action in ["state","daily_start","study_start","submit","choose"]:_web_frame_ready.call_deferred(action)
+	# 数字键盘的输入是纯客户端状态，服务端快照里没有（也不会回传）。
+	# 每次 tick（0.1s）都会用 data=value 整体覆盖，必须先存后恢，
+	# 否则刚按下的数字立刻被清空。
+	var keep_entered=""
+	var keep_token=""
+	if data.get("choice") is Dictionary:
+		var old_choice:Dictionary=data.choice
+		keep_entered=str(old_choice.get("entered",""))
+		keep_token=str(old_choice.get("token",""))
 	if action=="choose":action="submit"
 	var previous_level=int(data.get("progression",{}).get("level",0))
 	var previous_coins=int(data.get("recruitment",{}).get("coins",0))
@@ -430,6 +439,12 @@ func _on_update(value: Dictionary, action: String) -> void:
 	if battle_audio and successful and not was_chanting: battle_audio.enqueue_word(completed_word)
 	elif battle_audio and action=="submit" and data.get("choice") is Dictionary and data.choice.answered and not was_chanting:battle_audio.enqueue_word(completed_word)
 	super._on_update(value,action)
+	# 快照覆盖后恢复本地输入（同一题才恢复，换题则丢弃）
+	if keep_entered!="" and data.get("choice") is Dictionary:
+		var new_choice:Dictionary=data.choice
+		if str(new_choice.get("token",""))==keep_token and not bool(new_choice.get("answered",false)):
+			new_choice["entered"]=keep_entered
+			data["choice"]=new_choice
 	if action not in ["tick","state"]:error_text=""
 	if previous_level>0 and int(data.get("progression",{}).get("level",1))>previous_level:
 		show_system_notice("升级  Lv.%d → Lv.%d" % [previous_level,data.progression.level],"%s · 可领 %d 哈弗币" % [data.progression.title,data.progression.pending],5.0)
@@ -1062,7 +1077,7 @@ func draw_home() -> void:
 	text_at("较稳定",168,354,14,T.MUTED)
 	text_at("到期复习 %03d  ·  学习等级 %02d" % [data.get("memory",{}).get("due",0),maxi(stat("level"),1)],32,397,14,T.MUTED)
 	text_at("G.T.I.  /  出战档案",984,116,13,T.GREEN)
-	text_at(op.en,982,158,24,T.MUTED,-1,true)
+	text_at(op.role,982,158,24,T.MUTED,-1,true)
 	text_at(op.name,980,223,56,T.TEXT)
 	text_at(op.role+"  /  已就绪",984,259,18,T.GREEN)
 	draw_line(Vector2(984,286),Vector2(1224,286),T.EDGE)
@@ -1077,7 +1092,7 @@ func draw_home() -> void:
 	bar(Rect2(984,435,240,3),daily.get("count",0),daily.get("goal",20),T.GREEN)
 	draw_rect(Rect2(342,544,278,54),T.SURFACE)
 	draw_rect(Rect2(342,544,3,54),T.GREEN)
-	text_at(op.en+" / "+op.role,358,564,12,T.MUTED,-1,true)
+	text_at(op.name+" / "+op.role,358,564,12,T.MUTED,-1,true)
 	text_at(op.name+"  ·  "+op.skill,358,587,18,T.TEXT)
 	text_at("零号大坝 / 前线整备区",346,100,12,T.MUTED)
 
