@@ -187,11 +187,17 @@ def check_packs() -> None:
     check("语文题包存在", (packs / "yw-g1-s1.json").is_file())
     check("数学题包存在", (packs / "sx-g1-s1.json").is_file())
 
-    for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs"):
+    for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs", "packs-bridge.test.mjs", "wordbooks.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
     # 原词书不能被误删（引擎仍依赖）
     check("原词书 catalog 保留", (REPO / "godot" / "data" / "books" / "catalog.json").is_file())
+
+    # 桥接层必须接进 wordbooks
+    bridge = REPO / "godot" / "bridge" / "packs.mjs"
+    check("bridge/packs.mjs 存在", bridge.is_file())
+    wb = read("godot/bridge/wordbooks.mjs")
+    check("wordbooks 已接入题包", "loadAllPacks" in wb and "packData.books" in wb)
 
 
 def check_node_suite() -> None:
@@ -205,6 +211,8 @@ def check_node_suite() -> None:
     for script, label in (
         ("tools/validate-pack.test.mjs", "校验器自测"),
         ("tools/gen-calc.test.mjs", "生成器自测"),
+        ("tools/packs-bridge.test.mjs", "桥接层自测"),
+        ("tools/wordbooks.test.mjs", "引擎接线回归"),
     ):
         code, out = run([node, script], cwd=REPO)
         check(f"{label}通过", code == 0, out.strip().splitlines()[-1] if out.strip() else f"exit {code}")

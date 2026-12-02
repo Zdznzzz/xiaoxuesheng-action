@@ -1,11 +1,18 @@
 import {readFileSync} from 'node:fs';
 import {WORDS,ARCHIVED_WORD_IDS} from '../legacy/packages/client/src/academy/words.ts';
 import {activeCustomWords,CUSTOM_BOOK_ID,getCustomBook,hasCustomBook} from './custom-book.mjs';
+import {loadAllPacks} from './packs.mjs';
 
 const read=name=>JSON.parse(readFileSync(new URL('../data/books/'+name,import.meta.url),'utf8'));
 for(const id of read('archived-words.json'))ARCHIVED_WORD_IDS.add(id);
-export const BOOKS=read('catalog.json');
-const pools=new Map(BOOKS.map(book=>[book.id,read(book.id+'.json')]));
+
+// 本项目题包（godot/data/packs）投影成引擎可消费的词条，接在英语词书之后。
+// 题包与英语词书 id 不重叠，因此不会互相污染；加载失败不影响原有词书可用。
+const packData=loadAllPacks();
+export const PACK_ERRORS=Object.freeze([...packData.errors]);
+export const BOOKS=[...read('catalog.json'),...packData.books];
+const pools=new Map(read('catalog.json').map(book=>[book.id,read(book.id+'.json')]));
+for(const [id,rows] of packData.pools)pools.set(id,rows);
 // The original engine intentionally reads its extensible StudyWord array at runtime.
 // Extend its contents without changing any source file, function or record schema.
 const known=new Set(WORDS.map(word=>word.id));
