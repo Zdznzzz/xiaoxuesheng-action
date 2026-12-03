@@ -41,6 +41,47 @@
   ]
  },
  {
+  "id": "yw-g1-s2",
+  "name": "语文·一年级下册",
+  "subject": "chinese",
+  "grade": 1,
+  "semester": 2,
+  "count": 240,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "拼音巩固",
+    "count": 48,
+    "codename": "代号：音节复核"
+   },
+   {
+    "id": "u2",
+    "name": "识字",
+    "count": 48,
+    "codename": "代号：字库补录"
+   },
+   {
+    "id": "u3",
+    "name": "词语搭配",
+    "count": 48,
+    "codename": "代号：搭配校准"
+   },
+   {
+    "id": "u4",
+    "name": "简单句子",
+    "count": 48,
+    "codename": "代号：句式整备"
+   },
+   {
+    "id": "u5",
+    "name": "朗读背诵",
+    "count": 48,
+    "codename": "代号：诗文复诵"
+   }
+  ]
+ },
+ {
   "id": "yw-g2-s1",
   "name": "语文·二年级上册",
   "subject": "chinese",
@@ -170,6 +211,41 @@
   ]
  },
  {
+  "id": "sx-g1-s2",
+  "name": "数学·一年级下册",
+  "subject": "math",
+  "grade": 1,
+  "semester": 2,
+  "count": 220,
+  "batchDefault": 10,
+  "units": [
+   {
+    "id": "u1",
+    "name": "100以内数的认识",
+    "count": 55,
+    "codename": "代号：数位侦测"
+   },
+   {
+    "id": "u2",
+    "name": "100以内加减",
+    "count": 60,
+    "codename": "代号：百数推演"
+   },
+   {
+    "id": "u3",
+    "name": "认识人民币",
+    "count": 55,
+    "codename": "代号：币值核算"
+   },
+   {
+    "id": "u4",
+    "name": "找规律",
+    "count": 50,
+    "codename": "代号：序列识别"
+   }
+  ]
+ },
+ {
   "id": "sx-g2-s1",
   "name": "数学·二年级上册",
   "subject": "math",
@@ -222,7 +298,7 @@
   "subject": "math",
   "grade": 2,
   "semester": 2,
-  "count": 250,
+  "count": 254,
   "batchDefault": 10,
   "units": [
    {
@@ -258,7 +334,7 @@
    {
     "id": "u6",
     "name": "数据整理",
-    "count": 32,
+    "count": 36,
     "codename": "代号：情报汇总"
    }
   ]

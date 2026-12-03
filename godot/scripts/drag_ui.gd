@@ -13,6 +13,7 @@ extends RefCounted
 ## 判题在 bridge 侧（session.mjs 的 choose 分支，p.placement）。
 
 const T = preload("res://scripts/design_tokens.gd")
+const SkillBar = preload("res://scripts/skill_bar.gd")
 
 static func active(h) -> bool:
 	if not (h.data.get("choice") is Dictionary):
@@ -225,6 +226,8 @@ static func build(h) -> void:
 	var sb: Button = h.button("提交", Rect2(1084, 560, 148, 42), func(): submit(h), true, is_locked or not ready)
 	sb.name = "DragSubmit"
 	sb.add_theme_font_size_override("font_size", 18)
+	# 技能栏：拖拽面板此前没有，导致这类题「没有技能」
+	SkillBar.build(h, Vector2(48, 557))
 
 ## 统一入口：先改数据，再延后重建界面。
 ## 必须延后（call_deferred）：build() 会 queue_free 掉包括当前按钮在内的控件，

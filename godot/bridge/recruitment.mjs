@@ -62,6 +62,12 @@ export const LEARNING_REWARDS=Object.freeze({new:{xp:12,coins:6},review:{xp:8,co
 export const SUPPLIES=Object.freeze({armor:{cost:36,max:3,shield:16,energy:0,name:'防护补给'},battery:{cost:48,max:3,shield:0,energy:20,name:'战术电池'}});
 const emptySupplies=()=>({armor:0,battery:0});
 const keyOf=word=>String(word).normalize('NFKC').trim().toLowerCase().replace(/\s+/g,' ');
+/**
+ * 奖励去重键。题包题必须用题目 id：题包里同一算式/题干会重复出现
+ * （实测 sx-g2-s1 有 41 组重复题干），若按题干去重，第二道同题干题
+ * 会被判成「今日已领过」，表现为界面提示 +N 但哈弗币总量不增。
+ */
+const rewardKey=word=>word?.id?String(word.id):keyOf(word?.word);
 const dayOf=date=>`${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
 
 export function migrateRecruitment(profile,study){
@@ -115,7 +121,7 @@ export function awardRecall(profile,word,answer,date=new Date(),avatar=profile.a
   const no=reason=>({profile,reward:{xp:0,coins:0,kind:'none',reason}});
   if(!answer.correct)return no('答对并独立回忆后领取');
   if(!answer.independent)return no('遮住答案独立回忆后领取');
-  const g=profile.growth,r=g.recruitment,key=keyOf(word.word),old=r.words[key],day=dayOf(date);
+  const g=profile.growth,r=g.recruitment,key=rewardKey(word),old=r.words[key],day=dayOf(date);
   if(old?.lastDay&&day<=old.lastDay)return no('这个词今日已领过奖励');
   if(old?.first&&!answer.accepted)return no('按到期排期复习再领取');
   const kind=old?.first?'review':'new',base=LEARNING_REWARDS[kind],paid=r.choiceWords?.[key];
@@ -144,7 +150,7 @@ export function recruitmentSummary(profile,drawOnly=false){
 export function awardRecognition(profile,word,answer,date=new Date(),avatar=profile.avatar??'mage'){
   const no=reason=>({profile,reward:{xp:0,coins:0,kind:'none',reason}});
   if(!answer.recognized)return no('这次没有辨认正确，稍后再练');
-  const g=profile.growth,r=g.recruitment,key=keyOf(word.word),day=dayOf(date);
+  const g=profile.growth,r=g.recruitment,key=rewardKey(word),day=dayOf(date);
   const old=r.choiceWords?.[key],recall=r.words[key];
   if(recall?.first)return no('已获独立回忆奖励，选择练习不重复发放');
   if(old?.lastDay&&day<=old.lastDay)return no('这个词今日已领过辨认奖励');

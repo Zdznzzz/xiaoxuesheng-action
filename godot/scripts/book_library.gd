@@ -56,9 +56,31 @@ static func pick_unit(h,unit_id) -> void:
 	h.bridge.request("unit_select",{"unit":unit_id})
 	h.rebuild()
 
+## 卡片网格布局。
+##
+## 修复的缺陷：原实现把 N 个题包单行等分（1216/N），
+## 题包从 2 个增加到 6 个后单卡只剩 191px，
+## 题名（如「语文·二年级下册」需 160px+）与战区按钮全部挤压重叠。
+## 现在按列数分行：<=2 个用 1 行，<=6 个用 2 行 × 3 列，更多用 3 行。
+static func grid_columns(total:int) -> int:
+	if total <= 2: return maxi(1, total)
+	if total <= 6: return 3
+	return 4
+
 static func card_rect(index:int,total:int) -> Rect2:
-	var step=1216.0/total
-	return Rect2(CARD_ORIGIN+Vector2(index*step,0),Vector2(step-12,252))
+	var cols := grid_columns(total)
+	var rows := int(ceil(float(total) / float(cols)))
+	var gap := 16.0
+	var area_w := 1216.0
+	var area_h := 252.0
+	if rows > 1:
+		area_h = 126.0   # 两行时压缩单卡高度，给下方控件留空间
+	var card_w := (area_w - gap * (cols - 1)) / cols
+	var card_h := (area_h - gap * (rows - 1)) / rows
+	var col := index % cols
+	var row := int(index / cols)
+	return Rect2(CARD_ORIGIN + Vector2(col * (card_w + gap), row * (card_h + gap)),
+		Vector2(card_w, card_h))
 
 static func build(h) -> void:
 	h.button("返回今日计划",Rect2(1024,80,224,36),func():close(h)).add_theme_font_size_override("font_size",15)
@@ -84,12 +106,15 @@ static func build(h) -> void:
 		var b=h.button("%d 题" % amount,Rect2(452+i*100,529,90,42),func():choose(h,"goal",amount),h.book_draft.goal==amount)
 		b.name="Goal_"+str(amount);b.add_theme_font_size_override("font_size",17)
 	# 战区选择（仅题包有 units）
+	# 网格行数决定战区行的纵向位置：两行卡片时下移，避免与卡片重叠
+	var grid_rows := int(ceil(float(h.data.books.size()) / float(grid_columns(h.data.books.size()))))
+	var unit_y: float = 336.0 if grid_rows <= 1 else 372.0
 	var units:=units_with_progress(h,h.book_draft.id)
 	if units.size()>0:
 		for i in units.size():
 			var u:Dictionary=units[i]
 			var active=str(h.book_draft.get("unit",""))==str(u.id)
-			var ub=h.button(str(u.name),Rect2(48+i*240,336,228,40),func():pick_unit(h,u.id),active)
+			var ub=h.button(str(u.name),Rect2(48+i*240,unit_y,228,40),func():pick_unit(h,u.id),active)
 			ub.name="Unit_"+str(u.id)
 			ub.add_theme_font_size_override("font_size",14)
 	var save=h.button("保存题包与计划",Rect2(920,529,304,42),func():h.bridge.request("book_plan_save",h.book_draft.duplicate()),true)
@@ -105,17 +130,28 @@ static func draw(h) -> void:
 		var x=r.position.x;var y=r.position.y
 		h.draw_rect(r,T.SURFACE)
 		h.draw_rect(Rect2(x,y,5,r.size.y),T.GREEN if selected else T.EDGE)
-		h.text_at(book_code(book),x+13,y+31,14,T.GREEN if selected else T.MUTED,-1,true)
-		h.text_at(book_title(book),x+13,y+66,20,T.TEXT,r.size.x-24)
-		h.text_at("%d" % CUSTOM.count(book,h.book_draft.difficulty),x+13,y+108,32,T.GREEN if selected else T.TEXT,-1,true)
-		h.text_at("当前范围",x+107,y+105,13,T.MUTED)
-		h.text_at(book_note(book),x+13,y+139,12,T.MUTED,r.size.x-23)
-		h.draw_line(Vector2(x+13,y+153),Vector2(r.end.x-13,y+153),T.EDGE)
-		h.text_at("已学 %d  /  到期 %d" % [book.seen,book.get("due",0)],x+13,y+179,13,T.MUTED,r.size.x-23)
-		h.bar(Rect2(x+13,y+192,r.size.x-26,4),book.seen,book.count,T.GREEN)
-		var sample:PackedStringArray=[]
-		for j in mini(3,book.preview.size()):sample.append(book.preview[j].word)
-		h.text_at(" · ".join(sample),x+13,y+224,12,T.MUTED,r.size.x-23,true)
+		# 卡片高度随行数变化（两行时 126px，一行时 252px），
+		# 文字纵向位置按卡片高度比例计算，避免两行布局时内容溢出卡片。
+		var compact: bool = r.size.y < 200.0
+		var code_y: float = y + (18.0 if compact else 31.0)
+		var title_y: float = y + (40.0 if compact else 66.0)
+		var count_y: float = y + (70.0 if compact else 108.0)
+		h.text_at(book_code(book),x+13,code_y,14,T.GREEN if selected else T.MUTED,-1,true)
+		h.text_at(book_title(book),x+13,title_y,20 if compact else 20,T.TEXT,r.size.x-24)
+		h.text_at("%d" % CUSTOM.count(book,h.book_draft.difficulty),x+13,count_y,32 if not compact else 26,T.GREEN if selected else T.TEXT,-1,true)
+		h.text_at("当前范围",x+107,count_y-3,13,T.MUTED)
+		if not compact:
+			h.text_at(book_note(book),x+13,y+139,12,T.MUTED,r.size.x-23)
+			h.draw_line(Vector2(x+13,y+153),Vector2(r.end.x-13,y+153),T.EDGE)
+			h.text_at("已学 %d  /  到期 %d" % [book.seen,book.get("due",0)],x+13,y+179,13,T.MUTED,r.size.x-23)
+			h.bar(Rect2(x+13,y+192,r.size.x-26,4),book.seen,book.count,T.GREEN)
+			var sample:PackedStringArray=[]
+			for j in mini(3,book.preview.size()):sample.append(book.preview[j].word)
+			h.text_at(" · ".join(sample),x+13,y+224,12,T.MUTED,r.size.x-23,true)
+		else:
+			# 紧凑卡：只保留进度条，省掉预览行，避免与下方控件重叠
+			h.text_at("已学 %d / 到期 %d" % [book.seen,book.get("due",0)],x+13,y+r.size.y-22,12,T.MUTED,r.size.x-23)
+			h.bar(Rect2(x+13,y+r.size.y-10,r.size.x-26,3),book.seen,book.count,T.GREEN)
 	var units2:=units_of(h,h.book_draft.id)
 	if units2.size()>0:
 		h.text_at("战区 / 据点",48,306,18,T.TEXT)

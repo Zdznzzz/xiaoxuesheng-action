@@ -34,10 +34,10 @@ export class Session {
     // 默认书：本项目的语文题包（小学生行动的唯一题库来源）。
     // 英语题包已移除，没有题包时留空，由 UI 提示导入题包。
     const preferred=['yw-g1-s1','sx-g1-s1'].find(id=>available(id))??'';
-    this.bookSettings={selected:preferred,recall:false,unit:null};
+    this.bookSettings={selected:preferred,recall:false,unit:null,point:null};
     if(savePath&&existsSync(savePath+'.books.json')){
       const stored=JSON.parse(readFileSync(savePath+'.books.json','utf8'));
-      if(available(stored.selected))this.bookSettings={selected:stored.selected,recall:!!stored.recall,unit:stored.unit??null};
+      if(available(stored.selected))this.bookSettings={selected:stored.selected,recall:!!stored.recall,unit:stored.unit??null,point:stored.point??null};
     }
     this.study=new StudyPlanner(savePath?savePath+'.study.json':null);
     if(available(this.study.data.settings.selectedBook))this.bookSettings.selected=this.study.data.settings.selectedBook;
@@ -141,7 +141,7 @@ export class Session {
     if(switching)
       this.study.configure({selectedBook:id,chapter:0},this.profile);
     // 换书时重置战区；同书内保留当前战区
-    this.bookSettings={selected:id,recall:!!recall,unit:switching?null:this.bookSettings.unit};
+    this.bookSettings={selected:id,recall:!!recall,unit:switching?null:this.bookSettings.unit,point:switching?null:this.bookSettings.point};
     if(this.savePath){
       mkdirSync(dirname(this.savePath),{recursive:true});
       writeFileSync(this.savePath+'.books.json.tmp',JSON.stringify(this.bookSettings));
@@ -159,12 +159,42 @@ export class Session {
       renameSync(this.savePath+'.books.json.tmp',this.savePath+'.books.json');
     }
   }
+  /** 当前题包的知识点列表（带题量） */
+  points(id=this.bookSettings.selected){
+    const rows=PACK_WORDS[id]??[];
+    const map=new Map();
+    for(const w of rows){
+      const k=w.point??'';
+      if(!k)continue;
+      if(!map.has(k))map.set(k,{point:k,count:0,unit:w.unit??''});
+      map.get(k).count++;
+    }
+    return [...map.values()].sort((a,b)=>a.point.localeCompare(b.point));
+  }
+  /**
+   * 按知识点筛选。point 为空表示不筛选（整册/整战区）。
+   * 题量不足时自动回退到不筛选，避免筛出空局。
+   */
+  selectPoint(point){
+    const id=this.bookSettings.selected;
+    if(!point){
+      this.bookSettings={...this.bookSettings,point:null};
+    }else{
+      const exists=this.points(id).some(p=>p.point===point);
+      if(!exists)throw Error('这个知识点不在当前题包里。');
+      this.bookSettings={...this.bookSettings,point:String(point)};
+    }
+    if(this.savePath){
+      writeFileSync(this.savePath+'.books.json.tmp',JSON.stringify(this.bookSettings));
+      renameSync(this.savePath+'.books.json.tmp',this.savePath+'.books.json');
+    }
+  }
   saveBookPlan({id,batch,goal,difficulty}){
     requireBook(id,this.profile);
     if(![5,10,15].includes(batch)||![5,10,20,30].includes(goal))throw Error('请选择支持的每轮词数与每日目标。');
     // The study file is authoritative for the saved plan. The book file remains a legacy mirror.
     this.study.configure({selectedBook:id,batch,goal,difficulty,chapter:0,planMode:'daily'},this.profile);
-    this.bookSettings={...this.bookSettings,selected:id,unit:id!==this.bookSettings.selected?null:this.bookSettings.unit};
+    this.bookSettings={...this.bookSettings,selected:id,unit:id!==this.bookSettings.selected?null:this.bookSettings.unit,point:id!==this.bookSettings.selected?null:this.bookSettings.point};
     if(this.savePath){
       writeFileSync(this.savePath+'.books.json.tmp',JSON.stringify(this.bookSettings));
       renameSync(this.savePath+'.books.json.tmp',this.savePath+'.books.json');
@@ -227,6 +257,22 @@ export class Session {
     // study.selection 不认识「战区」：它按 batch 先从整册取 10 道，
     // 之后按战区过滤会只剩零星几道。正确顺序是「先限定战区，再按 batch 取」。
     let pool=[...selected.pool];
+    // 知识点筛选：必须用「知识点全集」重新组卷。
+    // 不能只在 selected.pool（按 batch 截断后的 10 道）里过滤，
+    // 那样命中率极低，实测多数知识点只剩 0~2 道甚至串出别的知识点的题。
+    const wantPoint=this.bookSettings.point;
+    if(wantPoint&&!retry){
+      const rows=(PACK_WORDS[this.bookSettings.selected]??[]).filter(w=>String(w.point??'')===String(wantPoint));
+      if(rows.length){
+        const batch=Math.max(1,this.study.data.settings.batch??10);
+        // 优先沿用 selection 里的同知识点题（保留到期优先的排序），再补全集
+        const prefer=pool.filter(w=>String(w.point??'')===String(wantPoint));
+        const ids=new Set(prefer.map(w=>w.id));
+        const rest=rows.filter(w=>!ids.has(w.id));
+        pool=[...prefer,...rest].slice(0,batch);
+        if(!pool.length)pool=rows.slice(0,batch);
+      }
+    }
     const unit=this.bookSettings.unit;
     if(unit&&!retry){
       const entry=PACK_UNITS.get(this.bookSettings.selected);
@@ -321,7 +367,7 @@ export class Session {
       if(!q||q.token!==p.token)throw Error('题目已更新，请选择当前选项。');
       // 拖拽题：p.placement 为玩家排好的数组
       if(q.inputMode==='drag'){
-        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
+        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this._cooldownSnapshot();
         const placement=Array.isArray(p.placement)?p.placement:[];
         const ok=judgeDrag(this.word,placement);
         q.answered=true;q.placement=placement;q.correct=ok;q.selected=null;
@@ -329,7 +375,7 @@ export class Session {
         action='submit';p={text:ok?this.expected:'__incorrect_choice__'};
       }else if(q.inputMode==='numkey'){
         // 数字键盘题：p.value 为玩家输入的数字串
-        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
+        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this._cooldownSnapshot();
         const ok=judgeNumKey(q,p.value);
         q.answered=true;q.entered=String(p.value??'');q.selected=null;q.correct=ok;
         choiceAnswer={correct:ok};
@@ -337,7 +383,7 @@ export class Session {
       }else{
         const selected=q.options.find(o=>o.id===p.option);
         if(!selected)throw Error('请选择当前题目的一个选项。');
-        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this.snapshot();
+        if(q.answered||this.stopped||this.state?.outcome||this.cooldown>0)return this._cooldownSnapshot();
         q.answered=true;q.selected=selected.id;q.correct=selected.correct;
         choiceAnswer=selected;action='submit';p={text:selected.correct?this.expected:'__incorrect_choice__'};
       }
@@ -363,6 +409,7 @@ export class Session {
       if(p.unit!==undefined) this.selectUnit(p.unit);
     }
     if (action === 'unit_select') this.selectUnit(p.unit);
+    if (action === 'point_select') this.selectPoint(p.point);
     if (action === 'book_plan_save') this.saveBookPlan(p);
     if (action === 'custom_book_preview') {
       let result;
@@ -447,7 +494,13 @@ export class Session {
       const success = this.state.hits > previous.hits;
       if (!this.chanting) {
         this.attempts.push({id:this.word.id, correct:success, hinted:!!choiceAnswer||assisted||this.wrong});
-        this.lastAnswer=this.study.record(this.word,success,assisted||this.wrong,{attempt:`${this.id}:${this.index}`,recall:!choiceAnswer&&(this.recalling||this.stage.lesson==='listening'),corrected:this.wrong,answerMode:choiceAnswer?this.stage.answerMode:'spelling'});
+        // answerMode 必须真实反映「是否选择题」：题包的 numkey / drag / choice
+        // 都不在英文三枚举里，如果传 this.stage.answerMode（可能是 spelling），
+        // study.record 会判成「非选择题」→ recognized=false、independent=true，
+        // 既拿不到辨认奖励也走不通回忆奖励（实测哈弗币恒为 0）。
+        const isPackQuestion=!!this.word.questionType;
+        const recordMode=choiceAnswer?(isPackQuestion?'choose_meaning':this.stage.answerMode):'spelling';
+        this.lastAnswer=this.study.record(this.word,success,assisted||this.wrong,{attempt:`${this.id}:${this.index}`,recall:!choiceAnswer&&(this.recalling||this.stage.lesson==='listening'),corrected:this.wrong,answerMode:recordMode});
         if(this.stage.bookMode){
           const credited=(choiceAnswer?awardRecognition:awardRecall)(this.profile,this.word,this.lastAnswer,this.study.now(),this.state.avatar);
           this.lastAnswer.reward=credited.reward;
@@ -549,6 +602,11 @@ export class Session {
       }
     }
     this.settle(); return this.snapshot();
+  }
+  /** 冷却期内的重复提交：返回快照，但去掉上一题残留的奖励提示 */
+  _cooldownSnapshot(){
+    if(this.lastAnswer&&typeof this.lastAnswer==='object')this.lastAnswer={...this.lastAnswer,reward:null};
+    return this.snapshot();
   }
   snapshot() {
     const derived=this.profileSnapshot(), s=this.state;

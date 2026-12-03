@@ -505,13 +505,15 @@ function g2s2u5(rng, st, N = 36) {
 }
 
 /** u6：数据整理（统计表 / 条形图） */
-function g2s2u6(rng, st, N = 32) {
+function g2s2u6(rng, st, N = 36) {
   const qs = [];
   const CATS = ['苹果', '香蕉', '橘子', '梨'];
   for (let i = 0; i < N; i++) {
     const data = CATS.map(c => ({name: c, n: randInt(rng, 1, 9)}));
     const total = data.reduce((s, x) => s + x.n, 0);
-    if (i % 2 === 0) {
+    // 分成三类轮转：求和 / 找最多 / 找最少，保证每个知识点题量均衡且 >= 10
+    const slot = i % 3;
+    if (slot === 0) {
       // 求和
       const c = buildChoices(rng, total, [total + 1, total - 1, total + 2, total - 2]);
       qs.push({
@@ -526,9 +528,9 @@ function g2s2u6(rng, st, N = 32) {
         tags: ['数据整理', '二年级下册'],
       });
     } else {
-      // 找最多/最少
+      // 找最多（slot 1）/ 找最少（slot 2），固定分配保证题量
       const sorted = [...data].sort((a, b) => b.n - a.n);
-      const askMost = rng() < 0.5;
+      const askMost = slot === 1;
       const target = askMost ? sorted[0] : sorted[sorted.length - 1];
       const c = buildChoices(rng, target.name, CATS.filter(x => x !== target.name));
       qs.push({

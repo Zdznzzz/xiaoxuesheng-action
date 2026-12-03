@@ -2,6 +2,7 @@ extends RefCounted
 const T=preload("res://scripts/design_tokens.gd")
 const NumKeyUI=preload("res://scripts/numkey_ui.gd")
 const DragUI=preload("res://scripts/drag_ui.gd")
+const SkillBar=preload("res://scripts/skill_bar.gd")
 const MODES=["spelling","choose_meaning","choose_word"]
 const NAMES=["拼写","看题干选答案","看答案选题干"]
 static func active(h) -> bool:return h.data.get("choice") is Dictionary and not h.data.get("chanting",false)
@@ -51,13 +52,8 @@ static func build(h) -> void:
 	h.field=null
 	h.FavoritesCenter.bookmark(h,Rect2(498,427,104,28))
 	for i in 4:option(h,h.data.choice.options[i],i,Rect2(648+(i%2)*300,450+(i/2)*74,284,66),14)
-	for i in 4:
-		var action=["surge","ward","tactic","chant"][i]
-		var label=["Q 强化射击","E 装甲掩护","Z "+h.shown_operator().skill,"C 短语大招"][i]
-		var s=h.state()
-		var locked=h.data.choice.answered or h.data.paused or (s.energy<30 if i==0 else s.energy<20 if i==1 else s.tacticUsed or s.normalHits<3 if i==2 else s.energy<100)
-		var b=h.button(label,Rect2(48+i*106,557,98,35),func():h.bridge.request(action if action in ["tactic","chant"] else "prepare",{} if action in ["tactic","chant"] else {"spell":action}),false,locked)
-		b.name=["Surge","Ward","Tactic","Chant"][i];b.add_theme_font_size_override("font_size",12)
+	# 技能栏统一由 SkillBar 创建，保证三种答题面板触发规则一致
+	SkillBar.build(h, Vector2(48, 557))
 static func draw(h) -> void:
 	if not active(h):return
 	if is_numkey(h):NumKeyUI.draw(h);return

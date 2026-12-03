@@ -17,6 +17,8 @@ var result_review=preload("res://scripts/result_review.gd").new()
 const BookLibrary=preload("res://scripts/book_library.gd")
 const SupplyShop=preload("res://scripts/supply_shop.gd")
 const ChoiceUI=preload("res://scripts/choice_ui.gd")
+const NumKeyUI=preload("res://scripts/numkey_ui.gd")
+const DragUI=preload("res://scripts/drag_ui.gd")
 const VersionNotes=preload("res://scripts/version_notes.gd")
 var rank_board=preload("res://scripts/rank_board.gd").new()
 var mobile_ui=preload("res://scripts/mobile_ui.gd").new()
@@ -198,6 +200,54 @@ func _process(delta: float) -> void:
 func _on_reading_changed(active: bool, _word: String) -> void:
 	if mentor_voice: mentor_voice.set_reading(active)
 
+## 按键 -> 答题动作；返回 true 表示已消费。
+func handle_answer_keys(event: InputEvent) -> bool:
+	if not (data.get("choice") is Dictionary):
+		return false
+	var q: Dictionary = data.choice
+	if bool(q.get("answered", false)) or bool(data.get("paused", false)) or bool(data.get("stopped", false)):
+		return false
+	var kc: int = int(event.keycode)
+	var mode := str(q.get("inputMode", ""))
+
+	# 选择题：A/B/C/D 或 1/2/3/4
+	if mode == "choice":
+		var opts: Array = q.get("options", []) if q.get("options") is Array else []
+		if opts.is_empty():
+			return false
+		var idx := -1
+		if kc >= KEY_A and kc <= KEY_Z:
+			idx = kc - KEY_A
+		elif kc >= KEY_1 and kc <= KEY_9:
+			idx = kc - KEY_1
+		if idx >= 0 and idx < opts.size():
+			var opt = opts[idx]
+			if opt is Dictionary:
+				ChoiceUI.pick(self, str(q.get("token", "")), str(opt.get("id", "")))
+				return true
+		return false
+
+	# 数字键盘：0-9 输入、退格、回车提交、Esc 清空
+	if mode == "numkey":
+		if kc >= KEY_0 and kc <= KEY_9:
+			NumKeyUI.press(self, str(kc - KEY_0)); rebuild(); return true
+		if kc >= KEY_KP_0 and kc <= KEY_KP_9:
+			NumKeyUI.press(self, str(kc - KEY_KP_0)); rebuild(); return true
+		if kc == KEY_BACKSPACE:
+			NumKeyUI.press(self, "back"); rebuild(); return true
+		if kc == KEY_DELETE:
+			NumKeyUI.press(self, "clear"); rebuild(); return true
+		if kc == KEY_ENTER or kc == KEY_KP_ENTER:
+			NumKeyUI.submit(self); return true
+		return false
+
+	# 拖拽题：回车提交
+	if mode == "drag":
+		if kc == KEY_ENTER or kc == KEY_KP_ENTER:
+			DragUI.submit(self); rebuild(); return true
+		return false
+	return false
+
 func _on_ui_click() -> void:
 	if battle_audio: battle_audio.play_ui_cue("navigate")
 
@@ -245,6 +295,14 @@ func _input(event: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 		return
 	if handle_combat_keys(event):return
+	# 答题区键盘操作：与鼠标点选等价（选择题 A-D、数字键盘 0-9/退格/回车）
+	# 条件只看「当前有题目」，不绑死 page=="battle"：
+	# 学习开局后 UI 可能仍停在 books 页，绑死会导致按键全被吞。
+	if not mobile_ui.enabled and data.get("choice") is Dictionary:
+		if event is InputEventKey and event.pressed and not event.echo:
+			if handle_answer_keys(event):
+				get_viewport().set_input_as_handled()
+				return
 	if sound_menu_open and event is InputEventMouseButton and event.pressed:
 		var local=make_input_local(event).position
 		if not Rect2(942,8,306,338).has_point(local):

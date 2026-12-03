@@ -1,0 +1,6042 @@
+{
+ "id": "yw-g1-s2",
+ "name": "语文·一年级下册",
+ "subject": "chinese",
+ "grade": 1,
+ "semester": 2,
+ "batchDefault": 5,
+ "units": [
+  {
+   "id": "u1",
+   "name": "拼音巩固",
+   "codename": "代号：音节复核",
+   "count": 48
+  },
+  {
+   "id": "u2",
+   "name": "识字",
+   "codename": "代号：字库补录",
+   "count": 48
+  },
+  {
+   "id": "u3",
+   "name": "词语搭配",
+   "codename": "代号：搭配校准",
+   "count": 48
+  },
+  {
+   "id": "u4",
+   "name": "简单句子",
+   "codename": "代号：句式整备",
+   "count": 48
+  },
+  {
+   "id": "u5",
+   "name": "朗读背诵",
+   "codename": "代号：诗文复诵",
+   "count": 48
+  }
+ ],
+ "questions": [
+  {
+   "id": "yw-g1-s2-0001",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "h",
+    "b",
+    "m",
+    "zh"
+   ],
+   "answer": 3,
+   "explain": "「zh」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0002",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ün",
+    "en",
+    "ong",
+    "a"
+   ],
+   "answer": 0,
+   "explain": "「ün」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0003",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "ying",
+    "yue",
+    "zi",
+    "yun"
+   ],
+   "answer": 0,
+   "explain": "「ying」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0004",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "t",
+    "c",
+    "zh",
+    "y"
+   ],
+   "answer": 3,
+   "explain": "「y」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0005",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ao",
+    "üe",
+    "ai",
+    "ui"
+   ],
+   "answer": 0,
+   "explain": "「ao」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0006",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yi",
+    "wu",
+    "si",
+    "yin"
+   ],
+   "answer": 0,
+   "explain": "「yi」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0007",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "s",
+    "l",
+    "x",
+    "k"
+   ],
+   "answer": 2,
+   "explain": "「x」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0008",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "en",
+    "er",
+    "üe",
+    "iu"
+   ],
+   "answer": 3,
+   "explain": "「iu」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0009",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yin",
+    "zhi",
+    "ci",
+    "ye"
+   ],
+   "answer": 1,
+   "explain": "「zhi」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0010",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "sh",
+    "c",
+    "h",
+    "b"
+   ],
+   "answer": 2,
+   "explain": "「h」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0011",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ing",
+    "ang",
+    "ong",
+    "üe"
+   ],
+   "answer": 2,
+   "explain": "「ong」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0012",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yu",
+    "zi",
+    "yun",
+    "yuan"
+   ],
+   "answer": 3,
+   "explain": "「yuan」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0013",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "zh",
+    "t",
+    "b",
+    "r"
+   ],
+   "answer": 0,
+   "explain": "「zh」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0014",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ai",
+    "ong",
+    "en",
+    "u"
+   ],
+   "answer": 3,
+   "explain": "「u」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0015",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "ci",
+    "yue",
+    "yuan",
+    "shi"
+   ],
+   "answer": 1,
+   "explain": "「yue」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0016",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "j",
+    "p",
+    "b",
+    "m"
+   ],
+   "answer": 0,
+   "explain": "「j」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0017",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "in",
+    "ao",
+    "e",
+    "ai"
+   ],
+   "answer": 3,
+   "explain": "「ai」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0018",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yu",
+    "yin",
+    "ri",
+    "yun"
+   ],
+   "answer": 3,
+   "explain": "「yun」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0019",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "l",
+    "h",
+    "t",
+    "f"
+   ],
+   "answer": 2,
+   "explain": "「t」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0020",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "u",
+    "en",
+    "an",
+    "iu"
+   ],
+   "answer": 2,
+   "explain": "「an」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0021",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yun",
+    "zhi",
+    "yu",
+    "chi"
+   ],
+   "answer": 2,
+   "explain": "「yu」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0022",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "j",
+    "w",
+    "x",
+    "ch"
+   ],
+   "answer": 1,
+   "explain": "「w」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0023",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "u",
+    "er",
+    "ou",
+    "ai"
+   ],
+   "answer": 3,
+   "explain": "「ai」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0024",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "zi",
+    "yin",
+    "chi",
+    "ci"
+   ],
+   "answer": 1,
+   "explain": "「yin」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0025",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "d",
+    "c",
+    "r",
+    "w"
+   ],
+   "answer": 2,
+   "explain": "「r」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0026",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ün",
+    "ing",
+    "e",
+    "ong"
+   ],
+   "answer": 2,
+   "explain": "「e」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0027",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yi",
+    "ying",
+    "zhi",
+    "si"
+   ],
+   "answer": 3,
+   "explain": "「si」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0028",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "r",
+    "j",
+    "w",
+    "l"
+   ],
+   "answer": 2,
+   "explain": "「w」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0029",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "in",
+    "ü",
+    "iu",
+    "ao"
+   ],
+   "answer": 0,
+   "explain": "「in」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0030",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yun",
+    "zi",
+    "yin",
+    "yue"
+   ],
+   "answer": 1,
+   "explain": "「zi」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0031",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "w",
+    "m",
+    "t",
+    "c"
+   ],
+   "answer": 2,
+   "explain": "「t」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0032",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ui",
+    "ao",
+    "a",
+    "i"
+   ],
+   "answer": 0,
+   "explain": "「ui」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0033",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yue",
+    "yu",
+    "chi",
+    "ying"
+   ],
+   "answer": 3,
+   "explain": "「ying」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0034",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "sh",
+    "j",
+    "y",
+    "p"
+   ],
+   "answer": 1,
+   "explain": "「j」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0035",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "en",
+    "ou",
+    "ai",
+    "ei"
+   ],
+   "answer": 3,
+   "explain": "「ei」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0036",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yi",
+    "yun",
+    "zi",
+    "wu"
+   ],
+   "answer": 0,
+   "explain": "「yi」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0037",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "m",
+    "y",
+    "h",
+    "f"
+   ],
+   "answer": 2,
+   "explain": "「h」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0038",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ie",
+    "ü",
+    "ai",
+    "ing"
+   ],
+   "answer": 1,
+   "explain": "「ü」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0039",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "ying",
+    "si",
+    "shi",
+    "yu"
+   ],
+   "answer": 1,
+   "explain": "「si」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0040",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "h",
+    "j",
+    "k",
+    "b"
+   ],
+   "answer": 2,
+   "explain": "「k」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0041",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ai",
+    "en",
+    "i",
+    "eng"
+   ],
+   "answer": 3,
+   "explain": "「eng」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0042",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yuan",
+    "chi",
+    "ci",
+    "ri"
+   ],
+   "answer": 2,
+   "explain": "「ci」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0043",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "p",
+    "t",
+    "b",
+    "r"
+   ],
+   "answer": 1,
+   "explain": "「t」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0044",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ei",
+    "o",
+    "u",
+    "an"
+   ],
+   "answer": 0,
+   "explain": "「ei」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0045",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yun",
+    "yi",
+    "si",
+    "chi"
+   ],
+   "answer": 3,
+   "explain": "「chi」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0046",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "shengmu",
+   "stem": "下面哪个是声母？",
+   "options": [
+    "l",
+    "k",
+    "s",
+    "p"
+   ],
+   "answer": 3,
+   "explain": "「p」是声母。声母共 23 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0047",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "yunmu",
+   "stem": "下面哪个是韵母？",
+   "options": [
+    "ü",
+    "ou",
+    "ong",
+    "ui"
+   ],
+   "answer": 0,
+   "explain": "「ü」是韵母。韵母共 24 个。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0048",
+   "pack": "yw-g1-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "zhengtiren",
+   "stem": "下面哪个是整体认读音节？",
+   "options": [
+    "yue",
+    "yi",
+    "yin",
+    "chi"
+   ],
+   "answer": 3,
+   "explain": "「chi」是整体认读音节，整体认读共 16 个。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音巩固",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0049",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“春”读音正确的是哪个？",
+   "options": [
+    "chūn",
+    "hēi",
+    "fēng",
+    "niú"
+   ],
+   "answer": 0,
+   "explain": "“春”读 chūn。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0050",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“风”读音正确的是哪个？",
+   "options": [
+    "cǎo",
+    "niǎo",
+    "duō",
+    "fēng"
+   ],
+   "answer": 3,
+   "explain": "“风”读 fēng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0051",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“花”读音正确的是哪个？",
+   "options": [
+    "huā",
+    "lán",
+    "hú",
+    "jiāng"
+   ],
+   "answer": 0,
+   "explain": "“花”读 huā。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0052",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“草”读音正确的是哪个？",
+   "options": [
+    "cǎo",
+    "liǔ",
+    "fēng",
+    "hé"
+   ],
+   "answer": 0,
+   "explain": "“草”读 cǎo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0053",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“柳”读音正确的是哪个？",
+   "options": [
+    "liǔ",
+    "hǎi",
+    "hé",
+    "hú"
+   ],
+   "answer": 0,
+   "explain": "“柳”读 liǔ。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0054",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“树”读音正确的是哪个？",
+   "options": [
+    "bái",
+    "jī",
+    "shù",
+    "hé"
+   ],
+   "answer": 2,
+   "explain": "“树”读 shù。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0055",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“鸟”读音正确的是哪个？",
+   "options": [
+    "niǎo",
+    "chóng",
+    "yáng",
+    "fēng"
+   ],
+   "answer": 0,
+   "explain": "“鸟”读 niǎo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0056",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“虫”读音正确的是哪个？",
+   "options": [
+    "niǎo",
+    "chóng",
+    "bái",
+    "huáng"
+   ],
+   "answer": 1,
+   "explain": "“虫”读 chóng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0057",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“牛”读音正确的是哪个？",
+   "options": [
+    "niǎo",
+    "chóng",
+    "niú",
+    "ǎi"
+   ],
+   "answer": 2,
+   "explain": "“牛”读 niú。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0058",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“羊”读音正确的是哪个？",
+   "options": [
+    "màn",
+    "yáng",
+    "hú",
+    "gāo"
+   ],
+   "answer": 1,
+   "explain": "“羊”读 yáng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0059",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“马”读音正确的是哪个？",
+   "options": [
+    "mǎ",
+    "jī",
+    "tù",
+    "liǔ"
+   ],
+   "answer": 0,
+   "explain": "“马”读 mǎ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0060",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“鱼”读音正确的是哪个？",
+   "options": [
+    "yú",
+    "hé",
+    "hǎi",
+    "duō"
+   ],
+   "answer": 0,
+   "explain": "“鱼”读 yú。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0061",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“猫”读音正确的是哪个？",
+   "options": [
+    "shù",
+    "māo",
+    "hǎi",
+    "hóng"
+   ],
+   "answer": 1,
+   "explain": "“猫”读 māo。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0062",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“狗”读音正确的是哪个？",
+   "options": [
+    "kuài",
+    "gǒu",
+    "chóng",
+    "hóng"
+   ],
+   "answer": 1,
+   "explain": "“狗”读 gǒu。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0063",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“兔”读音正确的是哪个？",
+   "options": [
+    "màn",
+    "tù",
+    "kuài",
+    "yú"
+   ],
+   "answer": 1,
+   "explain": "“兔”读 tù。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0064",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“鸡”读音正确的是哪个？",
+   "options": [
+    "bái",
+    "hēi",
+    "yáng",
+    "jī"
+   ],
+   "answer": 3,
+   "explain": "“鸡”读 jī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0065",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“河”读音正确的是哪个？",
+   "options": [
+    "yáng",
+    "huáng",
+    "chūn",
+    "hé"
+   ],
+   "answer": 3,
+   "explain": "“河”读 hé。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0066",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“江”读音正确的是哪个？",
+   "options": [
+    "liǔ",
+    "chóng",
+    "jiāng",
+    "māo"
+   ],
+   "answer": 2,
+   "explain": "“江”读 jiāng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0067",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“海”读音正确的是哪个？",
+   "options": [
+    "lán",
+    "hǎi",
+    "shù",
+    "cǎo"
+   ],
+   "answer": 1,
+   "explain": "“海”读 hǎi。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0068",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“湖”读音正确的是哪个？",
+   "options": [
+    "gǒu",
+    "hú",
+    "jī",
+    "hǎi"
+   ],
+   "answer": 1,
+   "explain": "“湖”读 hú。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0069",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“红”读音正确的是哪个？",
+   "options": [
+    "chūn",
+    "niú",
+    "yú",
+    "hóng"
+   ],
+   "answer": 3,
+   "explain": "“红”读 hóng。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0070",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“黄”读音正确的是哪个？",
+   "options": [
+    "chūn",
+    "màn",
+    "huáng",
+    "shǎo"
+   ],
+   "answer": 2,
+   "explain": "“黄”读 huáng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0071",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“蓝”读音正确的是哪个？",
+   "options": [
+    "huáng",
+    "māo",
+    "niǎo",
+    "lán"
+   ],
+   "answer": 3,
+   "explain": "“蓝”读 lán。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0072",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“绿”读音正确的是哪个？",
+   "options": [
+    "huáng",
+    "duō",
+    "lǜ",
+    "hú"
+   ],
+   "answer": 2,
+   "explain": "“绿”读 lǜ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0073",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“白”读音正确的是哪个？",
+   "options": [
+    "bái",
+    "huáng",
+    "jiāng",
+    "jī"
+   ],
+   "answer": 0,
+   "explain": "“白”读 bái。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0074",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“黑”读音正确的是哪个？",
+   "options": [
+    "shǎo",
+    "yáng",
+    "hēi",
+    "chūn"
+   ],
+   "answer": 2,
+   "explain": "“黑”读 hēi。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0075",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“高”读音正确的是哪个？",
+   "options": [
+    "duō",
+    "māo",
+    "gāo",
+    "hóng"
+   ],
+   "answer": 2,
+   "explain": "“高”读 gāo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0076",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“矮”读音正确的是哪个？",
+   "options": [
+    "ǎi",
+    "mǎ",
+    "lán",
+    "lǜ"
+   ],
+   "answer": 0,
+   "explain": "“矮”读 ǎi。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0077",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“快”读音正确的是哪个？",
+   "options": [
+    "ǎi",
+    "bái",
+    "kuài",
+    "jiāng"
+   ],
+   "answer": 2,
+   "explain": "“快”读 kuài。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0078",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“慢”读音正确的是哪个？",
+   "options": [
+    "māo",
+    "tù",
+    "màn",
+    "hóng"
+   ],
+   "answer": 2,
+   "explain": "“慢”读 màn。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0079",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“多”读音正确的是哪个？",
+   "options": [
+    "hóng",
+    "yú",
+    "duō",
+    "tù"
+   ],
+   "answer": 2,
+   "explain": "“多”读 duō。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0080",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“少”读音正确的是哪个？",
+   "options": [
+    "hǎi",
+    "duō",
+    "shǎo",
+    "cǎo"
+   ],
+   "answer": 2,
+   "explain": "“少”读 shǎo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0081",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“春”读音正确的是哪个？",
+   "options": [
+    "chūn",
+    "māo",
+    "huā",
+    "gǒu"
+   ],
+   "answer": 0,
+   "explain": "“春”读 chūn。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0082",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“风”读音正确的是哪个？",
+   "options": [
+    "cǎo",
+    "jī",
+    "fēng",
+    "māo"
+   ],
+   "answer": 2,
+   "explain": "“风”读 fēng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0083",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“花”读音正确的是哪个？",
+   "options": [
+    "hēi",
+    "hú",
+    "ǎi",
+    "huā"
+   ],
+   "answer": 3,
+   "explain": "“花”读 huā。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0084",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“草”读音正确的是哪个？",
+   "options": [
+    "lǜ",
+    "niú",
+    "ǎi",
+    "cǎo"
+   ],
+   "answer": 3,
+   "explain": "“草”读 cǎo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0085",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“柳”读音正确的是哪个？",
+   "options": [
+    "liǔ",
+    "hóng",
+    "hǎi",
+    "cǎo"
+   ],
+   "answer": 0,
+   "explain": "“柳”读 liǔ。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0086",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“树”读音正确的是哪个？",
+   "options": [
+    "jī",
+    "shù",
+    "kuài",
+    "chóng"
+   ],
+   "answer": 1,
+   "explain": "“树”读 shù。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0087",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“鸟”读音正确的是哪个？",
+   "options": [
+    "hé",
+    "jī",
+    "gāo",
+    "niǎo"
+   ],
+   "answer": 3,
+   "explain": "“鸟”读 niǎo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0088",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“虫”读音正确的是哪个？",
+   "options": [
+    "fēng",
+    "mǎ",
+    "lán",
+    "chóng"
+   ],
+   "answer": 3,
+   "explain": "“虫”读 chóng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0089",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“牛”读音正确的是哪个？",
+   "options": [
+    "kuài",
+    "gāo",
+    "niú",
+    "yáng"
+   ],
+   "answer": 2,
+   "explain": "“牛”读 niú。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0090",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“羊”读音正确的是哪个？",
+   "options": [
+    "huáng",
+    "hú",
+    "bái",
+    "yáng"
+   ],
+   "answer": 3,
+   "explain": "“羊”读 yáng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0091",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“马”读音正确的是哪个？",
+   "options": [
+    "ǎi",
+    "fēng",
+    "liǔ",
+    "mǎ"
+   ],
+   "answer": 3,
+   "explain": "“马”读 mǎ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0092",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“鱼”读音正确的是哪个？",
+   "options": [
+    "huáng",
+    "lán",
+    "jiāng",
+    "yú"
+   ],
+   "answer": 3,
+   "explain": "“鱼”读 yú。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0093",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“猫”读音正确的是哪个？",
+   "options": [
+    "chóng",
+    "yáng",
+    "huā",
+    "māo"
+   ],
+   "answer": 3,
+   "explain": "“猫”读 māo。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0094",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“狗”读音正确的是哪个？",
+   "options": [
+    "gǒu",
+    "jī",
+    "shù",
+    "chóng"
+   ],
+   "answer": 0,
+   "explain": "“狗”读 gǒu。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0095",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“兔”读音正确的是哪个？",
+   "options": [
+    "tù",
+    "hú",
+    "hǎi",
+    "chóng"
+   ],
+   "answer": 0,
+   "explain": "“兔”读 tù。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0096",
+   "pack": "yw-g1-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "literacy_g1s2",
+   "stem": "“鸡”读音正确的是哪个？",
+   "options": [
+    "hóng",
+    "jī",
+    "màn",
+    "chóng"
+   ],
+   "answer": 1,
+   "explain": "“鸡”读 jī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0097",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "弯弯的（　）",
+   "options": [
+    "石头",
+    "太阳",
+    "火",
+    "月亮"
+   ],
+   "answer": 3,
+   "explain": "应该说「弯弯的月亮」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0098",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "高高的（　）",
+   "options": [
+    "云",
+    "大树",
+    "水",
+    "小草"
+   ],
+   "answer": 1,
+   "explain": "应该说「高高的大树」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0099",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "圆圆的（　）",
+   "options": [
+    "皮球",
+    "方桌",
+    "门",
+    "长凳"
+   ],
+   "answer": 0,
+   "explain": "应该说「圆圆的皮球」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0100",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "甜甜的（　）",
+   "options": [
+    "糖果",
+    "盐",
+    "药",
+    "辣椒"
+   ],
+   "answer": 0,
+   "explain": "应该说「甜甜的糖果」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0101",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "弯弯的（　）",
+   "options": [
+    "太阳",
+    "火",
+    "月亮",
+    "石头"
+   ],
+   "answer": 2,
+   "explain": "应该说「弯弯的月亮」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0102",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "白白的（　）",
+   "options": [
+    "小草",
+    "雪花",
+    "石头",
+    "火"
+   ],
+   "answer": 1,
+   "explain": "应该说「白白的雪花」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0103",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "星星",
+    "影子",
+    "黑洞",
+    "夜"
+   ],
+   "answer": 0,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0104",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "清清的（　）",
+   "options": [
+    "火",
+    "河水",
+    "石头",
+    "雪"
+   ],
+   "answer": 1,
+   "explain": "应该说「清清的河水」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0105",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "清清的（　）",
+   "options": [
+    "火",
+    "雪",
+    "石头",
+    "河水"
+   ],
+   "answer": 3,
+   "explain": "应该说「清清的河水」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0106",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "红红的（　）",
+   "options": [
+    "水",
+    "月亮",
+    "太阳",
+    "草"
+   ],
+   "answer": 2,
+   "explain": "应该说「红红的太阳」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0107",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "星星",
+    "黑洞",
+    "影子",
+    "夜"
+   ],
+   "answer": 0,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0108",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "弯弯的（　）",
+   "options": [
+    "石头",
+    "太阳",
+    "月亮",
+    "火"
+   ],
+   "answer": 2,
+   "explain": "应该说「弯弯的月亮」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0109",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "高高的（　）",
+   "options": [
+    "小草",
+    "大树",
+    "水",
+    "云"
+   ],
+   "answer": 1,
+   "explain": "应该说「高高的大树」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0110",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "白白的（　）",
+   "options": [
+    "小草",
+    "雪花",
+    "火",
+    "石头"
+   ],
+   "answer": 1,
+   "explain": "应该说「白白的雪花」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0111",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "高高的（　）",
+   "options": [
+    "水",
+    "云",
+    "小草",
+    "大树"
+   ],
+   "answer": 3,
+   "explain": "应该说「高高的大树」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0112",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "甜甜的（　）",
+   "options": [
+    "糖果",
+    "辣椒",
+    "药",
+    "盐"
+   ],
+   "answer": 0,
+   "explain": "应该说「甜甜的糖果」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0113",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "红红的（　）",
+   "options": [
+    "草",
+    "月亮",
+    "太阳",
+    "水"
+   ],
+   "answer": 2,
+   "explain": "应该说「红红的太阳」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0114",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "圆圆的（　）",
+   "options": [
+    "皮球",
+    "长凳",
+    "方桌",
+    "门"
+   ],
+   "answer": 0,
+   "explain": "应该说「圆圆的皮球」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0115",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "圆圆的（　）",
+   "options": [
+    "长凳",
+    "皮球",
+    "方桌",
+    "门"
+   ],
+   "answer": 1,
+   "explain": "应该说「圆圆的皮球」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0116",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "清清的（　）",
+   "options": [
+    "河水",
+    "雪",
+    "石头",
+    "火"
+   ],
+   "answer": 0,
+   "explain": "应该说「清清的河水」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0117",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "绿绿的（　）",
+   "options": [
+    "太阳",
+    "石头",
+    "小草",
+    "雪"
+   ],
+   "answer": 2,
+   "explain": "应该说「绿绿的小草」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0118",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "绿绿的（　）",
+   "options": [
+    "雪",
+    "太阳",
+    "小草",
+    "石头"
+   ],
+   "answer": 2,
+   "explain": "应该说「绿绿的小草」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0119",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "绿绿的（　）",
+   "options": [
+    "石头",
+    "雪",
+    "小草",
+    "太阳"
+   ],
+   "answer": 2,
+   "explain": "应该说「绿绿的小草」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0120",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "高高的（　）",
+   "options": [
+    "大树",
+    "水",
+    "小草",
+    "云"
+   ],
+   "answer": 0,
+   "explain": "应该说「高高的大树」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0121",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "黑洞",
+    "影子",
+    "星星",
+    "夜"
+   ],
+   "answer": 2,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0122",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "蓝蓝的（　）",
+   "options": [
+    "小草",
+    "火",
+    "石头",
+    "天空"
+   ],
+   "answer": 3,
+   "explain": "应该说「蓝蓝的天空」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0123",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "弯弯的（　）",
+   "options": [
+    "太阳",
+    "火",
+    "月亮",
+    "石头"
+   ],
+   "answer": 2,
+   "explain": "应该说「弯弯的月亮」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0124",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "清清的（　）",
+   "options": [
+    "河水",
+    "火",
+    "石头",
+    "雪"
+   ],
+   "answer": 0,
+   "explain": "应该说「清清的河水」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0125",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "弯弯的（　）",
+   "options": [
+    "月亮",
+    "石头",
+    "火",
+    "太阳"
+   ],
+   "answer": 0,
+   "explain": "应该说「弯弯的月亮」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0126",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "白白的（　）",
+   "options": [
+    "小草",
+    "火",
+    "雪花",
+    "石头"
+   ],
+   "answer": 2,
+   "explain": "应该说「白白的雪花」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0127",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "红红的（　）",
+   "options": [
+    "水",
+    "月亮",
+    "太阳",
+    "草"
+   ],
+   "answer": 2,
+   "explain": "应该说「红红的太阳」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0128",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "红红的（　）",
+   "options": [
+    "月亮",
+    "太阳",
+    "水",
+    "草"
+   ],
+   "answer": 1,
+   "explain": "应该说「红红的太阳」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0129",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "蓝蓝的（　）",
+   "options": [
+    "天空",
+    "小草",
+    "火",
+    "石头"
+   ],
+   "answer": 0,
+   "explain": "应该说「蓝蓝的天空」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0130",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "蓝蓝的（　）",
+   "options": [
+    "火",
+    "石头",
+    "天空",
+    "小草"
+   ],
+   "answer": 2,
+   "explain": "应该说「蓝蓝的天空」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0131",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "影子",
+    "夜",
+    "星星",
+    "黑洞"
+   ],
+   "answer": 2,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0132",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "黑洞",
+    "夜",
+    "影子",
+    "星星"
+   ],
+   "answer": 3,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0133",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "绿绿的（　）",
+   "options": [
+    "雪",
+    "石头",
+    "太阳",
+    "小草"
+   ],
+   "answer": 3,
+   "explain": "应该说「绿绿的小草」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0134",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "绿绿的（　）",
+   "options": [
+    "太阳",
+    "雪",
+    "石头",
+    "小草"
+   ],
+   "answer": 3,
+   "explain": "应该说「绿绿的小草」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0135",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "影子",
+    "星星",
+    "夜",
+    "黑洞"
+   ],
+   "answer": 1,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0136",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "白白的（　）",
+   "options": [
+    "小草",
+    "雪花",
+    "石头",
+    "火"
+   ],
+   "answer": 1,
+   "explain": "应该说「白白的雪花」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0137",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "高高的（　）",
+   "options": [
+    "大树",
+    "水",
+    "小草",
+    "云"
+   ],
+   "answer": 0,
+   "explain": "应该说「高高的大树」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0138",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "亮亮的（　）",
+   "options": [
+    "影子",
+    "星星",
+    "黑洞",
+    "夜"
+   ],
+   "answer": 1,
+   "explain": "应该说「亮亮的星星」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0139",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "红红的（　）",
+   "options": [
+    "月亮",
+    "草",
+    "太阳",
+    "水"
+   ],
+   "answer": 2,
+   "explain": "应该说「红红的太阳」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0140",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "甜甜的（　）",
+   "options": [
+    "辣椒",
+    "盐",
+    "药",
+    "糖果"
+   ],
+   "answer": 3,
+   "explain": "应该说「甜甜的糖果」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0141",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "圆圆的（　）",
+   "options": [
+    "皮球",
+    "门",
+    "方桌",
+    "长凳"
+   ],
+   "answer": 0,
+   "explain": "应该说「圆圆的皮球」。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0142",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "白白的（　）",
+   "options": [
+    "雪花",
+    "石头",
+    "火",
+    "小草"
+   ],
+   "answer": 0,
+   "explain": "应该说「白白的雪花」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0143",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "清清的（　）",
+   "options": [
+    "石头",
+    "雪",
+    "河水",
+    "火"
+   ],
+   "answer": 2,
+   "explain": "应该说「清清的河水」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0144",
+   "pack": "yw-g1-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "word_collocation",
+   "stem": "弯弯的（　）",
+   "options": [
+    "火",
+    "太阳",
+    "月亮",
+    "石头"
+   ],
+   "answer": 2,
+   "explain": "应该说「弯弯的月亮」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "词语搭配",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0145",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "时间",
+    "人的动作",
+    "地点",
+    "花的状态"
+   ],
+   "answer": 3,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0146",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗？",
+    "你今天开心吗！",
+    "你今天开心吗",
+    "你今天开心吗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0147",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗！",
+    "你今天开心吗。",
+    "你今天开心吗？",
+    "你今天开心吗"
+   ],
+   "answer": 2,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0148",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "在天上飞。",
+    "小鸟天上。",
+    "小鸟飞天上在。",
+    "小鸟在天上飞。"
+   ],
+   "answer": 3,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0149",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "时间",
+    "花的状态",
+    "地点",
+    "人的动作"
+   ],
+   "answer": 1,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0150",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "我去学校。",
+    "你去哪里？",
+    "学校很漂亮。",
+    "你去学校了。"
+   ],
+   "answer": 1,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0151",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一头小狗。",
+    "我有一张小狗。",
+    "我有一只小狗。",
+    "我有一匹小狗。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0152",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟在天上飞。",
+    "小鸟天上。",
+    "小鸟飞天上在。",
+    "在天上飞。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0153",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟飞天上在。",
+    "小鸟在天上飞。",
+    "小鸟天上。",
+    "在天上飞。"
+   ],
+   "answer": 1,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0154",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗！",
+    "你今天开心吗。",
+    "你今天开心吗？",
+    "你今天开心吗"
+   ],
+   "answer": 2,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0155",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "在天上飞。",
+    "小鸟天上。",
+    "小鸟飞天上在。",
+    "小鸟在天上飞。"
+   ],
+   "answer": 3,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0156",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "你去学校了。",
+    "学校很漂亮。",
+    "你去哪里？",
+    "我去学校。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0157",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟天上。",
+    "小鸟飞天上在。",
+    "在天上飞。",
+    "小鸟在天上飞。"
+   ],
+   "answer": 3,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0158",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟天上。",
+    "小鸟飞天上在。",
+    "小鸟在天上飞。",
+    "在天上飞。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0159",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "你去哪里？",
+    "学校很漂亮。",
+    "你去学校了。",
+    "我去学校。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0160",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "时间",
+    "地点",
+    "花的状态",
+    "人的动作"
+   ],
+   "answer": 2,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0161",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "人的动作",
+    "时间",
+    "花的状态",
+    "地点"
+   ],
+   "answer": 2,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0162",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一只小狗。",
+    "我有一头小狗。",
+    "我有一匹小狗。",
+    "我有一张小狗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0163",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "学校很漂亮。",
+    "我去学校。",
+    "你去学校了。",
+    "你去哪里？"
+   ],
+   "answer": 3,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0164",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗。",
+    "你今天开心吗",
+    "你今天开心吗！",
+    "你今天开心吗？"
+   ],
+   "answer": 3,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0165",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "地点",
+    "人的动作",
+    "时间",
+    "花的状态"
+   ],
+   "answer": 3,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0166",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "人的动作",
+    "花的状态",
+    "时间",
+    "地点"
+   ],
+   "answer": 1,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0167",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "地点",
+    "花的状态",
+    "时间",
+    "人的动作"
+   ],
+   "answer": 1,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0168",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗",
+    "你今天开心吗！",
+    "你今天开心吗。",
+    "你今天开心吗？"
+   ],
+   "answer": 3,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0169",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟飞天上在。",
+    "小鸟在天上飞。",
+    "在天上飞。",
+    "小鸟天上。"
+   ],
+   "answer": 1,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0170",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一头小狗。",
+    "我有一只小狗。",
+    "我有一张小狗。",
+    "我有一匹小狗。"
+   ],
+   "answer": 1,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0171",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "学校很漂亮。",
+    "你去学校了。",
+    "你去哪里？",
+    "我去学校。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0172",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗",
+    "你今天开心吗。",
+    "你今天开心吗？",
+    "你今天开心吗！"
+   ],
+   "answer": 2,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0173",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "地点",
+    "时间",
+    "花的状态",
+    "人的动作"
+   ],
+   "answer": 2,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0174",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "学校很漂亮。",
+    "你去学校了。",
+    "你去哪里？",
+    "我去学校。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0175",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗？",
+    "你今天开心吗！",
+    "你今天开心吗",
+    "你今天开心吗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0176",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "地点",
+    "花的状态",
+    "时间",
+    "人的动作"
+   ],
+   "answer": 1,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0177",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一只小狗。",
+    "我有一匹小狗。",
+    "我有一张小狗。",
+    "我有一头小狗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0178",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟飞天上在。",
+    "小鸟天上。",
+    "小鸟在天上飞。",
+    "在天上飞。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0179",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟在天上飞。",
+    "小鸟飞天上在。",
+    "在天上飞。",
+    "小鸟天上。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0180",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话标点正确？",
+   "options": [
+    "你今天开心吗",
+    "你今天开心吗？",
+    "你今天开心吗！",
+    "你今天开心吗。"
+   ],
+   "answer": 1,
+   "explain": "正确的是「你今天开心吗？」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0181",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "地点",
+    "时间",
+    "花的状态",
+    "人的动作"
+   ],
+   "answer": 2,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0182",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一张小狗。",
+    "我有一匹小狗。",
+    "我有一只小狗。",
+    "我有一头小狗。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0183",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一只小狗。",
+    "我有一头小狗。",
+    "我有一匹小狗。",
+    "我有一张小狗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0184",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一张小狗。",
+    "我有一头小狗。",
+    "我有一只小狗。",
+    "我有一匹小狗。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0185",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是问句？",
+   "options": [
+    "你去哪里？",
+    "你去学校了。",
+    "我去学校。",
+    "学校很漂亮。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「你去哪里？」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0186",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一只小狗。",
+    "我有一张小狗。",
+    "我有一匹小狗。",
+    "我有一头小狗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0187",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "地点",
+    "花的状态",
+    "人的动作",
+    "时间"
+   ],
+   "answer": 1,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0188",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一只小狗。",
+    "我有一张小狗。",
+    "我有一匹小狗。",
+    "我有一头小狗。"
+   ],
+   "answer": 0,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0189",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "在天上飞。",
+    "小鸟飞天上在。",
+    "小鸟在天上飞。",
+    "小鸟天上。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0190",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "「花开了。」这句话写的是什么？",
+   "options": [
+    "时间",
+    "地点",
+    "花的状态",
+    "人的动作"
+   ],
+   "answer": 2,
+   "explain": "正确的是「花的状态」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0191",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话是完整的句子？",
+   "options": [
+    "小鸟天上。",
+    "在天上飞。",
+    "小鸟在天上飞。",
+    "小鸟飞天上在。"
+   ],
+   "answer": 2,
+   "explain": "正确的是「小鸟在天上飞。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0192",
+   "pack": "yw-g1-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "simple_sentence",
+   "stem": "下面哪句话用词正确？",
+   "options": [
+    "我有一张小狗。",
+    "我有一头小狗。",
+    "我有一匹小狗。",
+    "我有一只小狗。"
+   ],
+   "answer": 3,
+   "explain": "正确的是「我有一只小狗。」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "简单句子",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0193",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 3 句是？",
+   "options": [
+    "春去花还在",
+    "举头望明月",
+    "谁知盘中餐",
+    "白毛浮绿水"
+   ],
+   "answer": 1,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 3 句是「举头望明月」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0194",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 3 句是？",
+   "options": [
+    "春去花还在",
+    "白毛浮绿水",
+    "谁知盘中餐",
+    "夜来风雨声"
+   ],
+   "answer": 0,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 3 句是「春去花还在」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0195",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 1 句是？",
+   "options": [
+    "锄禾日当午",
+    "床前明月光",
+    "春眠不觉晓",
+    "鹅，鹅，鹅"
+   ],
+   "answer": 3,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 1 句是「鹅，鹅，鹅」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0196",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "疑是地上霜",
+    "汗滴禾下土",
+    "曲项向天歌",
+    "处处闻啼鸟"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0197",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《悯农》（李绅）中，第 3 句是？",
+   "options": [
+    "白毛浮绿水",
+    "春去花还在",
+    "举头望明月",
+    "谁知盘中餐"
+   ],
+   "answer": 3,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 3 句是「谁知盘中餐」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0198",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 3 句是？",
+   "options": [
+    "夜来风雨声",
+    "举头望明月",
+    "白毛浮绿水",
+    "谁知盘中餐"
+   ],
+   "answer": 0,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 3 句是「夜来风雨声」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0199",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "处处闻啼鸟",
+    "疑是地上霜",
+    "汗滴禾下土",
+    "曲项向天歌"
+   ],
+   "answer": 0,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0200",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 2 句是？",
+   "options": [
+    "处处闻啼鸟",
+    "曲项向天歌",
+    "近听水无声",
+    "汗滴禾下土"
+   ],
+   "answer": 1,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 2 句是「曲项向天歌」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0201",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "远看山有色",
+    "锄禾日当午",
+    "床前明月光"
+   ],
+   "answer": 3,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是「床前明月光」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0202",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 4 句是？",
+   "options": [
+    "粒粒皆辛苦",
+    "低头思故乡",
+    "人来鸟不惊",
+    "红掌拨清波"
+   ],
+   "answer": 2,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 4 句是「人来鸟不惊」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0203",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "床前明月光",
+    "春眠不觉晓",
+    "鹅，鹅，鹅",
+    "锄禾日当午"
+   ],
+   "answer": 3,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是「锄禾日当午」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0204",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 2 句是？",
+   "options": [
+    "近听水无声",
+    "汗滴禾下土",
+    "疑是地上霜",
+    "处处闻啼鸟"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 2 句是「疑是地上霜」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0205",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 4 句是？",
+   "options": [
+    "低头思故乡",
+    "人来鸟不惊",
+    "花落知多少",
+    "红掌拨清波"
+   ],
+   "answer": 3,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 4 句是「红掌拨清波」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0206",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 1 句是？",
+   "options": [
+    "锄禾日当午",
+    "春眠不觉晓",
+    "鹅，鹅，鹅",
+    "远看山有色"
+   ],
+   "answer": 3,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 1 句是「远看山有色」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0207",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 2 句是？",
+   "options": [
+    "汗滴禾下土",
+    "处处闻啼鸟",
+    "疑是地上霜",
+    "近听水无声"
+   ],
+   "answer": 3,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 2 句是「近听水无声」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0208",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "远看山有色",
+    "床前明月光",
+    "春眠不觉晓"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是「床前明月光」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0209",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 2 句是？",
+   "options": [
+    "疑是地上霜",
+    "曲项向天歌",
+    "处处闻啼鸟",
+    "近听水无声"
+   ],
+   "answer": 1,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 2 句是「曲项向天歌」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0210",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 3 句是？",
+   "options": [
+    "举头望明月",
+    "白毛浮绿水",
+    "春去花还在",
+    "夜来风雨声"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 3 句是「夜来风雨声」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0211",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "床前明月光",
+    "鹅，鹅，鹅",
+    "锄禾日当午",
+    "春眠不觉晓"
+   ],
+   "answer": 0,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是「床前明月光」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0212",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 1 句是？",
+   "options": [
+    "远看山有色",
+    "锄禾日当午",
+    "床前明月光",
+    "春眠不觉晓"
+   ],
+   "answer": 0,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 1 句是「远看山有色」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0213",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 3 句是？",
+   "options": [
+    "白毛浮绿水",
+    "春去花还在",
+    "举头望明月",
+    "夜来风雨声"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 3 句是「夜来风雨声」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0214",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 4 句是？",
+   "options": [
+    "花落知多少",
+    "粒粒皆辛苦",
+    "低头思故乡",
+    "人来鸟不惊"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 4 句是「低头思故乡」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0215",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 3 句是？",
+   "options": [
+    "谁知盘中餐",
+    "举头望明月",
+    "夜来风雨声",
+    "春去花还在"
+   ],
+   "answer": 2,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 3 句是「夜来风雨声」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0216",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 3 句是？",
+   "options": [
+    "谁知盘中餐",
+    "夜来风雨声",
+    "白毛浮绿水",
+    "春去花还在"
+   ],
+   "answer": 2,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 3 句是「白毛浮绿水」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0217",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "春眠不觉晓",
+    "锄禾日当午",
+    "床前明月光",
+    "远看山有色"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是「床前明月光」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0218",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "近听水无声",
+    "处处闻啼鸟",
+    "曲项向天歌",
+    "汗滴禾下土"
+   ],
+   "answer": 1,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0219",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "锄禾日当午",
+    "远看山有色",
+    "床前明月光"
+   ],
+   "answer": 1,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是「锄禾日当午」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0220",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "远看山有色",
+    "春眠不觉晓",
+    "锄禾日当午"
+   ],
+   "answer": 2,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 1 句是「春眠不觉晓」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0221",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 4 句是？",
+   "options": [
+    "低头思故乡",
+    "粒粒皆辛苦",
+    "人来鸟不惊",
+    "花落知多少"
+   ],
+   "answer": 2,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 4 句是「人来鸟不惊」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0222",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 3 句是？",
+   "options": [
+    "白毛浮绿水",
+    "举头望明月",
+    "春去花还在",
+    "夜来风雨声"
+   ],
+   "answer": 1,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 3 句是「举头望明月」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0223",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "汗滴禾下土",
+    "处处闻啼鸟",
+    "曲项向天歌",
+    "近听水无声"
+   ],
+   "answer": 1,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0224",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 4 句是？",
+   "options": [
+    "红掌拨清波",
+    "人来鸟不惊",
+    "低头思故乡",
+    "花落知多少"
+   ],
+   "answer": 1,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 4 句是「人来鸟不惊」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0225",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 4 句是？",
+   "options": [
+    "低头思故乡",
+    "红掌拨清波",
+    "粒粒皆辛苦",
+    "花落知多少"
+   ],
+   "answer": 1,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 4 句是「红掌拨清波」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0226",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 2 句是？",
+   "options": [
+    "处处闻啼鸟",
+    "疑是地上霜",
+    "曲项向天歌",
+    "汗滴禾下土"
+   ],
+   "answer": 1,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 2 句是「疑是地上霜」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0227",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "锄禾日当午",
+    "鹅，鹅，鹅",
+    "远看山有色",
+    "春眠不觉晓"
+   ],
+   "answer": 0,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是「锄禾日当午」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0228",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 1 句是？",
+   "options": [
+    "春眠不觉晓",
+    "远看山有色",
+    "锄禾日当午",
+    "床前明月光"
+   ],
+   "answer": 0,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 1 句是「春眠不觉晓」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0229",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《悯农》（李绅）中，第 3 句是？",
+   "options": [
+    "夜来风雨声",
+    "举头望明月",
+    "白毛浮绿水",
+    "谁知盘中餐"
+   ],
+   "answer": 3,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 3 句是「谁知盘中餐」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0230",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 2 句是？",
+   "options": [
+    "近听水无声",
+    "处处闻啼鸟",
+    "汗滴禾下土",
+    "疑是地上霜"
+   ],
+   "answer": 0,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 2 句是「近听水无声」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0231",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "汗滴禾下土",
+    "处处闻啼鸟",
+    "近听水无声",
+    "疑是地上霜"
+   ],
+   "answer": 1,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0232",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "近听水无声",
+    "处处闻啼鸟",
+    "疑是地上霜",
+    "汗滴禾下土"
+   ],
+   "answer": 1,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0233",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "近听水无声",
+    "疑是地上霜",
+    "曲项向天歌",
+    "处处闻啼鸟"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是「处处闻啼鸟」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0234",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "锄禾日当午",
+    "远看山有色",
+    "鹅，鹅，鹅",
+    "春眠不觉晓"
+   ],
+   "answer": 0,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是「锄禾日当午」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0235",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "锄禾日当午",
+    "远看山有色",
+    "春眠不觉晓"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 1 句是「春眠不觉晓」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0236",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《咏鹅》（骆宾王）中，第 1 句是？",
+   "options": [
+    "春眠不觉晓",
+    "锄禾日当午",
+    "鹅，鹅，鹅",
+    "床前明月光"
+   ],
+   "answer": 2,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 1 句是「鹅，鹅，鹅」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0237",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《画》（王维）中，第 4 句是？",
+   "options": [
+    "红掌拨清波",
+    "低头思故乡",
+    "花落知多少",
+    "人来鸟不惊"
+   ],
+   "answer": 3,
+   "explain": "《画》王维：远看山有色，近听水无声，春去花还在，人来鸟不惊。第 4 句是「人来鸟不惊」。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0238",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "远看山有色",
+    "锄禾日当午",
+    "春眠不觉晓",
+    "床前明月光"
+   ],
+   "answer": 3,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是「床前明月光」。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0239",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《静夜思》（李白）中，第 2 句是？",
+   "options": [
+    "处处闻啼鸟",
+    "近听水无声",
+    "疑是地上霜",
+    "曲项向天歌"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 2 句是「疑是地上霜」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "yw-g1-s2-0240",
+   "pack": "yw-g1-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "poem_recite",
+   "stem": "《春晓》（孟浩然）中，第 1 句是？",
+   "options": [
+    "远看山有色",
+    "春眠不觉晓",
+    "床前明月光",
+    "鹅，鹅，鹅"
+   ],
+   "answer": 1,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 1 句是「春眠不觉晓」。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "朗读背诵",
+    "一年级下册"
+   ]
+  }
+ ]
+}

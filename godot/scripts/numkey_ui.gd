@@ -10,6 +10,7 @@ extends RefCounted
 ##   - 支持退格与清空，不允许输入非数字
 
 const T = preload("res://scripts/design_tokens.gd")
+const SkillBar = preload("res://scripts/skill_bar.gd")
 
 ## 键盘布局：3 列 × 4 行，末行是「清空 / 0 / 退格」
 const KEYS := [
@@ -105,6 +106,8 @@ static func build(h) -> void:
 	var sb: Button = h.button("提交", submit_rect, func(): submit(h), true, is_locked)
 	sb.name = "NumKeySubmit"
 	sb.add_theme_font_size_override("font_size", 20)
+	# 技能栏：数字键盘面板此前没有，导致这类题「没有技能」
+	SkillBar.build(h, Vector2(48, 557))
 
 static func _on_key(h, key: String) -> void:
 	press(h, key)

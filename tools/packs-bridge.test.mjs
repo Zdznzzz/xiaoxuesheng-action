@@ -119,7 +119,11 @@ t('loadAllPacks 返回全部题包与词池', () => {
   assert.strictEqual(pools.get('yw-g1-s1').length, 260);
   assert.strictEqual(pools.get('sx-g1-s1').length, 192);
   assert.strictEqual(pools.get('sx-g2-s1').length, 260);
-  assert.strictEqual(pools.get('sx-g2-s2').length, 250);
+  assert.strictEqual(pools.get('sx-g2-s2').length, 254);
+  assert.strictEqual(pools.get('yw-g1-s2').length, 240);
+  assert.strictEqual(pools.get('sx-g1-s2').length, 220);
+  assert.strictEqual(pools.get('yw-g2-s1').length, 260);
+  assert.strictEqual(pools.get('yw-g2-s2').length, 264);
 });
 
 t('题包 id 与英语词书不冲突', () => {
