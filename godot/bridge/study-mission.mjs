@@ -11,9 +11,12 @@ export class StudyMission {
   record(index,answer){
     const item=this.item(index),p=this.progress[item.word.id];p.seen=true;
     if(this.choice){
-      this.completed++;p.recognized=!!answer.recognized;
+      p.recognized=!!answer.recognized;
       if(answer.accepted)this.updatedWords.add(item.word.id);
-      if(!p.recognized&&p.retries===0&&item.mode!=='choice_fill'){
+      // 答错时不在这里排队「错题再练」副本：选择题答错会留在同一道题重答
+      // （session._reopenQuestion），再排一份副本等于同一道题被加载两次。
+      if(answer.correct)this.completed++;
+      if(answer.correct&&!p.recognized&&p.retries===0&&item.mode!=='choice_fill'){
         p.retries++;
         const following=new Set(this.items.slice(index+1).filter(x=>x.word.id!==item.word.id).map(x=>x.word.id));
         for(const other of this.words){

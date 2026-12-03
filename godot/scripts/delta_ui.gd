@@ -98,6 +98,14 @@ var success_time=0.0
 var memory_refresh_clock=0.0
 var prompt_layout_cache:Dictionary={}
 var battle_controls_stamp:Array=[]
+## 已重建到界面上的题目 revision。切题与答错重开都只 +1，
+## 用它把「同一次切题被请求多次重建」折叠成一次，避免出现两道题。
+var choice_revision_built=-1
+## 已排入队列的延迟重建；重复请求直接丢掉，保证一次切题只刷新一次。
+var rebuild_queued=false
+## QA 观测用：每次 rebuild 记一次，用来验证「一次切题只刷新一次」。
+var rebuild_count=0
+var rebuild_log:Array=[]
 
 func _ready() -> void:
 	if OS.has_feature("web"):
@@ -159,6 +167,7 @@ func _ready() -> void:
 	elif OS.get_cmdline_user_args().has("--voice-qa"): _run_voice_qa.call_deferred()
 	elif OS.get_cmdline_user_args().has("--audio-qa"): _run_audio_qa.call_deferred()
 	elif OS.get_cmdline_user_args().has("--study-qa"): _run_study_qa.call_deferred()
+	elif OS.get_cmdline_user_args().has("--flow-qa"): _run_flow_qa.call_deferred()
 	elif OS.get_cmdline_user_args().has("--meme-qa"): _run_meme_qa.call_deferred()
 	elif OS.get_cmdline_user_args().has("--page-voice-qa"): _run_page_voice_qa.call_deferred()
 
@@ -459,10 +468,12 @@ func _on_update(value: Dictionary, action: String) -> void:
 	# 表现为「点了没反应」或「刚排好又清空」。必须先存后恢。
 	var keep_entered=""
 	var keep_token=""
+	var keep_revision=-1
 	if data.get("choice") is Dictionary:
 		var old_choice:Dictionary=data.choice
 		keep_entered=str(old_choice.get("entered",""))
 		keep_token=str(old_choice.get("token",""))
+		keep_revision=int(old_choice.get("revision",-1))
 	if action=="choose":action="submit"
 	var previous_level=int(data.get("progression",{}).get("level",0))
 	var previous_coins=int(data.get("recruitment",{}).get("coins",0))
@@ -497,11 +508,16 @@ func _on_update(value: Dictionary, action: String) -> void:
 		mentor_voice.set_blocked(false)
 	if battle_audio and successful and not was_chanting: battle_audio.enqueue_word(completed_word)
 	elif battle_audio and action=="submit" and data.get("choice") is Dictionary and data.choice.answered and not was_chanting:battle_audio.enqueue_word(completed_word)
+	# 重建前记录题目身份，重建后用它自检：屏幕上的题目必须与快照里的当前题一致。
 	super._on_update(value,action)
-	# 快照覆盖后恢复本地交互状态（同一题才恢复，换题则丢弃）
+	_verify_question_identity()
+	# 快照覆盖后恢复本地交互状态（同一题、同一题目版本才恢复，换题或重开则丢弃）
 	if data.get("choice") is Dictionary:
 		var new_choice:Dictionary=data.choice
-		if str(new_choice.get("token",""))==keep_token and not bool(new_choice.get("answered",false)):
+		# revision 变了 = 换了题或答错重开，上一轮的本地输入必须丢弃；
+		# 否则数字键盘题会残留上一轮的错答（实测界面仍显示 '14'）。
+		var same_revision=int(new_choice.get("revision",-1))==keep_revision
+		if str(new_choice.get("token",""))==keep_token and not bool(new_choice.get("answered",false)) and same_revision:
 			if keep_entered!="":
 				new_choice["entered"]=keep_entered
 			# 拖拽题不再做本地恢复：排列进度已由 drag_sync 写回服务端，
@@ -650,13 +666,52 @@ func expanded_prompt() -> bool:
 	var stage:Dictionary=data.get("stage",{})
 	return data.get("answerFeedback",false) or data.get("chanting",false) or str(data.get("prompt","")).length()>=20 or stage.get("lesson","")=="listening" or (stage.get("recall",false) and not data.get("hinted",false))
 
+## 请求一次「延迟重建」，但同一帧内的多次请求只生效一次。
+## 切题时 _on_update 会先整体 rebuild，随后 _update_battle_controls 又会
+## call_deferred("rebuild")，两次重建里题目对象可能已经是不同 revision，
+## 表现就是「切一次题刷了两次、屏幕上出现两道不一样的题」。这里折叠掉重复请求。
+func _request_question_rebuild() -> void:
+	if rebuild_queued:return
+	rebuild_queued=true
+	rebuild.call_deferred()
+
+## 当前题目的身份：token + revision + 题目 id。
+## token 保证是同一道题、revision 保证界面与题目版本同步、wordId 保证题干与题目成对。
+func choice_identity() -> Dictionary:
+	if not (data.get("choice") is Dictionary):return {}
+	var q:Dictionary=data.choice
+	return {"token":str(q.get("token","")),"revision":int(q.get("revision",-1)),"word":str(q.get("wordId",""))}
+
+## 校验「屏幕上的题目」就是「快照里的当前题」，只保留一道。
+##
+## 两条不变量：
+##   1. 题干（data.word）与题目对象（data.choice.wordId）必须成对——
+##      不成对说明切题切到一半，屏幕上会同时出现两道题的题干与选项。
+##   2. 每个 revision 只重建一次：revision 变一次是「换了题」，只刷一次界面。
+func _verify_question_identity() -> void:
+	if not ChoiceUI.active(self):
+		choice_revision_built=-1
+		return
+	var now=choice_identity()
+	var revision=int(now.get("revision",-1))
+	var word_id=str(now.get("word",""))
+	var paired=word_id.is_empty() or not (data.get("word") is Dictionary) or str(data.word.get("id",""))==word_id
+	if not paired:
+		# 题目与题干对不上：丢掉已建标记，用同一份快照重建一次，绝不叠加第二套控件。
+		choice_revision_built=-1
+		_request_question_rebuild()
+		return
+	if revision==choice_revision_built:return
+	choice_revision_built=revision
+	_request_question_rebuild()
+
 func _update_battle_controls() -> void:
 	if mobile_ui.enabled or ChoiceUI.active(self):
 		var q:Dictionary=data.get("choice",{}) if data.get("choice") is Dictionary else {}
-		var current=[q.get("token"),q.get("answered"),data.get("paused"),data.get("cooldown",0)>0,state().get("energy"),state().get("tacticUsed"),state().get("normalHits"),data.get("index")]
+		var current=[q.get("token"),q.get("revision"),q.get("answered"),data.get("paused"),data.get("cooldown",0)>0,state().get("energy"),state().get("tacticUsed"),state().get("normalHits"),data.get("index")]
 		if current!=choice_controls_stamp:
 			choice_controls_stamp=current
-			rebuild.call_deferred()
+			_request_question_rebuild()
 		return
 	if not is_instance_valid(field): return
 	var s=state()
@@ -700,6 +755,12 @@ func clear_ui() -> void:
 	if not keep_field:field = null
 
 func rebuild() -> void:
+	rebuild_queued=false
+	rebuild_count+=1
+	if ChoiceUI.active(self):
+		var id=choice_identity()
+		rebuild_log.append({"revision":int(id.get("revision",-1)),"token":str(id.get("token","")),"word":str(id.get("word",""))})
+		if rebuild_log.size()>256:rebuild_log.clear()
 	if page == "rankings":
 		clear_ui()
 		rank_board.build(self)
@@ -1879,6 +1940,135 @@ func _run_audio_qa() -> void:
 	await get_tree().create_timer(0.3).timeout
 	print("AUDIO_QA_OK ",JSON.stringify(result))
 	get_tree().quit(0)
+
+func _run_flow_qa() -> void:
+	## 答题流程实测：答错重答 + 切题只显示一道题。
+	## 用真实引擎 + 真实 bridge + 真实题包跑，断言在 UI 层，而不只是数据层。
+	for i in 100:
+		if bridge.ready_to_play: break
+		await get_tree().create_timer(0.1).timeout
+	if not bridge.ready_to_play:
+		push_error("FLOW_QA: local gameplay did not connect")
+		get_tree().quit(2)
+		return
+	get_window().focus_exited.disconnect(_focus_lost)
+	qa_recording=true
+	mentor_voice.enabled=false
+	battle_audio.words_enabled=false
+	var result={"wrong_kept_same_question":false,"wrong_cleared_answer":false,"wrong_reanswer_ok":false,"switch_one_question":false,"switch_single_rebuild":false,"consecutive_switch_no_duplicate":false,"numkey_cleared":false,"numkey_reanswer_ok":false}
+	var directory=ProjectSettings.globalize_path("res://qa")
+	DirAccess.make_dir_recursive_absolute(directory)
+
+	await qa_command("book_select",{"id":"yw-g1-s1"})
+	await qa_command("study_settings",{"source":"new","pos":"all","batch":5,"goal":20,"recall":true})
+	go("battle")
+	await qa_command("daily_start")
+
+	# ---------- 1. 答错：停留同一题、清空答案、可重答 ----------
+	var token_before=str(data.choice.token)
+	var word_before=str(data.word.id)
+	await qa_command("choose",{"token":data.choice.token,"option":_qa_option(false)})
+	assert(str(data.choice.token)==token_before,"答错后题目被换掉了")
+	assert(int(data.index)==0,"答错后题号前进到了 %d" % int(data.index))
+	assert(str(data.word.id)==word_before,"答错后题干变了")
+	assert(bool(data.choice.answered) and not bool(data.choice.correct),"答错后没有保留对错反馈")
+	result.wrong_kept_same_question=true
+	while float(data.get("cooldown",0))>0: await qa_command("tick",{"delta":100})
+	assert(str(data.choice.token)==token_before,"反馈结束后题目变了")
+	assert(int(data.index)==0,"反馈结束后跳题了")
+	assert(not bool(data.choice.answered),"答错后已选答案没有清空")
+	assert(data.choice.get("selected")==null,"答错后 selected 仍为 %s" % str(data.choice.get("selected")))
+	result.wrong_cleared_answer=true
+	# 同一道题重新作答（答对），然后才允许前进
+	await qa_command("choose",{"token":data.choice.token,"option":_qa_option(true)})
+	assert(bool(data.choice.correct),"重答同一道题没有判对")
+	result.wrong_reanswer_ok=true
+
+	# ---------- 2. 切题：一次只显示一道题、只重建一次 ----------
+	# 先等这题反馈结束并进入下一题，然后观察下一次切题的界面重建次数。
+	while float(data.get("cooldown",0))>0: await qa_command("tick",{"delta":100})
+	await get_tree().process_frame
+	var token_before_switch=str(data.choice.token)
+	var revision_before=int(data.choice.revision)
+	rebuild_log.clear()
+	await qa_command("choose",{"token":data.choice.token,"option":_qa_option(true)})
+	while float(data.get("cooldown",0))>0: await qa_command("tick",{"delta":100})
+	await get_tree().process_frame
+	assert(str(data.choice.token)!=token_before_switch,"答对后没有切到下一题")
+	# 屏幕上的题目必须与快照成对、且只有一道
+	assert(str(data.choice.get("wordId",""))==str(data.word.id),"题干与题目不成对：%s vs %s" % [str(data.choice.get("wordId","")),str(data.word.id)])
+	assert(int(data.choice.revision)==revision_before+1,"一次切题 revision 应只 +1，实际 %d → %d" % [revision_before,int(data.choice.revision)])
+	var revision_now=int(data.choice.revision)
+	var rebuilt=rebuild_log.filter(func(e): return int(e.revision)==revision_now)
+	assert(rebuilt.size()==1,"一次切题重建了 %d 次界面" % rebuilt.size())
+	result.switch_one_question=true
+	result.switch_single_rebuild=true
+
+	# ---------- 3. 连续切题：同一 revision 不出现两次、不重复加载 ----------
+	var seen_tokens:Array=[]
+	for step in 6:
+		if state().get("outcome")!=null: break
+		var current=str(data.choice.token)
+		assert(not seen_tokens.has(current),"题目 %s 被重复加载" % current)
+		seen_tokens.append(current)
+		assert(data.choice.token.ends_with(":%d" % int(data.index)),"token 与题号不一致")
+		assert(str(data.choice.get("wordId",""))==str(data.word.id),"题干与题目不成对")
+		rebuild_log.clear()
+		await qa_command("choose",{"token":data.choice.token,"option":_qa_option(true)})
+		while float(data.get("cooldown",0))>0: await qa_command("tick",{"delta":100})
+		await get_tree().process_frame
+		var revision_after=int(data.choice.revision)
+		var dupes=rebuild_log.filter(func(e): return int(e.revision)==revision_after)
+		assert(dupes.size()<=1,"同一次切题重建了 %d 次界面" % dupes.size())
+	result.consecutive_switch_no_duplicate=true
+
+	# ---------- 4. 数字键盘题：答错后已输入内容必须真的从界面上消失 ----------
+	# 服务端会清空 entered，但客户端「同 token 且未作答就恢复旧输入」的规则
+	# 会把错误答案写回界面（实测屏幕上仍显示上一轮输入），必须单独验证。
+	await qa_command("book_select",{"id":"sx-g1-s1"})
+	await qa_command("unit_select",{"unit":"u2"})
+	await qa_command("study_settings",{"planMode":"custom","source":"all","pos":"all","batch":10,"goal":20,"recall":false})
+	await qa_command("study_start")
+	var guard=0
+	while str(data.choice.get("inputMode",""))!="numkey" and guard<12:
+		guard+=1
+		if state().get("outcome")!=null: break
+		await qa_command("choose",{"token":data.choice.token,"option":_qa_option(true)})
+		while float(data.get("cooldown",0))>0: await qa_command("tick",{"delta":100})
+	if str(data.choice.get("inputMode",""))=="numkey":
+		var num_token=str(data.choice.token)
+		var want=str(data.word.get("answer",""))
+		# 数字键盘的输入是纯客户端状态：直接写入 data 再提交，等价于玩家按了数字键
+		var wrong_value=str(int(want)+1)
+		data["choice"]["entered"]=wrong_value
+		await qa_command("choose",{"token":num_token,"value":wrong_value})
+		assert(bool(data.choice.answered) and not bool(data.choice.correct),"数字题答错没有判错")
+		while float(data.get("cooldown",0))>0: await qa_command("tick",{"delta":100})
+		await get_tree().process_frame
+		assert(str(data.choice.token)==num_token,"数字题答错后换题了")
+		assert(not bool(data.choice.answered),"数字题答错后没有重开")
+		# 关键断言：界面上的 entered 必须为空，不能残留上一轮的错答
+		assert(str(data.choice.get("entered",""))=="",
+			"数字题答错后界面仍显示上一轮输入：'%s'" % str(data.choice.get("entered","")))
+		result.numkey_cleared=true
+		# 重答正确答案应判对
+		data["choice"]["entered"]=want
+		await qa_command("choose",{"token":num_token,"value":want})
+		assert(bool(data.choice.correct),"数字题重答没有判对")
+		result.numkey_reanswer_ok=true
+
+	var report=FileAccess.open(directory+"/flow-verification.json",FileAccess.WRITE)
+	report.store_string(JSON.stringify(result,"  "));report.close()
+	print("FLOW_QA_OK ",JSON.stringify(result))
+	get_tree().quit(0)
+
+## 取当前选择题的一项：want_correct=true 取正确项，否则取干扰项。
+## 快照为了不泄题会剥掉每个选项的 correct，正确答案要去当前题目记录里取。
+func _qa_option(want_correct:bool) -> String:
+	var options:Array=data.choice.options
+	var answer=int(data.word.get("answer",0))
+	var index=answer if want_correct else wrapi(answer+1,0,options.size())
+	return str(options[index].id)
 
 func _run_study_qa() -> void:
 	for i in 100:

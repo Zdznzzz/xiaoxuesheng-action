@@ -49,6 +49,8 @@ export class Session {
     this.attempts = []; this.result = null; this.peak = 0; this.lesson=null;
     this.lastAnswer=null;this.memoryWord='';this.memoryPage=0;this.favoritesPage=0;this.mission=null;
     this.choiceQuestion=null;
+    // 每次「换题」只 +1，客户端据此判断是否需要重建题目面板，保证一次切题只刷新一次。
+    this.choiceRevision=0;
     this.hinted = false; this.wrong = false; this.chanting = false;
     this.heard = false; this.playing = false; this.paused = false; this.cooldown = 0;
   }
@@ -81,24 +83,27 @@ export class Session {
     const token=this.id+':'+this.index;
     if(this.choiceQuestion?.token!==token){
       // 题包里的 calc 题走数字键盘，不生成四选一选项
+      let question;
       if(this.word.inputMode==='numkey'){
-        this.choiceQuestion=createNumKey(this.word,token);
-        return this.choiceQuestion;
-      }
+        question=createNumKey(this.word,token);
       // 题包里的拖拽题走拖拽 UI
-      if(this.word.inputMode==='drag'){
-        this.choiceQuestion=createDrag(this.word,token);
-        return this.choiceQuestion;
+      }else if(this.word.inputMode==='drag'){
+        question=createDrag(this.word,token);
+      }else{
+        const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
+        const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'':active;
+        // 题包题：必须用题目自带的选项。英文词库的干扰项是从整个词池随机取的，
+        // 对中文题会取到无关汉字，且 shortMeaning 会切碎正确答案（实测丢过答案）。
+        if(this.word.questionType && this.word.options){
+          question=createPackChoice(this.word,token);
+        }else{
+          question=createChoice(this.word,book,this.stage.answerMode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
+        }
       }
-      const active=this.stage.bookMode?this.stage.pack:this.bookSettings.selected;
-      const book=!this.stage.bookMode&&active===CUSTOM_BOOK_ID?'':active;
-      // 题包题：必须用题目自带的选项。英文词库的干扰项是从整个词池随机取的，
-      // 对中文题会取到无关汉字，且 shortMeaning 会切碎正确答案（实测丢过答案）。
-      if(this.word.questionType && this.word.options){
-        this.choiceQuestion=createPackChoice(this.word,token);
-        return this.choiceQuestion;
-      }
-      this.choiceQuestion=createChoice(this.word,book,this.stage.answerMode,token,undefined,{profile:this.profile,difficulty:this.stage.difficulty});
+      // revision 只在「题目对象变化」时 +1：换题一次、答错重开一次。
+      // 客户端据此判断当前题目是否真的换了，保证一次切题只加载并显示一道题。
+      // wordId 让界面能自检「题干与当前题目」是否成对，避免切题时显示两道题。
+      this.choiceQuestion={...question,revision:this.choiceRevision++,wordId:this.word.id};
     }
     return this.choiceQuestion;
   }
@@ -482,7 +487,9 @@ export class Session {
         this.cooldown = Math.max(0,this.cooldown-dt);
         if (this.cooldown <= 0 && !this.state.outcome) {
           if (this.cooldownKind === 'ultimate') this.chanting=false;
-          else { this.index++; this.heard=false; this.hinted=false; this.wrong=false; }
+          // 答对（或拼写模式答错）才换下一题；选择题答错必须留在本题重答。
+          else if (this._advanceAllowed()) { this.index++; this.heard=false; this.hinted=false; this.wrong=false; }
+          else this._reopenQuestion();
         }
       }
     }
@@ -516,8 +523,10 @@ export class Session {
           if(success&&!choiceAnswer)this.lastAnswer.message=this.lastAnswer.independent?(this.lastAnswer.accepted?'独立回忆成功 · 复习排期已更新':'本局回忆成功 · 长期复习排期保留'):this.recalling?(this.mission.items.slice(this.index+1).some(x=>x.word.id===this.word.id)?'已校正拼写 · 稍后再遮住答案复测':'本词仍需巩固 · 保留后续复习任务'):'建立印象完成 · 稍后进入独立回忆';
         }
         this.memoryWord=this.word.id;
-        if((success||(choiceAnswer&&this.mission))&&this.lesson)this.lesson.completed++;
-        if(choiceAnswer&&!success&&this.stage.bossMode)this.pool.push(this.word);
+        // 只有答对才计入本轮完成数：答错留在本题重答，否则一轮题量会把错题算成已完成。
+        if(success&&this.lesson)this.lesson.completed++;
+        // 答错不再把题目塞回池尾：现在答错就停在本题重答，
+        // 再塞一份等于同一道题被加载两次（总监挑战的「错题复现」也由重答承担）。
       }
       if (success) { this.peak=Math.max(this.peak,this.state.combo); this.cooldown=this.chanting?850:this.stage.bossMode?DIRECTOR_RULES.feedbackMs:this.stage.studyMode?1600:420; this.cooldownKind=this.chanting?'ultimate':'word'; }
       else if (!this.chanting) this.wrong=true;
@@ -607,6 +616,36 @@ export class Session {
   _cooldownSnapshot(){
     if(this.lastAnswer&&typeof this.lastAnswer==='object')this.lastAnswer={...this.lastAnswer,reward:null};
     return this.snapshot();
+  }
+  /**
+   * 反馈冷却结束时是否允许换下一题。
+   *
+   * 选择题（choice / numkey / drag）答错后必须停留在本题重答：
+   * 原来一律 this.index++，实测表现为「答错直接跳下一题」，
+   * 而且本轮学习里还要再塞一份 choice_retry 副本，等于一题错两遍之后又跳过。
+   * 只有答对、或非选择题（拼写/回忆）的错答才按原逻辑前进。
+   */
+  _advanceAllowed(){
+    const q=this.choiceQuestion;
+    if(!this.choiceMode||!q?.answered)return true;
+    return !!q.correct;
+  }
+  /**
+   * 答错后重开当前题：清空已选答案 / 输入 / 排列，保留题号与 token。
+   *
+   * token 不变是刻意的——同一道题重考，旧答案必须被抹掉而不是换一道新题。
+   * revision 会 +1，客户端据此把题目面板重建一次（且只重建一次）。
+   */
+  _reopenQuestion(){
+    const q=this.choiceQuestion;
+    this.hinted=false;this.wrong=false;this.heard=false;
+    if(!q)return;
+    if(q.inputMode==='drag')q.placement=Array.isArray(q.items)&&q.mode==='drag_sort'?[]:new Array((q.slots??[]).length).fill(null);
+    q.answered=false;q.selected=null;
+    delete q.correct;
+    if(q.inputMode==='numkey')q.entered='';
+    q.revision=this.choiceRevision++;
+    q.wordId=this.word?.id;
   }
   snapshot() {
     const derived=this.profileSnapshot(), s=this.state;

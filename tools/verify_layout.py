@@ -190,6 +190,7 @@ def check_packs() -> None:
     for script in ("validate-pack.mjs", "gen-calc.mjs", "gen-chinese.mjs", "gen-catalog.mjs",
                    "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs",
                    "numkey.test.mjs", "drag.test.mjs", "units.test.mjs",
+                   "wrong-retry.test.mjs", "question-switch.test.mjs",
                    "version-stamp.test.mjs", "v1-acceptance.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
@@ -238,6 +239,8 @@ def check_node_suite() -> None:
         ("tools/numkey.test.mjs", "数字键盘题"),
         ("tools/drag.test.mjs", "拖拽题"),
         ("tools/units.test.mjs", "战区推进"),
+        ("tools/wrong-retry.test.mjs", "答错重答"),
+        ("tools/question-switch.test.mjs", "切题一致性"),
         ("tools/v1-acceptance.test.mjs", "v1 验收"),
     ):
         code, out = run([node, script], cwd=REPO)
