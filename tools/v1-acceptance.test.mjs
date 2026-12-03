@@ -97,7 +97,7 @@ try {
     for (const id of ['zk', 'gk', 'cet4', 'cet6', 'ky']) {
       assert.ok(!cat.some(b => b.id === id), `英语词书 ${id} 仍存在`);
     }
-    assert.strictEqual(cat.length, 2, `目录应只有 2 个中文题包，实际 ${cat.length}`);
+    assert.ok(cat.length >= 2, `至少 2 个中文题包，实际 ${cat.length}`);
   });
 
   t('AC1 战区进度随答题增长', () => {

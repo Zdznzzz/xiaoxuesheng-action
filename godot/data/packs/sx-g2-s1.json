@@ -1,0 +1,6021 @@
+{
+ "id": "sx-g2-s1",
+ "name": "数学·二年级上册",
+ "subject": "math",
+ "grade": 2,
+ "semester": 1,
+ "batchDefault": 10,
+ "units": [
+  {
+   "id": "u1",
+   "name": "100以内加减",
+   "codename": "代号：进退进位",
+   "count": 60
+  },
+  {
+   "id": "u2",
+   "name": "表内乘法",
+   "codename": "代号：口诀矩阵",
+   "count": 60
+  },
+  {
+   "id": "u3",
+   "name": "长度单位",
+   "codename": "代号：尺度校准",
+   "count": 40
+  },
+  {
+   "id": "u4",
+   "name": "角",
+   "codename": "代号：转角工事",
+   "count": 36
+  },
+  {
+   "id": "u5",
+   "name": "观察物体",
+   "codename": "代号：多面侦查",
+   "count": 30
+  },
+  {
+   "id": "u6",
+   "name": "认识时间",
+   "codename": "代号：时刻同步",
+   "count": 34
+  }
+ ],
+ "questions": [
+  {
+   "id": "sx-g2-s1-0001",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "86 + 8 = ?",
+   "answer": "94",
+   "explain": "86 + 8：个位 6 再加 4 凑成 10，8 拿出 4 后还剩 4，所以是 94。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0002",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "45 − 8 = ?",
+   "answer": "37",
+   "explain": "45 − 8：个位 5 不够减 8，向十位借 1 当 10，15 − 8 = 7，所以是 37。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0003",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "57 + 34 = ?",
+   "answer": "91",
+   "explain": "57 + 34：个位 7 再加 3 凑成 10，34 拿出 3 后还剩 31，所以是 91。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0004",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "91 − 7 = ?",
+   "answer": "84",
+   "explain": "91 − 7：个位 1 不够减 7，向十位借 1 当 10，11 − 7 = 4，所以是 84。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0005",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "43 − 6 = ?",
+   "answer": "37",
+   "explain": "43 − 6：个位 3 不够减 6，向十位借 1 当 10，13 − 6 = 7，所以是 37。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0006",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "62 − 19 = ?",
+   "answer": "43",
+   "explain": "62 − 19：个位 2 不够减 9，向十位借 1 当 10，12 − 9 = 3，所以是 43。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0007",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "88 − 29 = ?",
+   "answer": "59",
+   "explain": "88 − 29：个位 8 不够减 9，向十位借 1 当 10，18 − 9 = 9，所以是 59。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0008",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "76 − 17 = ?",
+   "answer": "59",
+   "explain": "76 − 17：个位 6 不够减 7，向十位借 1 当 10，16 − 7 = 9，所以是 59。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0009",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "77 + 17 = ?",
+   "answer": "94",
+   "explain": "77 + 17：个位 7 再加 3 凑成 10，17 拿出 3 后还剩 14，所以是 94。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0010",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "35 + 56 = ?",
+   "answer": "91",
+   "explain": "35 + 56：个位 5 再加 5 凑成 10，56 拿出 5 后还剩 51，所以是 91。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0011",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "74 − 5 = ?",
+   "answer": "69",
+   "explain": "74 − 5：个位 4 不够减 5，向十位借 1 当 10，14 − 5 = 9，所以是 69。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0012",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "41 − 5 = ?",
+   "answer": "36",
+   "explain": "41 − 5：个位 1 不够减 5，向十位借 1 当 10，11 − 5 = 6，所以是 36。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0013",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "33 − 25 = ?",
+   "answer": "8",
+   "explain": "33 − 25：个位 3 不够减 5，向十位借 1 当 10，13 − 5 = 8，所以是 8。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0014",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "34 + 49 = ?",
+   "answer": "83",
+   "explain": "34 + 49：个位 4 再加 6 凑成 10，49 拿出 6 后还剩 43，所以是 83。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0015",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "15 + 79 = ?",
+   "answer": "94",
+   "explain": "15 + 79：个位 5 再加 5 凑成 10，79 拿出 5 后还剩 74，所以是 94。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0016",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "26 + 9 = ?",
+   "answer": "35",
+   "explain": "26 + 9：个位 6 再加 4 凑成 10，9 拿出 4 后还剩 5，所以是 35。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0017",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "24 − 18 = ?",
+   "answer": "6",
+   "explain": "24 − 18：个位 4 不够减 8，向十位借 1 当 10，14 − 8 = 6，所以是 6。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0018",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "29 + 69 = ?",
+   "answer": "98",
+   "explain": "29 + 69：个位 9 再加 1 凑成 10，69 拿出 1 后还剩 68，所以是 98。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0019",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "69 + 2 = ?",
+   "answer": "71",
+   "explain": "69 + 2：个位 9 再加 1 凑成 10，2 拿出 1 后还剩 1，所以是 71。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0020",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "63 + 17 = ?",
+   "answer": "80",
+   "explain": "63 + 17：个位 3 再加 7 凑成 10，17 拿出 7 后还剩 10，所以是 80。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0021",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "63 + 19 = ?",
+   "answer": "82",
+   "explain": "63 + 19：个位 3 再加 7 凑成 10，19 拿出 7 后还剩 12，所以是 82。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0022",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "27 − 18 = ?",
+   "answer": "9",
+   "explain": "27 − 18：个位 7 不够减 8，向十位借 1 当 10，17 − 8 = 9，所以是 9。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0023",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "84 − 36 = ?",
+   "answer": "48",
+   "explain": "84 − 36：个位 4 不够减 6，向十位借 1 当 10，14 − 6 = 8，所以是 48。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0024",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "49 + 32 = ?",
+   "answer": "81",
+   "explain": "49 + 32：个位 9 再加 1 凑成 10，32 拿出 1 后还剩 31，所以是 81。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0025",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "61 − 43 = ?",
+   "answer": "18",
+   "explain": "61 − 43：个位 1 不够减 3，向十位借 1 当 10，11 − 3 = 8，所以是 18。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0026",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "85 + 5 = ?",
+   "answer": "90",
+   "explain": "85 + 5：个位 5 再加 5 凑成 10，5 拿出 5 后还剩 0，所以是 90。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0027",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "90 − 18 = ?",
+   "answer": "72",
+   "explain": "90 − 18：个位 0 不够减 8，向十位借 1 当 10，10 − 8 = 2，所以是 72。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0028",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "89 + 6 = ?",
+   "answer": "95",
+   "explain": "89 + 6：个位 9 再加 1 凑成 10，6 拿出 1 后还剩 5，所以是 95。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0029",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "19 + 14 = ?",
+   "answer": "33",
+   "explain": "19 + 14：个位 9 再加 1 凑成 10，14 拿出 1 后还剩 13，所以是 33。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0030",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "39 + 23 = ?",
+   "answer": "62",
+   "explain": "39 + 23：个位 9 再加 1 凑成 10，23 拿出 1 后还剩 22，所以是 62。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0031",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "83 + 9 = ?",
+   "answer": "92",
+   "explain": "83 + 9：个位 3 再加 7 凑成 10，9 拿出 7 后还剩 2，所以是 92。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0032",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "25 − 7 = ?",
+   "answer": "18",
+   "explain": "25 − 7：个位 5 不够减 7，向十位借 1 当 10，15 − 7 = 8，所以是 18。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0033",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "71 − 27 = ?",
+   "answer": "44",
+   "explain": "71 − 27：个位 1 不够减 7，向十位借 1 当 10，11 − 7 = 4，所以是 44。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0034",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "19 + 8 = ?",
+   "answer": "27",
+   "explain": "19 + 8：个位 9 再加 1 凑成 10，8 拿出 1 后还剩 7，所以是 27。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0035",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "13 + 78 = ?",
+   "answer": "91",
+   "explain": "13 + 78：个位 3 再加 7 凑成 10，78 拿出 7 后还剩 71，所以是 91。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0036",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "25 + 48 = ?",
+   "answer": "73",
+   "explain": "25 + 48：个位 5 再加 5 凑成 10，48 拿出 5 后还剩 43，所以是 73。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0037",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "25 + 29 = ?",
+   "answer": "54",
+   "explain": "25 + 29：个位 5 再加 5 凑成 10，29 拿出 5 后还剩 24，所以是 54。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0038",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "65 + 8 = ?",
+   "answer": "73",
+   "explain": "65 + 8：个位 5 再加 5 凑成 10，8 拿出 5 后还剩 3，所以是 73。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0039",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "36 + 14 = ?",
+   "answer": "50",
+   "explain": "36 + 14：个位 6 再加 4 凑成 10，14 拿出 4 后还剩 10，所以是 50。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0040",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "50 − 29 = ?",
+   "answer": "21",
+   "explain": "50 − 29：个位 0 不够减 9，向十位借 1 当 10，10 − 9 = 1，所以是 21。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0041",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "16 + 26 = ?",
+   "answer": "42",
+   "explain": "16 + 26：个位 6 再加 4 凑成 10，26 拿出 4 后还剩 22，所以是 42。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0042",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "37 − 8 = ?",
+   "answer": "29",
+   "explain": "37 − 8：个位 7 不够减 8，向十位借 1 当 10，17 − 8 = 9，所以是 29。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0043",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "67 + 6 = ?",
+   "answer": "73",
+   "explain": "67 + 6：个位 7 再加 3 凑成 10，6 拿出 3 后还剩 3，所以是 73。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0044",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "71 − 65 = ?",
+   "answer": "6",
+   "explain": "71 − 65：个位 1 不够减 5，向十位借 1 当 10，11 − 5 = 6，所以是 6。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0045",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "78 + 2 = ?",
+   "answer": "80",
+   "explain": "78 + 2：个位 8 再加 2 凑成 10，2 拿出 2 后还剩 0，所以是 80。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0046",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "32 + 58 = ?",
+   "answer": "90",
+   "explain": "32 + 58：个位 2 再加 8 凑成 10，58 拿出 8 后还剩 50，所以是 90。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0047",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "60 − 26 = ?",
+   "answer": "34",
+   "explain": "60 − 26：个位 0 不够减 6，向十位借 1 当 10，10 − 6 = 4，所以是 34。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0048",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "78 + 3 = ?",
+   "answer": "81",
+   "explain": "78 + 3：个位 8 再加 2 凑成 10，3 拿出 2 后还剩 1，所以是 81。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0049",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "52 + 19 = ?",
+   "answer": "71",
+   "explain": "52 + 19：个位 2 再加 8 凑成 10，19 拿出 8 后还剩 11，所以是 71。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0050",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "77 + 9 = ?",
+   "answer": "86",
+   "explain": "77 + 9：个位 7 再加 3 凑成 10，9 拿出 3 后还剩 6，所以是 86。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0051",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "73 + 8 = ?",
+   "answer": "81",
+   "explain": "73 + 8：个位 3 再加 7 凑成 10，8 拿出 7 后还剩 1，所以是 81。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0052",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "46 + 29 = ?",
+   "answer": "75",
+   "explain": "46 + 29：个位 6 再加 4 凑成 10，29 拿出 4 后还剩 25，所以是 75。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0053",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "96 − 57 = ?",
+   "answer": "39",
+   "explain": "96 − 57：个位 6 不够减 7，向十位借 1 当 10，16 − 7 = 9，所以是 39。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0054",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "31 − 9 = ?",
+   "answer": "22",
+   "explain": "31 − 9：个位 1 不够减 9，向十位借 1 当 10，11 − 9 = 2，所以是 22。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0055",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "77 + 13 = ?",
+   "answer": "90",
+   "explain": "77 + 13：个位 7 再加 3 凑成 10，13 拿出 3 后还剩 10，所以是 90。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0056",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "82 − 19 = ?",
+   "answer": "63",
+   "explain": "82 − 19：个位 2 不够减 9，向十位借 1 当 10，12 − 9 = 3，所以是 63。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0057",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "44 + 38 = ?",
+   "answer": "82",
+   "explain": "44 + 38：个位 4 再加 6 凑成 10，38 拿出 6 后还剩 32，所以是 82。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0058",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "sub_100_borrow",
+   "stem": "33 − 14 = ?",
+   "answer": "19",
+   "explain": "33 − 14：个位 3 不够减 4，向十位借 1 当 10，13 − 4 = 9，所以是 19。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0059",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "63 + 18 = ?",
+   "answer": "81",
+   "explain": "63 + 18：个位 3 再加 7 凑成 10，18 拿出 7 后还剩 11，所以是 81。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0060",
+   "pack": "sx-g2-s1",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "add_100_carry",
+   "stem": "13 + 38 = ?",
+   "answer": "51",
+   "explain": "13 + 38：个位 3 再加 7 凑成 10，38 拿出 7 后还剩 31，所以是 51。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0061",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "2 × 6 = ?",
+   "answer": "12",
+   "explain": "口诀：二六十二，所以 2 × 6 = 12。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0062",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 8 等于多少？",
+   "options": [
+    "40",
+    "39",
+    "45",
+    "35"
+   ],
+   "answer": 0,
+   "explain": "口诀：五八四十，所以等于 40。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0063",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 3 = ?",
+   "answer": "27",
+   "explain": "口诀：九三二十七，所以 9 × 3 = 27。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0064",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "3 × 4 等于多少？",
+   "options": [
+    "12",
+    "9",
+    "15",
+    "16"
+   ],
+   "answer": 0,
+   "explain": "口诀：三四十二，所以等于 12。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0065",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 2 = ?",
+   "answer": "16",
+   "explain": "口诀：八二十六，所以 8 × 2 = 16。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0066",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "3 × 9 等于多少？",
+   "options": [
+    "27",
+    "28",
+    "24",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "口诀：三九二十七，所以等于 27。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0067",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "4 × 6 = ?",
+   "answer": "24",
+   "explain": "口诀：四六二十四，所以 4 × 6 = 24。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0068",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "8 × 6 等于多少？",
+   "options": [
+    "56",
+    "49",
+    "48",
+    "47"
+   ],
+   "answer": 2,
+   "explain": "口诀：八六四十八，所以等于 48。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0069",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "2 × 8 = ?",
+   "answer": "16",
+   "explain": "口诀：二八十六，所以 2 × 8 = 16。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0070",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "2 × 9 等于多少？",
+   "options": [
+    "18",
+    "11",
+    "17",
+    "27"
+   ],
+   "answer": 0,
+   "explain": "口诀：二九十八，所以等于 18。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0071",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "4 × 9 = ?",
+   "answer": "36",
+   "explain": "口诀：四九三十六，所以 4 × 9 = 36。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0072",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 8 等于多少？",
+   "options": [
+    "13",
+    "40",
+    "41",
+    "45"
+   ],
+   "answer": 1,
+   "explain": "口诀：五八四十，所以等于 40。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0073",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "7 × 7 = ?",
+   "answer": "49",
+   "explain": "口诀：七七四十九，所以 7 × 7 = 49。",
+   "difficulty": 3,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0074",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "7 × 6 等于多少？",
+   "options": [
+    "42",
+    "35",
+    "48",
+    "43"
+   ],
+   "answer": 0,
+   "explain": "口诀：七六四十二，所以等于 42。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0075",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 9 = ?",
+   "answer": "72",
+   "explain": "口诀：八九七十二，所以 8 × 9 = 72。",
+   "difficulty": 3,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0076",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 4 等于多少？",
+   "options": [
+    "20",
+    "24",
+    "19",
+    "25"
+   ],
+   "answer": 0,
+   "explain": "口诀：五四二十，所以等于 20。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0077",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "4 × 9 = ?",
+   "answer": "36",
+   "explain": "口诀：四九三十六，所以 4 × 9 = 36。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0078",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "2 × 2 等于多少？",
+   "options": [
+    "6",
+    "4",
+    "3",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "口诀：二二四，所以等于 4。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0079",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "3 × 3 = ?",
+   "answer": "9",
+   "explain": "口诀：三三九，所以 3 × 3 = 9。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0080",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "3 × 3 等于多少？",
+   "options": [
+    "8",
+    "12",
+    "6",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "口诀：三三九，所以等于 9。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0081",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 6 = ?",
+   "answer": "48",
+   "explain": "口诀：八六四十八，所以 8 × 6 = 48。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0082",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "6 × 9 等于多少？",
+   "options": [
+    "63",
+    "15",
+    "55",
+    "54"
+   ],
+   "answer": 3,
+   "explain": "口诀：六九五十四，所以等于 54。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0083",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 4 = ?",
+   "answer": "36",
+   "explain": "口诀：九四三十六，所以 9 × 4 = 36。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0084",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "2 × 6 等于多少？",
+   "options": [
+    "14",
+    "12",
+    "10",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "口诀：二六十二，所以等于 12。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0085",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "3 × 5 = ?",
+   "answer": "15",
+   "explain": "口诀：三五十五，所以 3 × 5 = 15。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0086",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "3 × 2 等于多少？",
+   "options": [
+    "7",
+    "6",
+    "9",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "口诀：三二六，所以等于 6。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0087",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 3 = ?",
+   "answer": "27",
+   "explain": "口诀：九三二十七，所以 9 × 3 = 27。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0088",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "9 × 6 等于多少？",
+   "options": [
+    "54",
+    "53",
+    "63",
+    "55"
+   ],
+   "answer": 0,
+   "explain": "口诀：九六五十四，所以等于 54。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0089",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 4 = ?",
+   "answer": "36",
+   "explain": "口诀：九四三十六，所以 9 × 4 = 36。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0090",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "2 × 7 等于多少？",
+   "options": [
+    "21",
+    "13",
+    "14",
+    "15"
+   ],
+   "answer": 2,
+   "explain": "口诀：二七十四，所以等于 14。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0091",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "7 × 8 = ?",
+   "answer": "56",
+   "explain": "口诀：七八五十六，所以 7 × 8 = 56。",
+   "difficulty": 3,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0092",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "4 × 8 等于多少？",
+   "options": [
+    "12",
+    "32",
+    "36",
+    "40"
+   ],
+   "answer": 1,
+   "explain": "口诀：四八三十二，所以等于 32。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0093",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "4 × 5 = ?",
+   "answer": "20",
+   "explain": "口诀：四五二十，所以 4 × 5 = 20。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0094",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 4 等于多少？",
+   "options": [
+    "24",
+    "25",
+    "20",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "口诀：五四二十，所以等于 20。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0095",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "4 × 4 = ?",
+   "answer": "16",
+   "explain": "口诀：四四十六，所以 4 × 4 = 16。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0096",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "3 × 8 等于多少？",
+   "options": [
+    "24",
+    "27",
+    "25",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "口诀：三八二十四，所以等于 24。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0097",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "6 × 8 = ?",
+   "answer": "48",
+   "explain": "口诀：六八四十八，所以 6 × 8 = 48。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0098",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "2 × 5 等于多少？",
+   "options": [
+    "9",
+    "10",
+    "11",
+    "15"
+   ],
+   "answer": 1,
+   "explain": "口诀：二五十，所以等于 10。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0099",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "5 × 8 = ?",
+   "answer": "40",
+   "explain": "口诀：五八四十，所以 5 × 8 = 40。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0100",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "4 × 2 等于多少？",
+   "options": [
+    "4",
+    "10",
+    "7",
+    "8"
+   ],
+   "answer": 3,
+   "explain": "口诀：四二八，所以等于 8。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0101",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 5 = ?",
+   "answer": "40",
+   "explain": "口诀：八五四十，所以 8 × 5 = 40。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0102",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 7 等于多少？",
+   "options": [
+    "30",
+    "36",
+    "35",
+    "42"
+   ],
+   "answer": 2,
+   "explain": "口诀：五七三十五，所以等于 35。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0103",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 7 = ?",
+   "answer": "63",
+   "explain": "口诀：九七六十三，所以 9 × 7 = 63。",
+   "difficulty": 3,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0104",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "3 × 4 等于多少？",
+   "options": [
+    "12",
+    "13",
+    "7",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "口诀：三四十二，所以等于 12。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0105",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "3 × 7 = ?",
+   "answer": "21",
+   "explain": "口诀：三七二十一，所以 3 × 7 = 21。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0106",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 4 等于多少？",
+   "options": [
+    "20",
+    "25",
+    "9",
+    "21"
+   ],
+   "answer": 0,
+   "explain": "口诀：五四二十，所以等于 20。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0107",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 2 = ?",
+   "answer": "16",
+   "explain": "口诀：八二十六，所以 8 × 2 = 16。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0108",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "4 × 8 等于多少？",
+   "options": [
+    "33",
+    "32",
+    "12",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "口诀：四八三十二，所以等于 32。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0109",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "7 × 4 = ?",
+   "answer": "28",
+   "explain": "口诀：七四二十八，所以 7 × 4 = 28。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0110",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "7 × 6 等于多少？",
+   "options": [
+    "48",
+    "43",
+    "42",
+    "49"
+   ],
+   "answer": 2,
+   "explain": "口诀：七六四十二，所以等于 42。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0111",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "7 × 2 = ?",
+   "answer": "14",
+   "explain": "口诀：七二十四，所以 7 × 2 = 14。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0112",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "8 × 3 等于多少？",
+   "options": [
+    "24",
+    "27",
+    "32",
+    "11"
+   ],
+   "answer": 0,
+   "explain": "口诀：八三二十四，所以等于 24。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0113",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 5 = ?",
+   "answer": "45",
+   "explain": "口诀：九五四十五，所以 9 × 5 = 45。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0114",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "6 × 7 等于多少？",
+   "options": [
+    "48",
+    "42",
+    "13",
+    "36"
+   ],
+   "answer": 1,
+   "explain": "口诀：六七四十二，所以等于 42。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0115",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 5 = ?",
+   "answer": "40",
+   "explain": "口诀：八五四十，所以 8 × 5 = 40。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0116",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "5 × 7 等于多少？",
+   "options": [
+    "12",
+    "40",
+    "42",
+    "35"
+   ],
+   "answer": 3,
+   "explain": "口诀：五七三十五，所以等于 35。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0117",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "8 × 5 = ?",
+   "answer": "40",
+   "explain": "口诀：八五四十，所以 8 × 5 = 40。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0118",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "9 × 8 等于多少？",
+   "options": [
+    "17",
+    "73",
+    "72",
+    "81"
+   ],
+   "answer": 2,
+   "explain": "口诀：九八七十二，所以等于 72。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0119",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "multiplication_table",
+   "stem": "9 × 3 = ?",
+   "answer": "27",
+   "explain": "口诀：九三二十七，所以 9 × 3 = 27。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0120",
+   "pack": "sx-g2-s1",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "multiplication_table",
+   "stem": "7 × 5 等于多少？",
+   "options": [
+    "40",
+    "35",
+    "42",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "口诀：七五三十五，所以等于 35。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "表内乘法",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0121",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "橡皮大约是（　）厘米？",
+   "options": [
+    "10 厘米",
+    "4 厘米",
+    "3 厘米",
+    "100 厘米"
+   ],
+   "answer": 2,
+   "explain": "橡皮大约是 3 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0122",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "课桌高大约是（　）厘米？",
+   "options": [
+    "70 厘米",
+    "80 厘米",
+    "10 厘米",
+    "100 厘米"
+   ],
+   "answer": 0,
+   "explain": "课桌高大约是 70 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0123",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "3 米 = ? 厘米",
+   "answer": "300",
+   "explain": "1 米 = 100 厘米，所以 3 米 = 3 × 100 = 300 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0124",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "7 厘米",
+    "10 厘米",
+    "9 厘米",
+    "8 厘米"
+   ],
+   "answer": 0,
+   "explain": "一支粉笔长大约是 7 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0125",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "操场跑道长大约是（　）米？",
+   "options": [
+    "200 米",
+    "400 米",
+    "1 米",
+    "100 米"
+   ],
+   "answer": 0,
+   "explain": "操场跑道长大约是 200 米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0126",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "2 米 = ? 厘米",
+   "answer": "200",
+   "explain": "1 米 = 100 厘米，所以 2 米 = 2 × 100 = 200 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0127",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "100 厘米",
+    "7 厘米",
+    "9 厘米",
+    "8 厘米"
+   ],
+   "answer": 1,
+   "explain": "一支粉笔长大约是 7 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0128",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "橡皮大约是（　）厘米？",
+   "options": [
+    "3 厘米",
+    "10 厘米",
+    "4 厘米",
+    "5 厘米"
+   ],
+   "answer": 3,
+   "explain": "橡皮大约是 5 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0129",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "1 米 = ? 厘米",
+   "answer": "100",
+   "explain": "1 米 = 100 厘米，所以 1 米 = 1 × 100 = 100 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0130",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "12 厘米",
+    "10 厘米",
+    "20 厘米",
+    "100 厘米"
+   ],
+   "answer": 0,
+   "explain": "铅笔大约是 12 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0131",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "20 厘米",
+    "10 厘米",
+    "12 厘米",
+    "18 厘米"
+   ],
+   "answer": 0,
+   "explain": "铅笔大约是 20 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0132",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "3 米 = ? 厘米",
+   "answer": "300",
+   "explain": "1 米 = 100 厘米，所以 3 米 = 3 × 100 = 300 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0133",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "橡皮大约是（　）厘米？",
+   "options": [
+    "4 厘米",
+    "3 厘米",
+    "100 厘米",
+    "1 厘米"
+   ],
+   "answer": 0,
+   "explain": "橡皮大约是 4 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0134",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "1 厘米",
+    "100 厘米",
+    "8 厘米",
+    "9 厘米"
+   ],
+   "answer": 2,
+   "explain": "一支粉笔长大约是 8 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0135",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "5 米 = ? 厘米",
+   "answer": "500",
+   "explain": "1 米 = 100 厘米，所以 5 米 = 5 × 100 = 500 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0136",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "课桌高大约是（　）厘米？",
+   "options": [
+    "100 厘米",
+    "75 厘米",
+    "80 厘米",
+    "10 厘米"
+   ],
+   "answer": 2,
+   "explain": "课桌高大约是 80 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0137",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "课桌高大约是（　）厘米？",
+   "options": [
+    "70 厘米",
+    "1 厘米",
+    "75 厘米",
+    "100 厘米"
+   ],
+   "answer": 2,
+   "explain": "课桌高大约是 75 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0138",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "2 米 = ? 厘米",
+   "answer": "200",
+   "explain": "1 米 = 100 厘米，所以 2 米 = 2 × 100 = 200 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0139",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "10 厘米",
+    "20 厘米",
+    "12 厘米",
+    "18 厘米"
+   ],
+   "answer": 1,
+   "explain": "铅笔大约是 20 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0140",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "10 厘米",
+    "1 厘米",
+    "7 厘米",
+    "9 厘米"
+   ],
+   "answer": 3,
+   "explain": "一支粉笔长大约是 9 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0141",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "4 米 = ? 厘米",
+   "answer": "400",
+   "explain": "1 米 = 100 厘米，所以 4 米 = 4 × 100 = 400 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0142",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "9 厘米",
+    "10 厘米",
+    "7 厘米",
+    "8 厘米"
+   ],
+   "answer": 0,
+   "explain": "一支粉笔长大约是 9 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0143",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "12 厘米",
+    "10 厘米",
+    "100 厘米",
+    "15 厘米"
+   ],
+   "answer": 0,
+   "explain": "铅笔大约是 12 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0144",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "4 米 = ? 厘米",
+   "answer": "400",
+   "explain": "1 米 = 100 厘米，所以 4 米 = 4 × 100 = 400 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0145",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "操场跑道长大约是（　）米？",
+   "options": [
+    "200 米",
+    "400 米",
+    "10 米",
+    "100 米"
+   ],
+   "answer": 0,
+   "explain": "操场跑道长大约是 200 米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0146",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "教室的门高大约是（　）米？",
+   "options": [
+    "1 米",
+    "2 米",
+    "10 米",
+    "100 米"
+   ],
+   "answer": 1,
+   "explain": "教室的门高大约是 2 米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0147",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "2 米 = ? 厘米",
+   "answer": "200",
+   "explain": "1 米 = 100 厘米，所以 2 米 = 2 × 100 = 200 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0148",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "7 厘米",
+    "9 厘米",
+    "8 厘米",
+    "10 厘米"
+   ],
+   "answer": 2,
+   "explain": "一支粉笔长大约是 8 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0149",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "教室的门高大约是（　）米？",
+   "options": [
+    "100 米",
+    "10 米",
+    "1 米",
+    "2 米"
+   ],
+   "answer": 3,
+   "explain": "教室的门高大约是 2 米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0150",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "1 米 = ? 厘米",
+   "answer": "100",
+   "explain": "1 米 = 100 厘米，所以 1 米 = 1 × 100 = 100 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0151",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "100 厘米",
+    "20 厘米",
+    "12 厘米",
+    "18 厘米"
+   ],
+   "answer": 1,
+   "explain": "铅笔大约是 20 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0152",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "15 厘米",
+    "20 厘米",
+    "100 厘米",
+    "12 厘米"
+   ],
+   "answer": 0,
+   "explain": "铅笔大约是 15 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0153",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "3 米 = ? 厘米",
+   "answer": "300",
+   "explain": "1 米 = 100 厘米，所以 3 米 = 3 × 100 = 300 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0154",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "橡皮大约是（　）厘米？",
+   "options": [
+    "3 厘米",
+    "4 厘米",
+    "5 厘米",
+    "10 厘米"
+   ],
+   "answer": 0,
+   "explain": "橡皮大约是 3 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0155",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "铅笔大约是（　）厘米？",
+   "options": [
+    "12 厘米",
+    "18 厘米",
+    "1 厘米",
+    "20 厘米"
+   ],
+   "answer": 3,
+   "explain": "铅笔大约是 20 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0156",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "4 米 = ? 厘米",
+   "answer": "400",
+   "explain": "1 米 = 100 厘米，所以 4 米 = 4 × 100 = 400 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0157",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "橡皮大约是（　）厘米？",
+   "options": [
+    "100 厘米",
+    "5 厘米",
+    "4 厘米",
+    "3 厘米"
+   ],
+   "answer": 2,
+   "explain": "橡皮大约是 4 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0158",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "操场跑道长大约是（　）米？",
+   "options": [
+    "1 米",
+    "400 米",
+    "200 米",
+    "10 米"
+   ],
+   "answer": 1,
+   "explain": "操场跑道长大约是 400 米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0159",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "calc",
+   "point": "unit_convert_cm_m",
+   "stem": "2 米 = ? 厘米",
+   "answer": "200",
+   "explain": "1 米 = 100 厘米，所以 2 米 = 2 × 100 = 200 厘米。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0160",
+   "pack": "sx-g2-s1",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "length_unit",
+   "stem": "一支粉笔长大约是（　）厘米？",
+   "options": [
+    "8 厘米",
+    "7 厘米",
+    "10 厘米",
+    "100 厘米"
+   ],
+   "answer": 1,
+   "explain": "一支粉笔长大约是 7 厘米。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "长度单位",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0161",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角小，它是什么角？",
+   "options": [
+    "锐角",
+    "钝角",
+    "直角"
+   ],
+   "answer": 0,
+   "explain": "比直角小，所以是锐角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0162",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "1"
+   ],
+   "answer": 2,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0163",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "4",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0164",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角大，它是什么角？",
+   "options": [
+    "直角",
+    "锐角",
+    "钝角"
+   ],
+   "answer": 2,
+   "explain": "比直角大，所以是钝角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0165",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一个三角形最多有几个直角？",
+   "options": [
+    "1",
+    "3",
+    "2",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "一个三角形最多有 1 个直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0166",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "3",
+    "4",
+    "1",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0167",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角大，它是什么角？",
+   "options": [
+    "锐角",
+    "直角",
+    "钝角"
+   ],
+   "answer": 2,
+   "explain": "比直角大，所以是钝角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0168",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0169",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0170",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角正好是 90 度，它是什么角？",
+   "options": [
+    "直角",
+    "钝角",
+    "锐角"
+   ],
+   "answer": 0,
+   "explain": "正好是 90 度，所以是直角。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0171",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0172",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一个三角形最多有几个直角？",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "一个三角形最多有 1 个直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0173",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角大，它是什么角？",
+   "options": [
+    "钝角",
+    "锐角",
+    "直角"
+   ],
+   "answer": 0,
+   "explain": "比直角大，所以是钝角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0174",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一块三角尺上有几个直角？",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "一块三角尺上有 1 个直角，另外两个是锐角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0175",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0176",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角正好是 90 度，它是什么角？",
+   "options": [
+    "锐角",
+    "钝角",
+    "直角"
+   ],
+   "answer": 2,
+   "explain": "正好是 90 度，所以是直角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0177",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0178",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0179",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角大，它是什么角？",
+   "options": [
+    "钝角",
+    "锐角",
+    "直角"
+   ],
+   "answer": 0,
+   "explain": "比直角大，所以是钝角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0180",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一个三角形最多有几个直角？",
+   "options": [
+    "1",
+    "0",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "一个三角形最多有 1 个直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0181",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "2",
+    "4",
+    "1",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0182",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角小，它是什么角？",
+   "options": [
+    "直角",
+    "钝角",
+    "锐角"
+   ],
+   "answer": 2,
+   "explain": "比直角小，所以是锐角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0183",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一块三角尺上有几个直角？",
+   "options": [
+    "1",
+    "0",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "一块三角尺上有 1 个直角，另外两个是锐角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0184",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一个三角形最多有几个直角？",
+   "options": [
+    "3",
+    "0",
+    "2",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "一个三角形最多有 1 个直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0185",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角正好是 90 度，它是什么角？",
+   "options": [
+    "钝角",
+    "锐角",
+    "直角"
+   ],
+   "answer": 2,
+   "explain": "正好是 90 度，所以是直角。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0186",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一块三角尺上有几个直角？",
+   "options": [
+    "3",
+    "1",
+    "0",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "一块三角尺上有 1 个直角，另外两个是锐角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0187",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "2",
+    "1",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0188",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角小，它是什么角？",
+   "options": [
+    "钝角",
+    "锐角",
+    "直角"
+   ],
+   "answer": 1,
+   "explain": "比直角小，所以是锐角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0189",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "4",
+    "2",
+    "1",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0190",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "4",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0191",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角小，它是什么角？",
+   "options": [
+    "钝角",
+    "直角",
+    "锐角"
+   ],
+   "answer": 2,
+   "explain": "比直角小，所以是锐角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0192",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "一块三角尺上有几个直角？",
+   "options": [
+    "2",
+    "3",
+    "0",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "一块三角尺上有 1 个直角，另外两个是锐角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0193",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "长方形有几个直角？",
+   "options": [
+    "1",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "长方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0194",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_kind",
+   "stem": "一个角比直角小，它是什么角？",
+   "options": [
+    "钝角",
+    "直角",
+    "锐角"
+   ],
+   "answer": 2,
+   "explain": "比直角小，所以是锐角。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0195",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "1",
+    "4",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0196",
+   "pack": "sx-g2-s1",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "angle_count",
+   "stem": "正方形有几个直角？",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "正方形有 4 个角，每个都是直角。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "角",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0197",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个正方体，看到的是什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "长方形",
+    "正方形"
+   ],
+   "answer": 3,
+   "explain": "正方体从正面看是正方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0198",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个球，看到的是什么形状？",
+   "options": [
+    "正方形",
+    "三角形",
+    "圆形",
+    "长方形"
+   ],
+   "answer": 2,
+   "explain": "球从任何方向看都是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0199",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "三角形",
+    "圆形",
+    "长方形",
+    "正方形"
+   ],
+   "answer": 1,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0200",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "长方形",
+    "圆形",
+    "正方形",
+    "三角形"
+   ],
+   "answer": 1,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0201",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "正方形",
+    "圆形",
+    "长方形",
+    "三角形"
+   ],
+   "answer": 2,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0202",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "长方形",
+    "正方形"
+   ],
+   "answer": 2,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0203",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个正方体，看到的是什么形状？",
+   "options": [
+    "长方形",
+    "圆形",
+    "三角形",
+    "正方形"
+   ],
+   "answer": 3,
+   "explain": "正方体从正面看是正方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0204",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个球，看到的是什么形状？",
+   "options": [
+    "三角形",
+    "正方形",
+    "圆形",
+    "长方形"
+   ],
+   "answer": 2,
+   "explain": "球从任何方向看都是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0205",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "长方形",
+    "正方形"
+   ],
+   "answer": 0,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0206",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个长方体，可能看到什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "梯形",
+    "长方形"
+   ],
+   "answer": 3,
+   "explain": "长方体从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0207",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个正方体，看到的是什么形状？",
+   "options": [
+    "正方形",
+    "圆形",
+    "三角形",
+    "长方形"
+   ],
+   "answer": 0,
+   "explain": "正方体从正面看是正方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0208",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "圆形",
+    "长方形",
+    "正方形",
+    "三角形"
+   ],
+   "answer": 1,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0209",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "圆形",
+    "长方形",
+    "正方形",
+    "三角形"
+   ],
+   "answer": 1,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0210",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "圆形",
+    "长方形",
+    "三角形",
+    "正方形"
+   ],
+   "answer": 1,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0211",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "正方形",
+    "长方形",
+    "三角形",
+    "圆形"
+   ],
+   "answer": 1,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0212",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个正方体，看到的是什么形状？",
+   "options": [
+    "圆形",
+    "长方形",
+    "正方形",
+    "三角形"
+   ],
+   "answer": 2,
+   "explain": "正方体从正面看是正方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0213",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "长方形",
+    "圆形",
+    "正方形",
+    "三角形"
+   ],
+   "answer": 1,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0214",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个长方体，可能看到什么形状？",
+   "options": [
+    "梯形",
+    "长方形",
+    "圆形",
+    "三角形"
+   ],
+   "answer": 1,
+   "explain": "长方体从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0215",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个正方体，看到的是什么形状？",
+   "options": [
+    "长方形",
+    "三角形",
+    "正方形",
+    "圆形"
+   ],
+   "answer": 2,
+   "explain": "正方体从正面看是正方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0216",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "圆形",
+    "正方形",
+    "三角形",
+    "长方形"
+   ],
+   "answer": 0,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0217",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个长方体，可能看到什么形状？",
+   "options": [
+    "圆形",
+    "梯形",
+    "长方形",
+    "三角形"
+   ],
+   "answer": 2,
+   "explain": "长方体从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0218",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个长方体，可能看到什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "梯形",
+    "长方形"
+   ],
+   "answer": 3,
+   "explain": "长方体从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0219",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "长方形",
+    "正方形"
+   ],
+   "answer": 0,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0220",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个球，看到的是什么形状？",
+   "options": [
+    "三角形",
+    "正方形",
+    "长方形",
+    "圆形"
+   ],
+   "answer": 3,
+   "explain": "球从任何方向看都是圆形。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0221",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "圆形",
+    "长方形",
+    "正方形",
+    "三角形"
+   ],
+   "answer": 1,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0222",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个长方体，可能看到什么形状？",
+   "options": [
+    "三角形",
+    "长方形",
+    "梯形",
+    "圆形"
+   ],
+   "answer": 1,
+   "explain": "长方体从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0223",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "两个同样的正方体拼在一起，从正面看可能是什么形状？",
+   "options": [
+    "圆形",
+    "三角形",
+    "长方形",
+    "正方形"
+   ],
+   "answer": 2,
+   "explain": "两个同样的正方体并排拼起来，从正面看是长方形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0224",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个球，看到的是什么形状？",
+   "options": [
+    "正方形",
+    "三角形",
+    "长方形",
+    "圆形"
+   ],
+   "answer": 3,
+   "explain": "球从任何方向看都是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0225",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从上面看一个圆柱，看到的是什么形状？",
+   "options": [
+    "长方形",
+    "正方形",
+    "圆形",
+    "三角形"
+   ],
+   "answer": 2,
+   "explain": "圆柱从上面看是圆形。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0226",
+   "pack": "sx-g2-s1",
+   "unit": "u5",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "observe_shape",
+   "stem": "从正面看一个球，看到的是什么形状？",
+   "options": [
+    "正方形",
+    "三角形",
+    "圆形",
+    "长方形"
+   ],
+   "answer": 2,
+   "explain": "球从任何方向看都是圆形。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "观察物体",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0227",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 8 和 9 之间，分针指向 6，是几时几分？",
+   "options": [
+    "11:30",
+    "1:00",
+    "2:00",
+    "8:30"
+   ],
+   "answer": 3,
+   "explain": "分针指向 6 是 30 分，时针在 8 和 9 之间，所以是 8 时 30 分（8:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0228",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 3，是几时？",
+   "options": [
+    "1:00",
+    "4:00",
+    "3:00",
+    "8:30"
+   ],
+   "answer": 2,
+   "explain": "分针指向 12 是整时，时针指向 3，所以是 3 时（3:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0229",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 1，是几时？",
+   "options": [
+    "9:30",
+    "9:00",
+    "7:30",
+    "1:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 1，所以是 1 时（1:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0230",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 2 和 3 之间，分针指向 6，是几时几分？",
+   "options": [
+    "2:30",
+    "11:00",
+    "1:30",
+    "8:00"
+   ],
+   "answer": 0,
+   "explain": "分针指向 6 是 30 分，时针在 2 和 3 之间，所以是 2 时 30 分（2:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0231",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 6，是几时？",
+   "options": [
+    "6:00",
+    "12:30",
+    "6:30",
+    "12:00"
+   ],
+   "answer": 0,
+   "explain": "分针指向 12 是整时，时针指向 6，所以是 6 时（6:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0232",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 8，是几时？",
+   "options": [
+    "12:00",
+    "9:00",
+    "9:30",
+    "8:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 8，所以是 8 时（8:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0233",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 11 和 12 之间，分针指向 6，是几时几分？",
+   "options": [
+    "9:00",
+    "3:30",
+    "1:00",
+    "11:30"
+   ],
+   "answer": 3,
+   "explain": "分针指向 6 是 30 分，时针在 11 和 12 之间，所以是 11 时 30 分（11:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0234",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 10，是几时？",
+   "options": [
+    "12:30",
+    "8:00",
+    "7:30",
+    "10:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 10，所以是 10 时（10:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0235",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 1，是几时？",
+   "options": [
+    "4:30",
+    "5:00",
+    "4:00",
+    "1:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 1，所以是 1 时（1:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0236",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 9 和 10 之间，分针指向 6，是几时几分？",
+   "options": [
+    "7:00",
+    "4:00",
+    "9:30",
+    "8:30"
+   ],
+   "answer": 2,
+   "explain": "分针指向 6 是 30 分，时针在 9 和 10 之间，所以是 9 时 30 分（9:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0237",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 7，是几时？",
+   "options": [
+    "3:00",
+    "7:00",
+    "12:30",
+    "3:30"
+   ],
+   "answer": 1,
+   "explain": "分针指向 12 是整时，时针指向 7，所以是 7 时（7:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0238",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 3，是几时？",
+   "options": [
+    "8:30",
+    "3:00",
+    "8:00",
+    "11:00"
+   ],
+   "answer": 1,
+   "explain": "分针指向 12 是整时，时针指向 3，所以是 3 时（3:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0239",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 3 和 4 之间，分针指向 6，是几时几分？",
+   "options": [
+    "4:00",
+    "3:30",
+    "9:00",
+    "10:30"
+   ],
+   "answer": 1,
+   "explain": "分针指向 6 是 30 分，时针在 3 和 4 之间，所以是 3 时 30 分（3:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0240",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 2，是几时？",
+   "options": [
+    "2:00",
+    "9:00",
+    "7:30",
+    "8:00"
+   ],
+   "answer": 0,
+   "explain": "分针指向 12 是整时，时针指向 2，所以是 2 时（2:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0241",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 10，是几时？",
+   "options": [
+    "12:00",
+    "5:30",
+    "9:00",
+    "10:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 10，所以是 10 时（10:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0242",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 12 和 1 之间，分针指向 6，是几时几分？",
+   "options": [
+    "1:00",
+    "5:00",
+    "12:30",
+    "2:30"
+   ],
+   "answer": 2,
+   "explain": "分针指向 6 是 30 分，时针在 12 和 1 之间，所以是 12 时 30 分（12:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0243",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 5，是几时？",
+   "options": [
+    "11:00",
+    "5:00",
+    "12:00",
+    "4:00"
+   ],
+   "answer": 1,
+   "explain": "分针指向 12 是整时，时针指向 5，所以是 5 时（5:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0244",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 6，是几时？",
+   "options": [
+    "11:00",
+    "10:30",
+    "5:30",
+    "6:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 6，所以是 6 时（6:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0245",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 3 和 4 之间，分针指向 6，是几时几分？",
+   "options": [
+    "12:30",
+    "1:00",
+    "1:30",
+    "3:30"
+   ],
+   "answer": 3,
+   "explain": "分针指向 6 是 30 分，时针在 3 和 4 之间，所以是 3 时 30 分（3:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0246",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 1，是几时？",
+   "options": [
+    "2:30",
+    "1:00",
+    "3:00",
+    "4:30"
+   ],
+   "answer": 1,
+   "explain": "分针指向 12 是整时，时针指向 1，所以是 1 时（1:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0247",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 6，是几时？",
+   "options": [
+    "5:30",
+    "3:30",
+    "1:00",
+    "6:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 6，所以是 6 时（6:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0248",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 8 和 9 之间，分针指向 6，是几时几分？",
+   "options": [
+    "9:00",
+    "2:00",
+    "8:30",
+    "8:00"
+   ],
+   "answer": 2,
+   "explain": "分针指向 6 是 30 分，时针在 8 和 9 之间，所以是 8 时 30 分（8:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0249",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 4，是几时？",
+   "options": [
+    "6:00",
+    "2:00",
+    "4:00",
+    "6:30"
+   ],
+   "answer": 2,
+   "explain": "分针指向 12 是整时，时针指向 4，所以是 4 时（4:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0250",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 11，是几时？",
+   "options": [
+    "3:00",
+    "11:00",
+    "1:30",
+    "1:00"
+   ],
+   "answer": 1,
+   "explain": "分针指向 12 是整时，时针指向 11，所以是 11 时（11:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0251",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 3 和 4 之间，分针指向 6，是几时几分？",
+   "options": [
+    "6:30",
+    "6:00",
+    "8:00",
+    "3:30"
+   ],
+   "answer": 3,
+   "explain": "分针指向 6 是 30 分，时针在 3 和 4 之间，所以是 3 时 30 分（3:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0252",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 3，是几时？",
+   "options": [
+    "7:00",
+    "3:00",
+    "9:00",
+    "7:30"
+   ],
+   "answer": 1,
+   "explain": "分针指向 12 是整时，时针指向 3，所以是 3 时（3:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0253",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 9，是几时？",
+   "options": [
+    "3:00",
+    "2:30",
+    "7:30",
+    "9:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 9，所以是 9 时（9:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0254",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 5 和 6 之间，分针指向 6，是几时几分？",
+   "options": [
+    "5:30",
+    "4:30",
+    "9:30",
+    "1:00"
+   ],
+   "answer": 0,
+   "explain": "分针指向 6 是 30 分，时针在 5 和 6 之间，所以是 5 时 30 分（5:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0255",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 9，是几时？",
+   "options": [
+    "6:00",
+    "1:30",
+    "8:00",
+    "9:00"
+   ],
+   "answer": 3,
+   "explain": "分针指向 12 是整时，时针指向 9，所以是 9 时（9:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0256",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 10，是几时？",
+   "options": [
+    "10:00",
+    "5:00",
+    "2:30",
+    "4:00"
+   ],
+   "answer": 0,
+   "explain": "分针指向 12 是整时，时针指向 10，所以是 10 时（10:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0257",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 3 和 4 之间，分针指向 6，是几时几分？",
+   "options": [
+    "3:30",
+    "12:00",
+    "9:00",
+    "4:00"
+   ],
+   "answer": 0,
+   "explain": "分针指向 6 是 30 分，时针在 3 和 4 之间，所以是 3 时 30 分（3:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0258",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 8，是几时？",
+   "options": [
+    "8:00",
+    "7:30",
+    "7:00",
+    "2:30"
+   ],
+   "answer": 0,
+   "explain": "分针指向 12 是整时，时针指向 8，所以是 8 时（8:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0259",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_hour_g2",
+   "stem": "分针指向 12，时针指向 10，是几时？",
+   "options": [
+    "5:30",
+    "11:00",
+    "10:00",
+    "11:30"
+   ],
+   "answer": 2,
+   "explain": "分针指向 12 是整时，时针指向 10，所以是 10 时（10:00）。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "sx-g2-s1-0260",
+   "pack": "sx-g2-s1",
+   "unit": "u6",
+   "subject": "math",
+   "grade": 2,
+   "type": "choice",
+   "point": "clock_half_g2",
+   "stem": "时针在 7 和 8 之间，分针指向 6，是几时几分？",
+   "options": [
+    "9:00",
+    "12:30",
+    "8:30",
+    "7:30"
+   ],
+   "answer": 3,
+   "explain": "分针指向 6 是 30 分，时针在 7 和 8 之间，所以是 7 时 30 分（7:30）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "认识时间",
+    "二年级上册"
+   ]
+  }
+ ]
+}

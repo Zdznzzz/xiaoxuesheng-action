@@ -36,7 +36,9 @@ t('能列出两个题包', () => {
 t('catalog.json 可读且为数组', () => {
   const cat = loadCatalog();
   assert.ok(Array.isArray(cat));
-  assert.strictEqual(cat.length, 2);
+  assert.ok(cat.length >= 2, `至少 2 个题包，实际 ${cat.length}`);
+  // 目录条目必须与磁盘上的题包一一对应
+  assert.strictEqual(cat.length, listPackIds().length);
 });
 
 t('加载语文题包成功', () => {
@@ -109,13 +111,15 @@ t('toBookEntry 形状符合引擎 BOOKS 元素', () => {
   assert.ok(Array.isArray(b.units) && b.units.length === 5);
 });
 
-t('loadAllPacks 返回两本书与两个词池', () => {
+t('loadAllPacks 返回全部题包与词池', () => {
   const {books, pools, errors} = loadAllPacks();
   assert.deepStrictEqual(errors, []);
-  assert.strictEqual(books.length, 2);
-  assert.strictEqual(pools.size, 2);
+  assert.strictEqual(books.length, listPackIds().length);
+  assert.strictEqual(pools.size, books.length);
   assert.strictEqual(pools.get('yw-g1-s1').length, 260);
   assert.strictEqual(pools.get('sx-g1-s1').length, 192);
+  assert.strictEqual(pools.get('sx-g2-s1').length, 260);
+  assert.strictEqual(pools.get('sx-g2-s2').length, 250);
 });
 
 t('题包 id 与英语词书不冲突', () => {

@@ -42,9 +42,10 @@ t('题包词条 id 不落入英语词条命名空间', () => {
   const {pools} = loadAllPacks();
   for (const [packId, rows] of pools) {
     for (const w of rows) {
-      // 英语词条 id 形如 the / abandon / cet4-xxxx，题包为 yw-g1-0001 / sx-g1-0001
+      // 题包 id 形如 yw-g1-0001（一册一学期）或 sx-g2-s1-0001（同学年多册，
+      // 必须带学期位才能全局唯一）
       assert.ok(
-        /^(yw|sx)-g\d-\d{4}$/.test(w.id),
+        /^(yw|sx)-g\d(-s\d)?-\d{4}$/.test(w.id),
         `题包 ${packId} 的词条 id「${w.id}」不符合题包命名`,
       );
     }
