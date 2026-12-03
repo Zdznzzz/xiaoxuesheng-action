@@ -395,9 +395,10 @@ func _on_update(value: Dictionary, action: String) -> void:
 	if action=="recruit_draw":recruit_center.receive(self,value)
 	if action in ["daily_start","study_start"]:mobile_ui.start_pending=false
 	if OS.has_feature("web") and action in ["state","daily_start","study_start","submit","choose"]:_web_frame_ready.call_deferred(action)
-	# 数字键盘的输入是纯客户端状态，服务端快照里没有（也不会回传）。
-	# 每次 tick（0.1s）都会用 data=value 整体覆盖，必须先存后恢，
-	# 否则刚按下的数字立刻被清空。
+	# 数字键盘的输入、拖拽题的排列，都是纯客户端状态：
+	# 服务端 createDrag/createNumKey 只保存初始值（entered=''、placement=[]），
+	# 每次 tick（0.1s）用 data=value 整体覆盖后本地进度就会丢，
+	# 表现为「点了没反应」或「刚排好又清空」。必须先存后恢。
 	var keep_entered=""
 	var keep_token=""
 	if data.get("choice") is Dictionary:
@@ -439,11 +440,14 @@ func _on_update(value: Dictionary, action: String) -> void:
 	if battle_audio and successful and not was_chanting: battle_audio.enqueue_word(completed_word)
 	elif battle_audio and action=="submit" and data.get("choice") is Dictionary and data.choice.answered and not was_chanting:battle_audio.enqueue_word(completed_word)
 	super._on_update(value,action)
-	# 快照覆盖后恢复本地输入（同一题才恢复，换题则丢弃）
-	if keep_entered!="" and data.get("choice") is Dictionary:
+	# 快照覆盖后恢复本地交互状态（同一题才恢复，换题则丢弃）
+	if data.get("choice") is Dictionary:
 		var new_choice:Dictionary=data.choice
 		if str(new_choice.get("token",""))==keep_token and not bool(new_choice.get("answered",false)):
-			new_choice["entered"]=keep_entered
+			if keep_entered!="":
+				new_choice["entered"]=keep_entered
+			# 拖拽题不再做本地恢复：排列进度已由 drag_sync 写回服务端，
+			# 服务端快照就是权威值；恢复旧帧反而会覆盖新进度。
 			data["choice"]=new_choice
 	if action not in ["tick","state"]:error_text=""
 	if previous_level>0 and int(data.get("progression",{}).get("level",1))>previous_level:

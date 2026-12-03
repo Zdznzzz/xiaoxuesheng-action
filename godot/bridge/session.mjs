@@ -342,6 +342,17 @@ export class Session {
         choiceAnswer=selected;action='submit';p={text:selected.correct?this.expected:'__incorrect_choice__'};
       }
     }else if(action==='submit'&&this.choiceMode&&!this.chanting)throw Error('当前为选择题，请点选答案。');
+    // 拖拽题的排列进度同步：placement 只有客户端在改，
+    // 若不写回服务端的问题对象，每次 tick 的快照都会把它覆盖成初始空数组，
+    // 表现为「排好的顺序过一会儿就清空、提交被判错」。
+    if(action==='drag_sync'){
+      const q=this.choice();
+      if(q&&q.inputMode==='drag'&&String(q.token)===String(p.token)&&Array.isArray(p.placement)){
+        q.placement=[...p.placement];
+        if(p.sel&&typeof p.sel==='object')q.sel={...p.sel};
+      }
+      return this.snapshot();
+    }
     if (action === 'start') this.start(p.id);
     if (action === 'leaderboard_worship') {
       if(!this.leaderboardWorshipEnabled)throw Error('请在已登录的 B 站 Toy 内领取膜拜奖励。');

@@ -72,6 +72,23 @@ static func place(h, token: String) -> void:
 		q["placement"] = arr2
 	h.data["choice"] = q
 
+## drag_sort：把已放入顺序区的第 index 项向左/右移动一格。
+## 点选式交互无法靠"再点一次"表达顺序，必须显式提供调序，
+## 否则 items 乱序的题（实测 40/52 道）无解。
+static func move(h, index: int, delta: int) -> void:
+	if not active(h) or locked(h):
+		return
+	var q: Dictionary = h.data.choice
+	var arr := placement(h).duplicate()
+	var to := index + delta
+	if index < 0 or index >= arr.size() or to < 0 or to >= arr.size():
+		return
+	var tmp = arr[to]
+	arr[to] = arr[index]
+	arr[index] = tmp
+	q["placement"] = arr
+	h.data["choice"] = q
+
 ## 从槽位取出
 static func remove_at(h, index: int) -> void:
 	if not active(h) or locked(h):
@@ -139,7 +156,7 @@ static func build(h) -> void:
 			var filled: bool = i < arr.size() and arr[i] != null
 			var caption: String = str(arr[i]) if filled else str(slots[i])
 			var rect := Rect2(648 + i * 196, 452, 188, 48)
-			var b: Button = h.button(caption, rect, func(): remove_at(h, i), filled, is_locked)
+			var b: Button = h.button(caption, rect, func(): _act(h, func(): remove_at(h, i)), filled, is_locked)
 			b.name = "DragSlot_%d" % i
 			b.add_theme_font_size_override("font_size", 20)
 		# 候选区（下半）：按槽位分组
@@ -152,27 +169,37 @@ static func build(h) -> void:
 			for v in values:
 				var token := str(slot_name) + ":" + str(v)
 				var chosen := str(s.get("token", "")) == token
-				var vb: Button = h.button(str(v), Rect2(x, y, 88, 36), func(): select(h, str(slot_name), str(v)), chosen, is_locked)
+				var vb: Button = h.button(str(v), Rect2(x, y, 88, 36), func(): _act(h, func(): select(h, str(slot_name), str(v))), chosen, is_locked)
 				vb.name = "DragOpt_%s_%s" % [slot_name, v]
 				vb.add_theme_font_size_override("font_size", 16)
 				x += 96
 			y += 44
 	else:
-		# 顺序区
+		# 顺序区：每一项 = 一个序号块 + 左移 / 右移按钮
+		# 之前只有「点击移除」，没有任何调序手段，
+		# 而 40/52 道题的 items 本身是乱序的，导致这类题根本无法作答。
 		var arr2 := placement(h)
 		var items: Array = q.get("items", [])
 		for i in arr2.size():
 			var idx := int(arr2[i])
 			var label: String = str(items[idx]) if idx < items.size() else "?"
-			var rb: Button = h.button(label, Rect2(648 + i * 100, 452, 92, 48), func(): remove_at(h, i), false, is_locked)
+			var base_x := 648 + i * 100
+			var rb: Button = h.button(label, Rect2(base_x, 448, 96, 44), func(): _act(h, func(): remove_at(h, i)), false, is_locked)
 			rb.name = "DragSeq_%d" % i
 			rb.add_theme_font_size_override("font_size", 18)
+			# 调序：左移 / 右移（首尾各隐藏一个）
+			var lb: Button = h.button("←", Rect2(base_x, 490, 46, 26), func(): _act(h, func(): move(h, i, -1)), false, is_locked or i == 0)
+			lb.name = "DragLeft_%d" % i
+			lb.add_theme_font_size_override("font_size", 14)
+			var rbc: Button = h.button("→", Rect2(base_x + 50, 490, 46, 26), func(): _act(h, func(): move(h, i, 1)), false, is_locked or i >= arr2.size() - 1)
+			rbc.name = "DragRight_%d" % i
+			rbc.add_theme_font_size_override("font_size", 14)
 		# 候选区
 		var x2 := 648
-		var y2 := 512
+		var y2 := 528
 		for idx2 in remaining(h):
 			var lbl: String = str(items[int(idx2)]) if int(idx2) < items.size() else "?"
-			var cb: Button = h.button(lbl, Rect2(x2, y2, 92, 38), func(): place(h, str(idx2)), false, is_locked)
+			var cb: Button = h.button(lbl, Rect2(x2, y2, 92, 38), func(): _act(h, func(): place(h, str(idx2))), false, is_locked)
 			cb.name = "DragPick_%d" % int(idx2)
 			cb.add_theme_font_size_override("font_size", 18)
 			x2 += 100
@@ -181,16 +208,39 @@ static func build(h) -> void:
 				y2 += 44
 
 	# 提交按钮
+	# 提交可用性：两种题型都要判断。
+	# 修复前只处理了 drag_build，drag_sort 的 ready 永远为 false，
+	# 导致排序题的「提交」按钮一直是禁用态（实测截图里就是灰的）。
 	var ready := false
+	var arr3 := placement(h)
 	if is_build(h):
-		var arr3 := placement(h)
 		ready = arr3.size() > 0
 		for v in arr3:
 			if v == null:
 				ready = false
+	else:
+		# drag_sort：所有素材都放完才允许提交
+		var items_all: Array = q.get("items", [])
+		ready = items_all.size() > 0 and arr3.size() >= items_all.size()
 	var sb: Button = h.button("提交", Rect2(1084, 560, 148, 42), func(): submit(h), true, is_locked or not ready)
 	sb.name = "DragSubmit"
 	sb.add_theme_font_size_override("font_size", 18)
+
+## 统一入口：先改数据，再延后重建界面。
+## 必须延后（call_deferred）：build() 会 queue_free 掉包括当前按钮在内的控件，
+## 在 pressed 派发中销毁自身会让后续点击失效（与 numkey 同一个坑）。
+static func _act(h, fn: Callable) -> void:
+	fn.call()
+	# 把改动写回服务端：placement 是纯客户端状态，不同步的话
+	# 下次 tick 快照会用初始空数组覆盖它（实测「排好又清空」）。
+	var q: Dictionary = h.data.get("choice", {}) if h.data.get("choice") is Dictionary else {}
+	if not q.is_empty():
+		var payload := {"token": str(q.get("token", "")), "placement": placement(h)}
+		var sel_now := sel(h)
+		if not sel_now.is_empty():
+			payload["sel"] = sel_now
+		h.bridge.request("drag_sync", payload)
+	h.call_deferred("rebuild")
 
 static func _refresh(h) -> void:
 	build(h)

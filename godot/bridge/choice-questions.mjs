@@ -51,15 +51,38 @@ export function createDrag(word,token){
 }
 
 /** 判题：placement 是玩家排好的结果 */
+/**
+ * 判题。placement 有两种形态，必须都支持：
+ *   - drag_sort + UI   ：存 items 下标（0,1,2…），要映射回文字再比
+ *   - drag_build / 直接调用：存的就是文字
+ *
+ * 修复前的缺陷：两种都按下标比，drag_sort 永远判错
+ * （实测 placement=[0,1,2,3] vs answer=["横","横","撇","捺"]）。
+ */
 export function judgeDrag(word,placement){
   const answer=word.answer;
   if(!Array.isArray(answer)||!Array.isArray(placement))return false;
   if(placement.length!==answer.length)return false;
+
+  const type=word.type??word.questionType;
+  const items=Array.isArray(word.items)?word.items:null;
+
   for(let i=0;i<answer.length;i++){
+    const got=placement[i];
     // 空槽位视为未答
-    if(placement[i]===null||placement[i]===undefined)return false;
-    // 逐位比较：drag_sort 允许重复项，不能靠 indexOf
-    if(String(placement[i])!==String(answer[i]))return false;
+    if(got===null||got===undefined)return false;
+
+    // 判断这一位给的是「下标」还是「文字」：
+    // drag_sort 且给了 items 时，优先按数字下标解析（UI 的形态）；
+    // 若给的不是合法下标（例如直接传了文字），退回文字比较。
+    if(type==='drag_sort'&&items){
+      const asNum=Number(got);
+      const isIndex=Number.isInteger(asNum)&&asNum>=0&&asNum<items.length;
+      const value=isIndex?String(items[asNum]):String(got);
+      if(value!==String(answer[i]))return false;
+    }else{
+      if(String(got)!==String(answer[i]))return false;
+    }
   }
   return true;
 }
