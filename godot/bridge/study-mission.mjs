@@ -51,7 +51,7 @@ export class StudyMission {
     const weak=rows.filter(w=>w.seen&&!(this.choice?w.recognized:w.recalled));
     return {mode,answerMode:this.answerMode,recognized:rows.filter(w=>w.recognized).length,
       phase:this.choice?(mode==='choice_retry'?'错题再练':'四选一辨认'):mode==='learn'?'建立印象':mode==='retest'?'薄弱词复测':mode==='reinforce'?'穿插回忆':'独立回忆',
-      objective:this.choice?'点选一个答案，答后听读音、看解析；辨认与独立拼写分开记录。':mode==='learn'?'读音、词义一起记；本轮稍后会遮住英文。':mode==='retest'||mode==='reinforce'?'根据中文写英文；仍不熟悉的词留在后续复习中。':'根据中文写英文；提示或改对后会再安排一次复测。',
+      objective:this.choice?'点选一个答案，答后看解析；辨认与独立作答分开记录。':mode==='learn'?'先看清题干与解析；本轮稍后会让你独立作答。':mode==='retest'||mode==='reinforce'?'独立作答；仍不熟悉的题留在后续复习中。':'根据中文写英文；提示或改对后会再安排一次复测。',
       selectedTotal:rows.length,totalSteps:this.items.length,completedSteps:this.completed,
       copied:rows.filter(w=>w.copied).length,recalled:rows.filter(w=>w.recalled).length,
       copyOnly:rows.filter(w=>w.copied&&!w.recalled).length,needsReview:weak.length,unseen:rows.filter(w=>!w.seen).length,

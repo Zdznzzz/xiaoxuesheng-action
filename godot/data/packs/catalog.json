@@ -41,6 +41,94 @@
   ]
  },
  {
+  "id": "yw-g2-s1",
+  "name": "语文·二年级上册",
+  "subject": "chinese",
+  "grade": 2,
+  "semester": 1,
+  "count": 260,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "识字",
+    "count": 52,
+    "codename": "代号：字库侦查"
+   },
+   {
+    "id": "u2",
+    "name": "近反义词",
+    "count": 52,
+    "codename": "代号：词义对位"
+   },
+   {
+    "id": "u3",
+    "name": "量词",
+    "count": 52,
+    "codename": "代号：计量匹配"
+   },
+   {
+    "id": "u4",
+    "name": "把字句和被字句",
+    "count": 52,
+    "codename": "代号：句式转换"
+   },
+   {
+    "id": "u5",
+    "name": "古诗",
+    "count": 52,
+    "codename": "代号：诗行锁定"
+   }
+  ]
+ },
+ {
+  "id": "yw-g2-s2",
+  "name": "语文·二年级下册",
+  "subject": "chinese",
+  "grade": 2,
+  "semester": 2,
+  "count": 264,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "识字",
+    "count": 44,
+    "codename": "代号：字库纵深"
+   },
+   {
+    "id": "u2",
+    "name": "多音字",
+    "count": 44,
+    "codename": "代号：异读识别"
+   },
+   {
+    "id": "u3",
+    "name": "成语启蒙",
+    "count": 44,
+    "codename": "代号：成语解码"
+   },
+   {
+    "id": "u4",
+    "name": "句子仿写",
+    "count": 44,
+    "codename": "代号：句式复刻"
+   },
+   {
+    "id": "u5",
+    "name": "看图写话",
+    "count": 44,
+    "codename": "代号：图意研判"
+   },
+   {
+    "id": "u6",
+    "name": "古诗",
+    "count": 44,
+    "codename": "代号：诗文校验"
+   }
+  ]
+ },
+ {
   "id": "sx-g1-s1",
   "name": "数学·一年级上册",
   "subject": "math",

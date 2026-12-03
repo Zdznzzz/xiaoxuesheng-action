@@ -370,20 +370,58 @@ func text_in_box_right(value: String, box: Rect2, size_px: int = T.FONT_BODY, co
 	draw_string(face, Vector2(box.position.x+pad_x, baseline), value,
 		HORIZONTAL_ALIGNMENT_RIGHT, box.size.x-pad_x*2, size_px, color)
 
-func wrapped(value: String, rect: Rect2, size_px: int = T.FONT_BODY, color: Color = T.TEXT) -> void:
-	var line = ""
-	# 从 rect 顶边开始排版：首行基线要下移一个 ascent，
-	# 否则第一行会整体画到框外上方（draw_string 的 y 是基线，不是顶边）。
+## 按框宽自动换行并把文字画进框内；行数放不下时自动缩小字号。
+##
+## 修复的缺陷：原实现只有一个固定字号，且当行数超过框高时直接 return 截断。
+## 30px 字号下「统计表：苹果 6 人，香蕉 2 人，橘子 4 人，梨 1 人。一共多少人？」
+## 需要 2 行（96px），而题干框只有 48px —— 第二行被丢掉，
+## 孩子只看到半句话（实测截图 requirements/v1-二年级答题.png）。
+##
+## 现在的策略：从传入字号开始，按「需要的行数 × 行高 <= 框高」自动降字号，
+## 最低到 min_size；仍放不下才截断（并保证不越出框底）。
+func wrapped(value: String, rect: Rect2, size_px: int = T.FONT_BODY, color: Color = T.TEXT,
+		min_size: int = 12) -> void:
+	if rect.size.x <= 0 or rect.size.y <= 0:
+		return
+	var best: int = maxi(min_size, size_px)
+	# 逐级缩小字号，直到行数能放进框高
+	while best >= min_size:
+		var lines := _wrap_lines(value, rect.size.x, best)
+		var need := lines.size() * best * 1.6
+		if need <= rect.size.y or best == min_size:
+			_draw_wrapped(lines, rect, best, color)
+			return
+		best -= 1
+	_draw_wrapped(_wrap_lines(value, rect.size.x, min_size), rect, min_size, color)
+
+
+## 按给定宽度把文本切成行（不绘制）
+func _wrap_lines(value: String, width: float, size_px: int) -> Array:
+	var lines: Array = []
+	var line := ""
+	for ch in value:
+		if ch == "\n":
+			lines.append(line)
+			line = ""
+			continue
+		if font.get_string_size(line + ch, HORIZONTAL_ALIGNMENT_LEFT, -1, size_px).x > width:
+			lines.append(line)
+			line = ch
+		else:
+			line += ch
+	lines.append(line)
+	return lines
+
+
+## 把已切好的行画进框内，超出框底就停止（不画到框外）
+func _draw_wrapped(lines: Array, rect: Rect2, size_px: int, color: Color) -> void:
 	var ascent = font.get_ascent(size_px)
 	var y = rect.position.y + ascent
-	for ch in value:
-		if ch == "\n" or font.get_string_size(line + ch, HORIZONTAL_ALIGNMENT_LEFT, -1, size_px).x > rect.size.x:
-			text_at(line, rect.position.x, y, size_px, color)
-			y += size_px * 1.6
-			line = "" if ch == "\n" else ch
-		else: line += ch
-		if y - ascent > rect.end.y: return
-	text_at(line, rect.position.x, y, size_px, color)
+	for line in lines:
+		if y - ascent > rect.end.y:
+			return
+		text_at(str(line), rect.position.x, y, size_px, color)
+		y += size_px * 1.6
 
 func panel(rect: Rect2, color: Color = T.PANEL, edge: Color = T.EDGE) -> void:
 	var p = rect.position

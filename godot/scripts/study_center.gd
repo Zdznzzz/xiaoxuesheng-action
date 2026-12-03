@@ -132,7 +132,7 @@ static func draw(h) -> void:
 		h.text_at("本轮 %d 词 · %s" % [study.preview.size(),"中文默写" if s.recall else "先学后测"],48,433,13,T.GREEN)
 		if study.preview.is_empty():h.text_at("当前范围为空，请切换内容或词性。",48,470,16,T.MUTED)
 		else:word_rows(h,study.preview,s.recall,461,2)
-		h.text_at("到期复习和错词需遮住英文。提示或改对的词会再安排回忆。" if study.recallRequired else "自主练习不改变今日计划的复习优先顺序。",48,515,12,T.MUTED)
+		h.text_at("到期复习和错题需要独立完成。提示或改对的题会再安排回忆。" if study.recallRequired else "自主练习不改变今日计划的复习优先顺序。",48,515,12,T.MUTED)
 	h.text_at("保存的计划将延续到下一轮",48,543,12,T.MUTED)
 	var op=h.operator_for(str(h.profile().get("avatar","mage")))
 	h.text_at("出战 / "+op.name+" · "+op.role,530,568,15,T.TEXT)

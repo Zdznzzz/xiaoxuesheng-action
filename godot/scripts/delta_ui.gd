@@ -489,7 +489,7 @@ func _on_update(value: Dictionary, action: String) -> void:
 			if int(state().get("combo",0))%4!=0:battle_audio.play_effect("success",-3 if data.get("lastAnswer",{}).get("independent",false) else -6)
 	var mission=data.get("learningMission")
 	if action=="tick" and mission is Dictionary and old_mission is Dictionary and mission.mode!=old_mission.mode and state().get("outcome")==null:
-		skill_banner=mission.phase+" / 遮住英文，凭中文拼写"
+		skill_banner=mission.phase+" / 独立作答"
 		skill_banner_time=2.0
 		feedback=mission.objective
 		if battle_audio: battle_audio.play_effect("delta_scan",-12)

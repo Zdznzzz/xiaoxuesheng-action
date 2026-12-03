@@ -120,21 +120,23 @@ static func draw(h) -> void:
 	h.panel(Rect2(632, 420, 616, 184), T.SURFACE)
 
 	var q: Dictionary = h.data.choice
-	h.text_at("算一算，用数字键盘作答", 48, 447, 15, T.GREEN)
+	h.text_at("算一算，用数字键盘作答", 48, 440, 15, T.GREEN)
 
 	var status := "输入答案"
 	if bool(q.answered):
 		status = "回答正确" if bool(q.correct) else "正确答案已标出"
 	h.text_at(status, 648, 428, 13, T.GREEN if not bool(q.answered) or bool(q.correct) else T.RED)
 
-	# 题干
-	h.wrapped(str(q.get("prompt", "")), Rect2(48, 486, 548, 48), 30, T.TEXT)
+	# 题干：框高从 48 增到 84，留出两行空间。
+	# 原来只有 48px（恰好一行 30px 字），长题干第二行会被裁掉；
+	# wrapped() 现在也会按可用高度自动降字号，两者配合保证完整可读。
+	h.wrapped(str(q.get("prompt", "")), Rect2(48, 458, 548, 88), 30, T.TEXT, 16)
 
 	# 输入回显：大号，垂直居中于输入框
 	var shown := entered(h)
 	if shown == "":
 		shown = "—"
-	var box := Rect2(48, 540, 548, 46)
+	var box := Rect2(48, 552, 548, 44)
 	h.draw_rect(box, T.DEEP)
 	# 原先写死基线 544（框顶+4），而 draw_string 的 y 是基线：
 	# 32px 字的 ascent=38，文字实际占 506..554，上沿溢出框外 34px。
