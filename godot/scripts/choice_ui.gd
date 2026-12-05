@@ -3,6 +3,7 @@ const T=preload("res://scripts/design_tokens.gd")
 const NumKeyUI=preload("res://scripts/numkey_ui.gd")
 const DragUI=preload("res://scripts/drag_ui.gd")
 const SkillBar=preload("res://scripts/skill_bar.gd")
+const Rarity=preload("res://scripts/rarity_ui.gd")
 const MODES=["spelling","choose_meaning","choose_word"]
 const NAMES=["拼写","看题干选答案","看答案选题干"]
 static func active(h) -> bool:return h.data.get("choice") is Dictionary and not h.data.get("chanting",false)
@@ -63,6 +64,9 @@ static func draw(h) -> void:
 	h.panel(Rect2(32,420,584,184),T.SURFACE)
 	h.panel(Rect2(632,420,616,184),T.SURFACE)
 	h.text_at("看题干，选择正确答案" if q.mode=="choose_meaning" else "看答案，选择对应题干",48,447,15,T.GREEN)
+	# 品级徽章：贴在标题行右侧。题包每道题都带 rarity（GDD §7.1），
+	# 孩子据此一眼判断「这题值不值」，替代看不懂的百分比难度。
+	Rarity.badge(h,Rarity.current(h),Rect2(268,431,196,20))
 	h.text_at("选择一个答案" if not q.answered else "辨认正确" if q.correct else "正确答案已标绿",648,442,13,T.GREEN if not q.answered or q.correct else T.RED)
 	if q.answered:
 		h.text_at(h.data.lastAnswer.word,48,483,29,T.TEXT,548,true)

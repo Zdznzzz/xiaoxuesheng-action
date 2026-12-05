@@ -14,6 +14,7 @@ extends RefCounted
 
 const T = preload("res://scripts/design_tokens.gd")
 const SkillBar = preload("res://scripts/skill_bar.gd")
+const Rarity = preload("res://scripts/rarity_ui.gd")
 
 static func active(h) -> bool:
 	if not (h.data.get("choice") is Dictionary):
@@ -258,6 +259,8 @@ static func draw(h) -> void:
 	var q: Dictionary = h.data.choice
 	var hint := "先点素材，再点上方槽位放入" if is_build(h) else "按顺序点选素材"
 	h.text_at(hint, 48, 447, 15, T.GREEN)
+	# 品级徽章：与选择题 / 数字键盘面板同一位置。
+	Rarity.badge(h, Rarity.current(h), Rect2(268, 431, 196, 20))
 
 	var status := "作答中"
 	if bool(q.answered):

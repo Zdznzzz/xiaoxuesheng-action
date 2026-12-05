@@ -98,3 +98,27 @@
 - 4 张环境背景由内置 image_gen 参考原大坝图的视角和画风生成，分别为溪谷、城区、航天基地、指挥中庭；路径 `assets/maps/v23/`。它们是本项目的重绘场景，不是官方地图截图。
 - 模式选择布局参考三角洲实际模式卡片的大小关系、低饱和背景和高亮主入口，未把截图整张贴入界面。参考页面：https://www.sohu.com/a/896339698_121827464 、https://gnn.gamer.com.tw/detail.php?sn=284035 。页面内容仍为本游戏实际支持的学习和远征模式。
 - 新增三首 CC0 战术氛围音乐，第三方作品而非三角洲官方 OST。作品、作者、来源、授权和加工记录见 [assets/music/CREDITS.md](assets/music/CREDITS.md) 和 manifest.json。原有开场音效、原声与语音文件未更换。
+
+## v34 物资图标（官方素材，全量 1655 件）
+
+- **来源**：《三角洲行动》官方游戏素材库，经 https://g.aitags.cn/material 整理。
+  图片直链为 `https://playerhub.df.qq.com/playerhub/60004/object/<物品ID>.png`。
+- **版权**：归游戏官方所有。整理站声明「仅供学习交流，不要打包成素材包单独售卖」。
+  本项目家庭自用、非商用；**商用需另行授权**。与既有的 `assets/official/operator-*.jpg`
+  同一来源标准。
+- **规模**：1,655 件 × 336×336 透明底 PNG（约 291 MB），命名直接用官方物品 ID；
+  索引 `data/loot-index.json`，内容包围盒 `data/loot-bbox.json`。
+- **分级**：按官方 Lv.0–Lv.7 八档，红档（Lv.6+Lv.7）共 179 件。
+- **显示基准**：与角色立绘共用 `LootSystem.fit_content()`——按有效内容包围盒对齐，
+  而非图片外框，解决角色 61.3% / 物资 87.2% 长边填充差异导致的视觉不一致。
+- **逐项来源、等级表、未纳入清单**：[assets/ui/loot/SOURCE.md](assets/ui/loot/SOURCE.md)。
+- **弃用方案**：`game-icons.net` 白剪影（CC BY 3.0，28 枚）与 `32×32` 像素风
+  （`tools/gen-pixel-loot.mjs`）均已弃用，原因分别为「与写实角色风格不匹配、
+  小尺寸发糊」与「颗粒过重、造型语义弱」。产物已删除，脚本保留但不再启用。
+
+## 文档偏差修正
+
+本节此前声称各动作的生成指令保存在 `prompt-used.txt`、处理记录为 `pipeline-meta.json`。
+经全仓核查，**这两个文件实际并不存在**（0 个命中），系迁移过程中丢失或从未提交。
+现存可追溯字段仅有各角色 `scale-profile.json` 中的缩放与对齐参数
+（`cell_size`、`fit_scale`、`align`、`output_origin` 等）。

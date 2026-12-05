@@ -12,6 +12,7 @@ import {createChoice,publicChoice,isChoice,createNumKey,judgeNumKey,createDrag,j
 import {resolveUnit,filterByUnit,listUnits,unitProgress} from './units.mjs';
 import {PACK_UNITS,PACK_WORDS} from './wordbooks.mjs';
 import {DIRECTOR_RULES,directorPool,createDirector,directorCast,advanceDirector,directorIntent,directorSnapshot} from './director-boss.mjs';
+import {createLooter,recordDrops,redCollection,normalizeLoot} from './loot.mjs';
 const root = '../legacy/packages/client/src/academy/';
 const [duel, learning, expedition, data, words, growth, combat, notebook, audio, chars] = await Promise.all([
   'duel-engine', 'learning-core', 'expedition-core', 'expedition-data', 'words', 'growth-core',
@@ -326,6 +327,27 @@ export class Session {
     this.id='director:'+id+':'+randomUUID();
     this.lesson={total:100,completed:0,wave:1,source:'director',recall:!!recall,words:pool.map(w=>w.id)};
   }
+  _settleLoot(count){
+    const items=this._lootIndex();
+    if(!items.length||count<=0)return {dropped:[],reds:[],total:0};
+    try{
+      const looter=this._looter??(this._looter=createLooter(items));
+      const drops=looter.rollMany(count);
+      const {profile,collected}=recordDrops(this.profile,drops,this.study?.now()??new Date());
+      // 与其它奖励一致：先写存档，再返回本局结果。
+      if(profile!==this.profile)this.save(profile,'缴获物资');
+      return {dropped:drops,reds:collected,total:drops.length};
+    }catch{ return {dropped:[],reds:[],total:0}; }
+  }
+  _lootIndex(){
+    if(this.__lootIndex!==undefined)return this.__lootIndex;
+    try{
+      const raw=readFileSync(new URL('../data/loot-index.json',import.meta.url),'utf8');
+      const rows=JSON.parse(raw);
+      this.__lootIndex=Array.isArray(rows)?rows:[];
+    }catch{ this.__lootIndex=[]; }
+    return this.__lootIndex;
+  }
   settle() {
     const s = this.state;
     if (!s?.outcome || this.result) return;
@@ -342,6 +364,10 @@ export class Session {
       // Word rewards are saved immediately; settlement records them without paying twice.
       this.save({...next,xp:before.xp,growth:{...before.growth,settled:next.growth.settled}});
     }else this.save(learning.recordResult(this.profile, record));
+    // 物资掉落：每题 1 件，题数取本局实际作答次数（答对才计入 lesson.completed）。
+    // 掉落规则见 bridge/loot.mjs，概率表见 tools/loot-probability.mjs。
+    const dropCount=Math.max(0,(record.words??[]).filter(w=>w.correct).length);
+    record.loot=this._settleLoot(dropCount);
     // Keep the on-screen review out of the saved record and cloud payload.
     const sourceWords=new Map(this.pool.map(word=>[word.id,word]));
     const review=new Map();

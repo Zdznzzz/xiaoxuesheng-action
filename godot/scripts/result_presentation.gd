@@ -72,6 +72,11 @@ static func draw(h) -> void:
 		var answer=h.data.get("lastAnswer")
 		if answer is Dictionary and answer.get("correct",false):h.text_at("末词  "+str(answer.word),x,495,14,T.GREEN,T.RESULT_TEXT_WIDTH)
 	if h.result_review.words_visible(h):return
+	# 本局缴获：显示实际掉落的物资（等比缩放、同一显示基准，与角色立绘一致）。
+	var loot:Dictionary=h.data.get("result",{}).get("loot",{})
+	var drops:Array=loot.get("dropped",[]) if loot is Dictionary else []
+	if not drops.is_empty():
+		draw_loot_strip(h,drops,Rect2(x,388,404,58))
 	if not h.result_review.has_words(h):h.text_at("语文总监",728,181,16,T.TEXT)
 	h.text_at("胜利回电" if won else "战后提醒",1130,181,13,accent,94)
 	h.draw_rect(T.RESULT_VIDEO,Color.BLACK)
@@ -81,3 +86,24 @@ static func draw(h) -> void:
 		if h.result_meme.video.is_playing():
 			var duration=maxf(0.01,float(h.result_meme.active_clip.get("duration",1)))
 			h.bar(Rect2(728,477,496,2),h.result_meme.video.stream_position,duration,accent)
+
+## 本局缴获横向陈列。
+##
+## 显示基准与角色立绘一致：给定固定大小的格子，图标在格内**等比缩放并居中**，
+## 不拉伸、不裁切。因此 3:4 或 1:1 的官方素材排在同一行时视觉重心一致。
+static func draw_loot_strip(h,drops:Array,rect:Rect2) -> void:
+	const Loot=preload("res://scripts/loot_system.gd")
+	h.text_at("本局缴获 %d 件" % drops.size(),rect.position.x,rect.position.y+12,12,T.MUTED)
+	var shown=mini(drops.size(),6)
+	var cell=48.0
+	var gap=8.0
+	var origin=rect.position+Vector2(0,20)
+	for i in shown:
+		var item:Dictionary=drops[i]
+		var box=Rect2(origin+Vector2(i*(cell+gap),0),Vector2(cell,cell))
+		var tint=Loot.grade_color(int(item.get("grade",0)))
+		h.draw_rect(box,Color(T.DEEP,0.9))
+		h.draw_rect(box,tint,false,1)
+		Loot.icon(h,str(item.get("id","")),box.grow(-3))
+	if drops.size()>shown:
+		h.text_at("+%d" % (drops.size()-shown),origin.x+shown*(cell+gap)+2,origin.y+30,13,T.MUTED)

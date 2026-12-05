@@ -2,6 +2,7 @@ extends RefCounted
 const T=preload("res://scripts/design_tokens.gd")
 const Q=preload("res://scripts/choice_ui.gd")
 const CUSTOM=preload("res://scripts/custom_book_ui.gd")
+const Rarity=preload("res://scripts/rarity_ui.gd")
 var enabled=false
 var canvas=Vector2(360,780)
 var portrait=true
@@ -429,6 +430,8 @@ func draw_battle(h) -> void:
 	if q is Dictionary:
 		var title="看题干选答案" if q.mode=="choose_meaning" else "看答案选题干"
 		h.text_at("答对了" if q.answered and q.correct else "看清正确答案" if q.answered else title,r.question.position.x+12,r.question.position.y+22,15,T.GREEN if not q.answered or q.correct else T.RED)
+		# 品级徽章：贴在题干面板右上角，与桌面端位置语义一致。
+		Rarity.badge(h,Rarity.current(h),Rect2(r.question.end.x-118,r.question.position.y+6,106,18))
 		label(h,(h.data.lastAnswer.word+" · "+str(h.data.lastAnswer.meaning).split(";")[0].split("；")[0]) if q.answered else q.prompt,Rect2(r.question.position+Vector2(12,30),r.question.size-Vector2(24,28)),16 if q.answered else 22 if q.mode=="choose_word" else 30,T.TEXT)
 	else:
 		h.text_at("正在准备选项…",r.question.position.x+12,r.question.position.y+32,16,T.MUTED)

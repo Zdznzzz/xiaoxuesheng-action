@@ -11,6 +11,7 @@ extends RefCounted
 
 const T = preload("res://scripts/design_tokens.gd")
 const SkillBar = preload("res://scripts/skill_bar.gd")
+const Rarity = preload("res://scripts/rarity_ui.gd")
 
 ## 键盘布局：3 列 × 4 行，末行是「清空 / 0 / 退格」
 const KEYS := [
@@ -124,6 +125,8 @@ static func draw(h) -> void:
 
 	var q: Dictionary = h.data.choice
 	h.text_at("算一算，用数字键盘作答", 48, 440, 15, T.GREEN)
+	# 品级徽章：与选择题面板同一位置，保证三种题型视觉一致。
+	Rarity.badge(h, Rarity.current(h), Rect2(268, 424, 196, 20))
 
 	var status := "输入答案"
 	if bool(q.answered):

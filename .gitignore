@@ -51,3 +51,8 @@ _extract/
 _clone/
 _godot/
 _rel.json
+
+# ===== 素材调研与样张（不入库）=====
+_samples/
+_cmp/
+godot/_layout_shots/

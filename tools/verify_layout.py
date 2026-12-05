@@ -191,7 +191,8 @@ def check_packs() -> None:
                    "packs-bridge.test.mjs", "wordbooks.test.mjs", "build.test.mjs",
                    "numkey.test.mjs", "drag.test.mjs", "units.test.mjs",
                    "wrong-retry.test.mjs", "question-switch.test.mjs",
-                   "version-stamp.test.mjs", "v1-acceptance.test.mjs"):
+                   "version-stamp.test.mjs", "v1-acceptance.test.mjs",
+                   "rarity.test.mjs", "loot-drop.test.mjs", "loot-settle.test.mjs"):
         check(f"tools/{script} 存在", (REPO / "tools" / script).is_file())
 
     # 原词书不能被误删（引擎仍依赖）
@@ -241,6 +242,9 @@ def check_node_suite() -> None:
         ("tools/units.test.mjs", "战区推进"),
         ("tools/wrong-retry.test.mjs", "答错重答"),
         ("tools/question-switch.test.mjs", "切题一致性"),
+        ("tools/rarity.test.mjs", "题目品级可视化"),
+        ("tools/loot-drop.test.mjs", "物资掉落"),
+        ("tools/loot-settle.test.mjs", "结算掉落"),
         ("tools/v1-acceptance.test.mjs", "v1 验收"),
     ):
         code, out = run([node, script], cwd=REPO)

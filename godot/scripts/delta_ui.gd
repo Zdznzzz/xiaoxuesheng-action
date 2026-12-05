@@ -24,6 +24,8 @@ var rank_board=preload("res://scripts/rank_board.gd").new()
 var mobile_ui=preload("res://scripts/mobile_ui.gd").new()
 var choice_controls_stamp=[]
 const ProgressionCenter=preload("res://scripts/progression_center.gd")
+const GalleryCenter=preload("res://scripts/gallery_center.gd")
+const LootSystem=preload("res://scripts/loot_system.gd")
 var ledger_page=0
 var level_notice_time=0.0
 var level_notice=""
@@ -890,6 +892,8 @@ func rebuild() -> void:
 				var selected=profile().get("companion","moon")==sp.id
 				button("已编入" if selected else "选择" if sp.unlocked else "%d 战后解锁" % sp.threshold,Rect2(44+i*225,486,199,34),func(): bridge.request("companion",{"id":sp.id}),selected,not sp.unlocked).add_theme_font_size_override("font_size",14)
 				button("进阶 · R%d" % int(sp.bond.rank),Rect2(44+i*225,528,199,30),func(): bridge.request("upgrade",{"kind":"spirit","id":sp.id}),false,not sp.unlocked or sp.bond.rank>=3).add_theme_font_size_override("font_size",14)
+	if page=="gallery":
+		GalleryCenter.build(self)
 	if page=="collection":
 		button("收藏题目" if collection_filter=="saved" else "用本题包%s训练" % {"all":"全部题","review":"错题"}.get(collection_filter,"题目"),Rect2(544,148,260,40),func():
 			if collection_filter=="saved":go("favorites")
@@ -920,8 +924,8 @@ func add_navigation() -> void:
 	mode_button.tooltip_text="切换行动模式"
 	mode_button.add_theme_stylebox_override("normal",T.style(Color.TRANSPARENT,Color.TRANSPARENT,0))
 	mode_button.add_theme_stylebox_override("hover",T.style(Color(0.7,1,0.8,0.08),T.GREEN))
-	var tabs=["行动基地","学习中心","词汇仓库","特战干员","战备配置"]
-	var pages=["home","books","collection","spirits","arsenal"]
+	var tabs=["行动基地","学习中心","词汇仓库","缴获室","特战干员","战备配置"]
+	var pages=["home","books","collection","gallery","spirits","arsenal"]
 	for i in tabs.size():
 		var target=pages[i]
 		var b=button(tabs[i],Rect2(HEADER_NAV_X+i*NAV_WIDTH,8,NAV_WIDTH-6,48),func():
@@ -1168,6 +1172,7 @@ func _draw() -> void:
 		"map": draw_map()
 		"battle": draw_battle()
 		"collection": draw_collection()
+		"gallery": GalleryCenter.draw(self)
 		"spirits": draw_spirits()
 		"recruit": recruit_center.draw(self)
 		"arsenal": draw_arsenal()

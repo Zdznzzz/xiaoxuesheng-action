@@ -4,6 +4,10 @@
 
 - [ECDICT](https://github.com/skywind3000/ECDICT)，MIT：四级、六级、考研词条、中文释义和词频。数据及许可证见 `data/books/`。
 - [ts-fsrs](https://github.com/open-spaced-repetition/ts-fsrs/tree/v5.2.3)，5.2.3，MIT，Copyright (c) 2025 Open Spaced Repetition：直接调用发布包的原始 ESM 实现，使用 FSRS 6 计算下一次复习。文件在 `vendor/ts-fsrs/`，由 npm 发布包 SHA-512 校验来源，许可证和版本信息一并保留。无需运行时 npm 安装或联网。
+- [game-icons.net](https://game-icons.net/)，**CC BY 3.0**：物资图标 28 枚，用作题目掉落物资的可视化（GDD §4.2.1 品级表）。原始 SVG 仅做「去背景 + 等比缩放为 128×128 透明 PNG」，未重绘、未 AI 生成。文件在 `assets/ui/loot/`，逐项来源与加工记录见 `assets/ui/loot/SOURCE.md`。
+
+  > **署名（CC BY 3.0 要求，须随分发保留）**：
+  > Icons made by Lorc, Delapouite and Sbed. Available on https://game-icons.net
 
 ## 流程参考
 
