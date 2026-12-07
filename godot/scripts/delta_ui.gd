@@ -926,9 +926,14 @@ func add_navigation() -> void:
 	mode_button.add_theme_stylebox_override("hover",T.style(Color(0.7,1,0.8,0.08),T.GREEN))
 	var tabs=["行动基地","学习中心","词汇仓库","缴获室","特战干员","战备配置"]
 	var pages=["home","books","collection","gallery","spirits","arsenal"]
+	# 页签可用宽度：从 HEADER_NAV_X 到「版本更新」按钮(712)之前，留 8px 间隙。
+	# 页签从 5 个增到 6 个后，原 NAV_WIDTH=92 会溢出到 790 并压住版本更新按钮，
+	# 因此按实际页签数均分可用宽度，而不是沿用固定步长。
+	var nav_available=712.0-HEADER_NAV_X-8.0
+	var nav_step=nav_available/tabs.size()
 	for i in tabs.size():
 		var target=pages[i]
-		var b=button(tabs[i],Rect2(HEADER_NAV_X+i*NAV_WIDTH,8,NAV_WIDTH-6,48),func():
+		var b=button(tabs[i],Rect2(HEADER_NAV_X+i*nav_step,8,nav_step-6,48),func():
 			if target=="collection": collection_filter="all";collection_page=0
 			go(target),false,not bridge.ready_to_play)
 		var selected=page==target or (target=="spirits" and page=="recruit") or (i==0 and page=="map") or (i==1 and (page in ["memory","boss"] or (page in ["battle","result"] and data.get("stage",{}).get("bookMode",false))))
@@ -939,8 +944,8 @@ func add_navigation() -> void:
 		if selected:
 			var line=ColorRect.new()
 			line.color=T.GREEN
-			line.position=Vector2(HEADER_NAV_X+i*NAV_WIDTH,59)
-			line.size=Vector2(NAV_WIDTH-6,3)
+			line.position=Vector2(HEADER_NAV_X+i*nav_step,59)
+			line.size=Vector2(nav_step-6,3)
 			line.mouse_filter=Control.MOUSE_FILTER_IGNORE
 			ui.add_child(line)
 	var release_button = button("版本更新",Rect2(712,16,96,32),open_version_notes)
