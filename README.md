@@ -112,7 +112,17 @@ npm run build
 
 线上地址：<https://zdznzzz.github.io/xiaoxuesheng-action/>
 
-推送到 `main` 后，GitHub Actions 自动执行 `web/` 构建并把 `dist/` 发布到 Pages（见 [.github/workflows/deploy-pages.yml](.github/workflows/deploy-pages.yml)）。
+站点直接由 **`gh-pages` 分支**发布（GitHub Pages 的 Source 为 `Deploy from a branch → gh-pages / root`）。
+当前仓库令牌没有 `workflow` 权限，`deploy-pages.yml` 已移除，`main` 推送不会自动上线；发布时把最新
+`dist/` 内容提交到 `gh-pages` 并推送。发布步骤（保留 gh-pages 上已有的 operator-art、screenshots 等额外文件）：
+
+1. 重导或构建 `dist/`：`cd web && npm run build`（给 `learning.js`/`index.js` 打内容哈希版本号）。
+2. 检查数据包分片：GitHub Pages 单文件上限 100 MB，前端把 `index.pck` 按 80 MiB 切片成
+   `dist/index.pck.part1..N`（加载器 `godot/shell.html` 的 `loadPackBuffer`，`DEFAULT_PACK_PART_SIZE=80*1024*1024`）。
+   当前包约 56.8 MB，只有 `part1`，旧的 `part2..4` 必须删除；`.gitignore` 忽略 `dist/index.pck` 原包。
+3. 只把 `dist/` 跟踪的文件同步到 `gh-pages` 根目录，提交并 `git push origin gh-pages`。
+4. 等 Pages 部署完成后跑 `node tools/verify-online.mjs` 做线上真浏览器验收（首次加载会下载分片并写入 Cache Storage，
+   二次进入走本地缓存）。回归：`node tools/pack-loader.test.mjs`、`node tools/version-stamp.test.mjs`。
 
 ### 首次发布
 
@@ -126,16 +136,16 @@ npm run build
 3. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**。
 4. 等 Actions 跑完，访问上面的地址。
 
-> `dist/` 是提交进仓库的，所以 CI 不需要装 Godot，只重建 `web/` 的浏览器适配层。
+> `dist/` 是提交进仓库的，所以发布不需要装 Godot，只重建 `web/` 的浏览器适配层。
 > 只有重开 Godot 导出时，才需要本机装 Godot 4.5.1 和导出模板。
 
 ### 仓库体积
 
-`dist/` 约 109 MB 被跟踪 —— 46 MB 是引擎数据包，44 MB 是 `dist/speech/` 里 6,156 个**英语**单词发音。
+`dist/` 约 115 MB 被跟踪 —— 引擎数据包（`index.pck.part1`）约 56.8 MB，wasm 38 MB，`learning.js` 约 1.3 MB。
 
 `demo/` 是参考版，已排除在 git 之外，不会增加仓库体积；它仍然占用本地磁盘，不需要时可直接删除。
 
-语文数学版落地后，`dist/speech/` 会被替换掉，仓库可以瘦身一半以上。
+物资图标源 PNG（约 291 MB）同样不入库，只在 Godot 导入时生成压缩纹理进入数据包。
 
 ## 改造范围
 

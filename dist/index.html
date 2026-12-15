@@ -15,8 +15,8 @@
   <progress id="progress" max="1"></progress>
   <p id="status" role="status">正在进入行动</p>
 </div></aside>
-<script src="learning.js?v=6b4dad9914fef59c"></script><script src="index.js?v=8a7c7d57f7da69bb"></script><script>
-const cfg={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":256658324,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+<script src="learning.js?v=ea37829cc314e952"></script><script src="index.js?v=8a7c7d57f7da69bb"></script><script>
+const cfg={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":56807060,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const $=selector=>document.querySelector(selector);
 cfg.canvasResizePolicy=0;
 cfg.onProgress=(n,total)=>{if(total)$('#progress').value=n/total};
@@ -34,32 +34,66 @@ new ResizeObserver(resize).observe($('#stage'));resize();
 $('#backup').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([WordGame.backup()],{type:'application/json'}));a.download='小学生行动_学习存档.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 $('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else{await document.documentElement.requestFullscreen();if(window.WordToyMobile)await screen.orientation?.lock?.('landscape')}}catch{}};
 // 游戏数据包拆成多个 <100MB 的分片，以绕过静态托管单文件大小限制。
-// 在浏览器里把分片重新拼成一个完整的 ArrayBuffer，再交给 Godot 引擎。
-async function loadPackBuffer(){
+// 在浏览器里把分片并行下载、写入同一块连续内存，再交给 Godot 引擎；
+// 下载成功的分片同时存入 Cache Storage，之后再进入直接读本地缓存，不再重新下载 256MB。
+// 缓存名带 learning.js 的版本戳与数据包大小：重新构建后自动换用新缓存并清掉旧的。
+let packCacheName='xiaoxuesheng-pack-v1';
+try{const s=document.querySelector('script[src^="learning.js"]')?.getAttribute('src');if(s)packCacheName='xiaoxuesheng-pack-'+s+'-'+cfg.fileSizes['index.pck']}catch(e){}
+const DEFAULT_PACK_PART_SIZE=80*1024*1024;
+async function openPackCache(){
+  try{
+    if(typeof caches==='undefined')return null;
+    if(typeof caches.keys==='function')for(const k of await caches.keys())if(k.indexOf('xiaoxuesheng-pack-')===0&&k!==packCacheName)await caches.delete(k).catch(()=>{});
+    return await caches.open(packCacheName);
+  }catch(e){return null}
+}
+async function loadPackBuffer(partSize=DEFAULT_PACK_PART_SIZE){
   const total=cfg.fileSizes['index.pck'];
-  const partSize=80*1024*1024;
   const parts=Math.ceil(total/partSize);
   const buf=new ArrayBuffer(total), out=new Uint8Array(buf);
-  let offset=0;
-  for(let i=1;i<=parts;i++){
-    const url='index.pck.part'+i+(i===parts?'':'');
-    const res=await fetch(url);
-    if(!res.ok)throw Error('分片 '+i+' 加载失败: HTTP '+res.status);
-    const chunk=new Uint8Array(await res.arrayBuffer());
-    out.set(chunk,offset);
-    offset+=chunk.length;
-    $('#status').textContent='正在载入游戏数据 '+i+' / '+parts;
-    $('#progress').value=offset/total;
-  }
-  if(offset!==total)throw Error('分片大小校验失败: '+offset+' != '+total);
+  const cache=await openPackCache();
+  let doneBytes=0, finished=0;
+  const report=()=>{
+    $('#progress').value=Math.min(1,doneBytes/total);
+    $('#status').textContent='正在载入游戏数据 '+finished+' / '+parts+'（'+Math.floor(doneBytes/total*100)+'%）';
+  };
+  const partLength=i=>Math.min(partSize,total-(i-1)*partSize);
+  const fetchPart=async i=>{
+    const url='index.pck.part'+i, want=partLength(i);
+    let chunk=null;
+    if(cache){
+      try{
+        const hit=await cache.match(url);
+        if(hit){
+          const cached=new Uint8Array(await hit.arrayBuffer());
+          if(cached.length===want)chunk=cached;
+          else await cache.delete(url).catch(()=>{});
+        }
+      }catch(e){}
+    }
+    if(!chunk){
+      const res=await fetch(url);
+      if(!res.ok)throw Error('分片 '+i+' 加载失败: HTTP '+res.status);
+      chunk=new Uint8Array(await res.arrayBuffer());
+      if(chunk.length!==want)throw Error('分片 '+i+' 大小校验失败: '+chunk.length+' != '+want);
+      out.set(chunk,(i-1)*partSize);
+      if(cache)await cache.put(url,new Response(chunk)).catch(()=>{});
+    }else{
+      out.set(chunk,(i-1)*partSize);
+    }
+    doneBytes+=want; finished++;
+    report();
+  };
+  await Promise.all(Array.from({length:parts},(_,k)=>fetchPart(k+1)));
+  if(doneBytes!==total)throw Error('分片大小校验失败: '+doneBytes+' != '+total);
   return buf;
 }
 (async()=>{
   const missing=Engine.getMissingFeatures({threads:false});
   if(missing.length)throw Error('浏览器缺少 '+missing.join('、'));
-  const packBuffer=await loadPackBuffer();
-  $('#status').textContent='正在启动行动';
-  await Promise.all([WordGame.ready,engine.init(cfg.executable),engine.preloadFile(packBuffer,cfg.executable+'.pck')]);
+  // 数据包分片下载与 wasm 初始化同时进行，不再等数据包全部下完才开始编译引擎。
+  const packReady=loadPackBuffer();
+  await Promise.all([WordGame.ready,engine.init(cfg.executable),packReady.then(buf=>engine.preloadFile(buf,cfg.executable+'.pck'))]);
   $('#progress').value=1;
   // 没有落地页：资源就绪后自动进入行动
   try{await engine.start({canvas,args:['--main-pack',cfg.executable+'.pck']});$('#loading').hidden=true;canvas.focus()}catch(err){fail(err)}
