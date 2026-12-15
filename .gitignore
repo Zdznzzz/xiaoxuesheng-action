@@ -1,19 +1,17 @@
-# ===== demo/：上游参考基准，不纳入托管 =====
-# demo/ 是从《刘晓艳行动》v58 原版导出的只读参考，仅用于比对与查阅。
-# 需要复用的内容请复制到本项目代码区（godot/ + web/），不要直接改 demo/。
-demo/
+﻿# ===== demo/锛氫笂娓稿弬鑰冨熀鍑嗭紝涓嶇撼鍏ユ墭绠?=====
+# demo/ 鏄粠銆婂垬鏅撹壋琛屽姩銆媣58 鍘熺増瀵煎嚭鐨勫彧璇诲弬鑰冿紝浠呯敤浜庢瘮瀵逛笌鏌ラ槄銆?# 闇€瑕佸鐢ㄧ殑鍐呭璇峰鍒跺埌鏈」鐩唬鐮佸尯锛坓odot/ + web/锛夛紝涓嶈鐩存帴鏀?demo/銆?demo/
 
-# ===== Godot 引擎缓存 =====
+# ===== Godot 寮曟搸缂撳瓨 =====
 .godot/
 *.translation.tmp
 
-# ===== Node / 前端构建 =====
+# ===== Node / 鍓嶇鏋勫缓 =====
 node_modules/
 npm-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# ===== Python（tools/ 下的脚本） =====
+# ===== Python锛坱ools/ 涓嬬殑鑴氭湰锛?=====
 __pycache__/
 *.py[cod]
 .venv/
@@ -22,7 +20,7 @@ venv/
 .mypy_cache/
 .ruff_cache/
 
-# ===== 编辑器 / 操作系统 =====
+# ===== 缂栬緫鍣?/ 鎿嶄綔绯荤粺 =====
 .vscode/
 .idea/
 *.swp
@@ -31,19 +29,19 @@ venv/
 Thumbs.db
 desktop.ini
 
-# ===== 环境变量与本地配置 =====
+# ===== 鐜鍙橀噺涓庢湰鍦伴厤缃?=====
 .env
 .env.*
 !.env.example
 
-# ===== 临时与日志 =====
+# ===== 涓存椂涓庢棩蹇?=====
 *.tmp
 *.log
 *.bak
 *.orig
 *.rej
 
-# ===== 构建与下载临时文件 =====
+# ===== 鏋勫缓涓庝笅杞戒复鏃舵枃浠?=====
 *.tar.gz
 *.zip
 *.tpz
@@ -52,7 +50,10 @@ _clone/
 _godot/
 _rel.json
 
-# ===== 素材调研与样张（不入库）=====
+# ===== 绱犳潗璋冪爺涓庢牱寮狅紙涓嶅叆搴擄級=====
 _samples/
 _cmp/
 godot/_layout_shots/
+
+# 运行时产物（分片发布替代）
+dist/index.pck
