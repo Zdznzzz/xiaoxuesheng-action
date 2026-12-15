@@ -15,8 +15,8 @@
   <progress id="progress" max="1"></progress>
   <p id="status" role="status">正在进入行动</p>
 </div></aside>
-<script src="learning.js?v=6b4dad9914fef59c"></script><script src="index.js?v=8a7c7d57f7da69bb"></script><script>
-const cfg={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":256658324,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+<script src="learning.js?v=ea37829cc314e952"></script><script src="index.js?v=8a7c7d57f7da69bb"></script><script>
+const cfg={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":56807060,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const $=selector=>document.querySelector(selector);
 cfg.canvasResizePolicy=0;
 cfg.onProgress=(n,total)=>{if(total)$('#progress').value=n/total};
@@ -91,7 +91,6 @@ async function loadPackBuffer(partSize=DEFAULT_PACK_PART_SIZE){
 (async()=>{
   const missing=Engine.getMissingFeatures({threads:false});
   if(missing.length)throw Error('浏览器缺少 '+missing.join('、'));
-  $('#status').textContent='正在启动行动';
   // 数据包分片下载与 wasm 初始化同时进行，不再等数据包全部下完才开始编译引擎。
   const packReady=loadPackBuffer();
   await Promise.all([WordGame.ready,engine.init(cfg.executable),packReady.then(buf=>engine.preloadFile(buf,cfg.executable+'.pck'))]);
@@ -100,3 +99,4 @@ async function loadPackBuffer(partSize=DEFAULT_PACK_PART_SIZE){
   try{await engine.start({canvas,args:['--main-pack',cfg.executable+'.pck']});$('#loading').hidden=true;canvas.focus()}catch(err){fail(err)}
 })().catch(fail);
 </script></body></html>
+
