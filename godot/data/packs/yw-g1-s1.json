@@ -1,0 +1,7854 @@
+{
+ "id": "yw-g1-s1",
+ "name": "语文·一年级上册",
+ "subject": "chinese",
+ "grade": 1,
+ "semester": 1,
+ "batchDefault": 5,
+ "units": [
+  {
+   "id": "u1",
+   "name": "汉语拼音（一）",
+   "codename": "代号：拼音突袭",
+   "count": 52
+  },
+  {
+   "id": "u2",
+   "name": "汉语拼音（二）",
+   "codename": "代号：音节校准",
+   "count": 52
+  },
+  {
+   "id": "u3",
+   "name": "拼一拼",
+   "codename": "代号：声调破译",
+   "count": 52
+  },
+  {
+   "id": "u4",
+   "name": "笔画笔顺",
+   "codename": "代号：笔顺突进",
+   "count": 52
+  },
+  {
+   "id": "u5",
+   "name": "偏旁部首",
+   "codename": "代号：部首归位",
+   "count": 52
+  }
+ ],
+ "questions": [
+  {
+   "id": "yw-g1-0001",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“天”字选择正确的拼音",
+   "options": [
+    "shuǐ",
+    "fēi",
+    "zǒu",
+    "tiān"
+   ],
+   "answer": 3,
+   "explain": "“天”读 tiān，第一声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0002",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“地”字选择正确的拼音",
+   "options": [
+    "yú",
+    "bà",
+    "dì",
+    "pǎo"
+   ],
+   "answer": 2,
+   "explain": "“地”读 dì，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0003",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“人”字选择正确的拼音",
+   "options": [
+    "rén",
+    "shàng",
+    "mèi",
+    "xiě"
+   ],
+   "answer": 0,
+   "explain": "“人”读 rén，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0004",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“你”字选择正确的拼音",
+   "options": [
+    "bà",
+    "nǐ",
+    "lǜ",
+    "shū"
+   ],
+   "answer": 1,
+   "explain": "“你”读 nǐ，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0005",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“我”字选择正确的拼音",
+   "options": [
+    "xiě",
+    "wǒ",
+    "nǎi",
+    "tiào"
+   ],
+   "answer": 1,
+   "explain": "“我”读 wǒ，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0006",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“他”字选择正确的拼音",
+   "options": [
+    "rén",
+    "lǜ",
+    "nǎi",
+    "tā"
+   ],
+   "answer": 3,
+   "explain": "“他”读 tā，第一声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0007",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“一”字选择正确的拼音",
+   "options": [
+    "yī",
+    "yé",
+    "tīng",
+    "pǎo"
+   ],
+   "answer": 0,
+   "explain": "“一”读 yī，第一声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0008",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“二”字选择正确的拼音",
+   "options": [
+    "jiě",
+    "hé",
+    "èr",
+    "hēi"
+   ],
+   "answer": 2,
+   "explain": "“二”读 èr，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0009",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“三”字选择正确的拼音",
+   "options": [
+    "niǎo",
+    "jiě",
+    "chóng",
+    "sān"
+   ],
+   "answer": 3,
+   "explain": "“三”读 sān，第一声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0010",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“上”字选择正确的拼音",
+   "options": [
+    "tā",
+    "dà",
+    "shàng",
+    "huáng"
+   ],
+   "answer": 2,
+   "explain": "“上”读 shàng，第四声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0011",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“下”字选择正确的拼音",
+   "options": [
+    "sān",
+    "shǒu",
+    "xià",
+    "huā"
+   ],
+   "answer": 2,
+   "explain": "“下”读 xià，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0012",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“大”字选择正确的拼音",
+   "options": [
+    "tiào",
+    "mù",
+    "dà",
+    "lǜ"
+   ],
+   "answer": 2,
+   "explain": "“大”读 dà，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0013",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“小”字选择正确的拼音",
+   "options": [
+    "xiě",
+    "xiǎo",
+    "huáng",
+    "nǐ"
+   ],
+   "answer": 1,
+   "explain": "“小”读 xiǎo，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0014",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“多”字选择正确的拼音",
+   "options": [
+    "duō",
+    "tā",
+    "hé",
+    "xiǎo"
+   ],
+   "answer": 0,
+   "explain": "“多”读 duō，第一声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0015",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“少”字选择正确的拼音",
+   "options": [
+    "bǐ",
+    "shí",
+    "huā",
+    "shǎo"
+   ],
+   "answer": 3,
+   "explain": "“少”读 shǎo，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0016",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“口”字选择正确的拼音",
+   "options": [
+    "hé",
+    "lǜ",
+    "kǒu",
+    "tiān"
+   ],
+   "answer": 2,
+   "explain": "“口”读 kǒu，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0017",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“手”字选择正确的拼音",
+   "options": [
+    "shǒu",
+    "tǔ",
+    "tīng",
+    "nǐ"
+   ],
+   "answer": 0,
+   "explain": "“手”读 shǒu，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0018",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“足”字选择正确的拼音",
+   "options": [
+    "hé",
+    "duō",
+    "zú",
+    "běn"
+   ],
+   "answer": 2,
+   "explain": "“足”读 zú，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0019",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“日”字选择正确的拼音",
+   "options": [
+    "rì",
+    "niú",
+    "shān",
+    "dì"
+   ],
+   "answer": 0,
+   "explain": "“日”读 rì，第四声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0020",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“月”字选择正确的拼音",
+   "options": [
+    "yuè",
+    "nǐ",
+    "tiān",
+    "pǎo"
+   ],
+   "answer": 0,
+   "explain": "“月”读 yuè，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0021",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“水”字选择正确的拼音",
+   "options": [
+    "gǒu",
+    "yáng",
+    "shuǐ",
+    "yé"
+   ],
+   "answer": 2,
+   "explain": "“水”读 shuǐ，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0022",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“火”字选择正确的拼音",
+   "options": [
+    "běn",
+    "shuǐ",
+    "shān",
+    "huǒ"
+   ],
+   "answer": 3,
+   "explain": "“火”读 huǒ，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0023",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“山”字选择正确的拼音",
+   "options": [
+    "shān",
+    "rén",
+    "dú",
+    "chǐ"
+   ],
+   "answer": 0,
+   "explain": "“山”读 shān，第一声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0024",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“石”字选择正确的拼音",
+   "options": [
+    "tiān",
+    "dà",
+    "lǜ",
+    "shí"
+   ],
+   "answer": 3,
+   "explain": "“石”读 shí，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0025",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“田”字选择正确的拼音",
+   "options": [
+    "yī",
+    "māo",
+    "wǒ",
+    "tián"
+   ],
+   "answer": 3,
+   "explain": "“田”读 tián，第二声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0026",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“土”字选择正确的拼音",
+   "options": [
+    "dú",
+    "pǎo",
+    "duō",
+    "tǔ"
+   ],
+   "answer": 3,
+   "explain": "“土”读 tǔ，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0027",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“木”字选择正确的拼音",
+   "options": [
+    "xià",
+    "mù",
+    "shuǐ",
+    "huā"
+   ],
+   "answer": 1,
+   "explain": "“木”读 mù，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0028",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“禾”字选择正确的拼音",
+   "options": [
+    "zǒu",
+    "hēi",
+    "dú",
+    "hé"
+   ],
+   "answer": 3,
+   "explain": "“禾”读 hé，第二声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0029",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“竹”字选择正确的拼音",
+   "options": [
+    "tiào",
+    "zhú",
+    "nǎi",
+    "mǎ"
+   ],
+   "answer": 1,
+   "explain": "“竹”读 zhú，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0030",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“花”字选择正确的拼音",
+   "options": [
+    "huā",
+    "pǎo",
+    "dì",
+    "shǎo"
+   ],
+   "answer": 0,
+   "explain": "“花”读 huā，第一声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0031",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“鸟”字选择正确的拼音",
+   "options": [
+    "yé",
+    "tián",
+    "niǎo",
+    "shuō"
+   ],
+   "answer": 2,
+   "explain": "“鸟”读 niǎo，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0032",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“虫”字选择正确的拼音",
+   "options": [
+    "chóng",
+    "yuè",
+    "māo",
+    "lǜ"
+   ],
+   "answer": 0,
+   "explain": "“虫”读 chóng，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0033",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“马”字选择正确的拼音",
+   "options": [
+    "hóng",
+    "mǎ",
+    "shū",
+    "kǒu"
+   ],
+   "answer": 1,
+   "explain": "“马”读 mǎ，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0034",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“牛”字选择正确的拼音",
+   "options": [
+    "tiān",
+    "niú",
+    "huáng",
+    "duō"
+   ],
+   "answer": 1,
+   "explain": "“牛”读 niú，第二声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0035",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“羊”字选择正确的拼音",
+   "options": [
+    "huǒ",
+    "zhú",
+    "yáng",
+    "shǒu"
+   ],
+   "answer": 2,
+   "explain": "“羊”读 yáng，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0036",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“猫”字选择正确的拼音",
+   "options": [
+    "dì",
+    "mǎ",
+    "yáng",
+    "māo"
+   ],
+   "answer": 3,
+   "explain": "“猫”读 māo，第一声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0037",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“狗”字选择正确的拼音",
+   "options": [
+    "zhú",
+    "bái",
+    "dú",
+    "gǒu"
+   ],
+   "answer": 3,
+   "explain": "“狗”读 gǒu，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0038",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“鱼”字选择正确的拼音",
+   "options": [
+    "bǐ",
+    "yú",
+    "tǔ",
+    "chóng"
+   ],
+   "answer": 1,
+   "explain": "“鱼”读 yú，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0039",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“白”字选择正确的拼音",
+   "options": [
+    "bái",
+    "shǒu",
+    "lán",
+    "dì"
+   ],
+   "answer": 0,
+   "explain": "“白”读 bái，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0040",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“黑”字选择正确的拼音",
+   "options": [
+    "shuō",
+    "bái",
+    "shí",
+    "hēi"
+   ],
+   "answer": 3,
+   "explain": "“黑”读 hēi，第一声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0041",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“红”字选择正确的拼音",
+   "options": [
+    "hóng",
+    "gǒu",
+    "xiě",
+    "lán"
+   ],
+   "answer": 0,
+   "explain": "“红”读 hóng，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0042",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“黄”字选择正确的拼音",
+   "options": [
+    "huáng",
+    "shǒu",
+    "shàng",
+    "dì"
+   ],
+   "answer": 0,
+   "explain": "“黄”读 huáng，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0043",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“蓝”字选择正确的拼音",
+   "options": [
+    "tiān",
+    "sān",
+    "lán",
+    "lǜ"
+   ],
+   "answer": 2,
+   "explain": "“蓝”读 lán，第二声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0044",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“绿”字选择正确的拼音",
+   "options": [
+    "tīng",
+    "shǒu",
+    "xiě",
+    "lǜ"
+   ],
+   "answer": 3,
+   "explain": "“绿”读 lǜ，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0045",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“爸”字选择正确的拼音",
+   "options": [
+    "māo",
+    "zhǐ",
+    "niú",
+    "bà"
+   ],
+   "answer": 3,
+   "explain": "“爸”读 bà，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0046",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“妈”字选择正确的拼音",
+   "options": [
+    "mā",
+    "duō",
+    "zǒu",
+    "niú"
+   ],
+   "answer": 0,
+   "explain": "“妈”读 mā，第一声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0047",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“爷”字选择正确的拼音",
+   "options": [
+    "gē",
+    "yé",
+    "xiǎo",
+    "běn"
+   ],
+   "answer": 1,
+   "explain": "“爷”读 yé，第二声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0048",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“奶”字选择正确的拼音",
+   "options": [
+    "zǒu",
+    "nǎi",
+    "dì",
+    "tǔ"
+   ],
+   "answer": 1,
+   "explain": "“奶”读 nǎi，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0049",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“哥”字选择正确的拼音",
+   "options": [
+    "xià",
+    "gē",
+    "nǐ",
+    "niǎo"
+   ],
+   "answer": 1,
+   "explain": "“哥”读 gē，第一声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0050",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“姐”字选择正确的拼音",
+   "options": [
+    "jiě",
+    "tǔ",
+    "hēi",
+    "chóng"
+   ],
+   "answer": 0,
+   "explain": "“姐”读 jiě，第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0051",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“弟”字选择正确的拼音",
+   "options": [
+    "mèi",
+    "yé",
+    "dì",
+    "kàn"
+   ],
+   "answer": 2,
+   "explain": "“弟”读 dì，第四声。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0052",
+   "pack": "yw-g1-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_read",
+   "stem": "给“妹”字选择正确的拼音",
+   "options": [
+    "shū",
+    "mèi",
+    "bái",
+    "gē"
+   ],
+   "answer": 1,
+   "explain": "“妹”读 mèi，第四声。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0053",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“tiān”是哪个字？",
+   "options": [
+    "天",
+    "二",
+    "跳",
+    "上"
+   ],
+   "answer": 0,
+   "explain": "tiān 对应“天”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0054",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“èr”是哪个字？",
+   "options": [
+    "跑",
+    "虫",
+    "狗",
+    "二"
+   ],
+   "answer": 3,
+   "explain": "èr 对应“二”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0055",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shǎo”是哪个字？",
+   "options": [
+    "黄",
+    "说",
+    "少",
+    "绿"
+   ],
+   "answer": 2,
+   "explain": "shǎo 对应“少”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0056",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“huǒ”是哪个字？",
+   "options": [
+    "火",
+    "田",
+    "天",
+    "弟"
+   ],
+   "answer": 0,
+   "explain": "huǒ 对应“火”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0057",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“zhú”是哪个字？",
+   "options": [
+    "竹",
+    "鸟",
+    "读",
+    "走"
+   ],
+   "answer": 0,
+   "explain": "zhú 对应“竹”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0058",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“māo”是哪个字？",
+   "options": [
+    "黄",
+    "手",
+    "猫",
+    "你"
+   ],
+   "answer": 2,
+   "explain": "māo 对应“猫”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0059",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“lán”是哪个字？",
+   "options": [
+    "猫",
+    "妈",
+    "蓝",
+    "马"
+   ],
+   "answer": 2,
+   "explain": "lán 对应“蓝”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0060",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“jiě”是哪个字？",
+   "options": [
+    "你",
+    "弟",
+    "姐",
+    "猫"
+   ],
+   "answer": 2,
+   "explain": "jiě 对应“姐”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0061",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“chǐ”是哪个字？",
+   "options": [
+    "哥",
+    "尺",
+    "看",
+    "日"
+   ],
+   "answer": 1,
+   "explain": "chǐ 对应“尺”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0062",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shuō”是哪个字？",
+   "options": [
+    "田",
+    "天",
+    "笔",
+    "说"
+   ],
+   "answer": 3,
+   "explain": "shuō 对应“说”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0063",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“wǒ”是哪个字？",
+   "options": [
+    "石",
+    "我",
+    "田",
+    "猫"
+   ],
+   "answer": 1,
+   "explain": "wǒ 对应“我”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0064",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“dà”是哪个字？",
+   "options": [
+    "大",
+    "走",
+    "奶",
+    "三"
+   ],
+   "answer": 0,
+   "explain": "dà 对应“大”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0065",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“rì”是哪个字？",
+   "options": [
+    "绿",
+    "日",
+    "姐",
+    "跑"
+   ],
+   "answer": 1,
+   "explain": "rì 对应“日”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0066",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“tǔ”是哪个字？",
+   "options": [
+    "红",
+    "书",
+    "土",
+    "水"
+   ],
+   "answer": 2,
+   "explain": "tǔ 对应“土”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0067",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“mǎ”是哪个字？",
+   "options": [
+    "妈",
+    "竹",
+    "马",
+    "月"
+   ],
+   "answer": 2,
+   "explain": "mǎ 对应“马”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0068",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“hēi”是哪个字？",
+   "options": [
+    "人",
+    "黑",
+    "走",
+    "火"
+   ],
+   "answer": 1,
+   "explain": "hēi 对应“黑”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0069",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“yé”是哪个字？",
+   "options": [
+    "日",
+    "爷",
+    "手",
+    "爸"
+   ],
+   "answer": 1,
+   "explain": "yé 对应“爷”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0070",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“běn”是哪个字？",
+   "options": [
+    "飞",
+    "水",
+    "黑",
+    "本"
+   ],
+   "answer": 3,
+   "explain": "běn 对应“本”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0071",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“tiào”是哪个字？",
+   "options": [
+    "跳",
+    "绿",
+    "多",
+    "马"
+   ],
+   "answer": 0,
+   "explain": "tiào 对应“跳”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0072",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“dì”是哪个字？",
+   "options": [
+    "手",
+    "地",
+    "猫",
+    "奶"
+   ],
+   "answer": 1,
+   "explain": "dì 对应“地”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0073",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“sān”是哪个字？",
+   "options": [
+    "黄",
+    "手",
+    "妈",
+    "三"
+   ],
+   "answer": 3,
+   "explain": "sān 对应“三”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0074",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“kǒu”是哪个字？",
+   "options": [
+    "石",
+    "马",
+    "口",
+    "鸟"
+   ],
+   "answer": 2,
+   "explain": "kǒu 对应“口”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0075",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shān”是哪个字？",
+   "options": [
+    "山",
+    "鱼",
+    "写",
+    "二"
+   ],
+   "answer": 0,
+   "explain": "shān 对应“山”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0076",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“huā”是哪个字？",
+   "options": [
+    "少",
+    "石",
+    "花",
+    "人"
+   ],
+   "answer": 2,
+   "explain": "huā 对应“花”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0077",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“gǒu”是哪个字？",
+   "options": [
+    "狗",
+    "写",
+    "看",
+    "马"
+   ],
+   "answer": 0,
+   "explain": "gǒu 对应“狗”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0078",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“lǜ”是哪个字？",
+   "options": [
+    "看",
+    "听",
+    "绿",
+    "田"
+   ],
+   "answer": 2,
+   "explain": "lǜ 对应“绿”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0079",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“dì”是哪个字？",
+   "options": [
+    "笔",
+    "日",
+    "弟",
+    "哥"
+   ],
+   "answer": 2,
+   "explain": "dì 对应“弟”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0080",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“fēi”是哪个字？",
+   "options": [
+    "读",
+    "爷",
+    "你",
+    "飞"
+   ],
+   "answer": 3,
+   "explain": "fēi 对应“飞”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0081",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“dú”是哪个字？",
+   "options": [
+    "蓝",
+    "读",
+    "禾",
+    "哥"
+   ],
+   "answer": 1,
+   "explain": "dú 对应“读”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0082",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“tā”是哪个字？",
+   "options": [
+    "他",
+    "人",
+    "白",
+    "大"
+   ],
+   "answer": 0,
+   "explain": "tā 对应“他”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0083",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“xiǎo”是哪个字？",
+   "options": [
+    "绿",
+    "马",
+    "奶",
+    "小"
+   ],
+   "answer": 3,
+   "explain": "xiǎo 对应“小”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0084",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“yuè”是哪个字？",
+   "options": [
+    "写",
+    "纸",
+    "月",
+    "狗"
+   ],
+   "answer": 2,
+   "explain": "yuè 对应“月”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0085",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“mù”是哪个字？",
+   "options": [
+    "跑",
+    "石",
+    "花",
+    "木"
+   ],
+   "answer": 3,
+   "explain": "mù 对应“木”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0086",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“niú”是哪个字？",
+   "options": [
+    "牛",
+    "石",
+    "爸",
+    "鱼"
+   ],
+   "answer": 0,
+   "explain": "niú 对应“牛”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0087",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“hóng”是哪个字？",
+   "options": [
+    "红",
+    "天",
+    "多",
+    "一"
+   ],
+   "answer": 0,
+   "explain": "hóng 对应“红”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0088",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“nǎi”是哪个字？",
+   "options": [
+    "听",
+    "读",
+    "跳",
+    "奶"
+   ],
+   "answer": 3,
+   "explain": "nǎi 对应“奶”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0089",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“bǐ”是哪个字？",
+   "options": [
+    "笔",
+    "虫",
+    "说",
+    "月"
+   ],
+   "answer": 0,
+   "explain": "bǐ 对应“笔”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0090",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“kàn”是哪个字？",
+   "options": [
+    "蓝",
+    "多",
+    "石",
+    "看"
+   ],
+   "answer": 3,
+   "explain": "kàn 对应“看”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0091",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“rén”是哪个字？",
+   "options": [
+    "人",
+    "黑",
+    "跑",
+    "土"
+   ],
+   "answer": 0,
+   "explain": "rén 对应“人”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0092",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shàng”是哪个字？",
+   "options": [
+    "姐",
+    "上",
+    "白",
+    "奶"
+   ],
+   "answer": 1,
+   "explain": "shàng 对应“上”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0093",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shǒu”是哪个字？",
+   "options": [
+    "手",
+    "少",
+    "月",
+    "说"
+   ],
+   "answer": 0,
+   "explain": "shǒu 对应“手”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0094",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shí”是哪个字？",
+   "options": [
+    "手",
+    "鱼",
+    "跳",
+    "石"
+   ],
+   "answer": 3,
+   "explain": "shí 对应“石”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0095",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“niǎo”是哪个字？",
+   "options": [
+    "鸟",
+    "蓝",
+    "读",
+    "马"
+   ],
+   "answer": 0,
+   "explain": "niǎo 对应“鸟”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0096",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“yú”是哪个字？",
+   "options": [
+    "土",
+    "日",
+    "一",
+    "鱼"
+   ],
+   "answer": 3,
+   "explain": "yú 对应“鱼”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0097",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“bà”是哪个字？",
+   "options": [
+    "爸",
+    "跳",
+    "山",
+    "书"
+   ],
+   "answer": 0,
+   "explain": "bà 对应“爸”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0098",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“mèi”是哪个字？",
+   "options": [
+    "牛",
+    "竹",
+    "下",
+    "妹"
+   ],
+   "answer": 3,
+   "explain": "mèi 对应“妹”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0099",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“zǒu”是哪个字？",
+   "options": [
+    "蓝",
+    "走",
+    "纸",
+    "水"
+   ],
+   "answer": 1,
+   "explain": "zǒu 对应“走”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0100",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“xiě”是哪个字？",
+   "options": [
+    "写",
+    "尺",
+    "绿",
+    "羊"
+   ],
+   "answer": 0,
+   "explain": "xiě 对应“写”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0101",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“yī”是哪个字？",
+   "options": [
+    "山",
+    "一",
+    "地",
+    "蓝"
+   ],
+   "answer": 1,
+   "explain": "yī 对应“一”字。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0102",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“duō”是哪个字？",
+   "options": [
+    "鸟",
+    "竹",
+    "多",
+    "跑"
+   ],
+   "answer": 2,
+   "explain": "duō 对应“多”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0103",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“shuǐ”是哪个字？",
+   "options": [
+    "上",
+    "口",
+    "狗",
+    "水"
+   ],
+   "answer": 3,
+   "explain": "shuǐ 对应“水”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0104",
+   "pack": "yw-g1-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "pinyin_write",
+   "stem": "“hé”是哪个字？",
+   "options": [
+    "禾",
+    "他",
+    "牛",
+    "妹"
+   ],
+   "answer": 0,
+   "explain": "hé 对应“禾”字。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "拼音",
+    "识字",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0105",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“天”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "t",
+     "sh",
+     "zh"
+    ],
+    "韵母": [
+     "ian",
+     "ou",
+     "iao"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "t",
+    "ian",
+    "1"
+   ],
+   "explain": "“天”读 tiān：声母 t + 韵母 ian + 第一声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0106",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“地”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "d",
+     "f",
+     "l"
+    ],
+    "韵母": [
+     "i",
+     "er",
+     "ia"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "d",
+    "i",
+    "4"
+   ],
+   "explain": "“地”读 dì：声母 d + 韵母 i + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0107",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“人”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "r",
+     "g",
+     "b"
+    ],
+    "韵母": [
+     "en",
+     "ian",
+     "u"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "r",
+    "en",
+    "2"
+   ],
+   "explain": "“人”读 rén：声母 r + 韵母 en + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0108",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“你”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "n",
+     "p",
+     "k"
+    ],
+    "韵母": [
+     "i",
+     "a",
+     "ua"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "n",
+    "i",
+    "3"
+   ],
+   "explain": "“你”读 nǐ：声母 n + 韵母 i + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0109",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“我”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "w",
+     "x",
+     "p"
+    ],
+    "韵母": [
+     "o",
+     "ui",
+     "ou"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "w",
+    "o",
+    "3"
+   ],
+   "explain": "“我”读 wǒ：声母 w + 韵母 o + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0110",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“他”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "t",
+     "l",
+     "r"
+    ],
+    "韵母": [
+     "a",
+     "ong",
+     "i"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "t",
+    "a",
+    "1"
+   ],
+   "explain": "“他”读 tā：声母 t + 韵母 a + 第一声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0111",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“一”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "y",
+     "z",
+     "m"
+    ],
+    "韵母": [
+     "i",
+     "ian",
+     "ing"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "y",
+    "i",
+    "1"
+   ],
+   "explain": "“一”读 yī：声母 y + 韵母 i + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0112",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“三”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "s",
+     "n",
+     "l"
+    ],
+    "韵母": [
+     "an",
+     "uo",
+     "o"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "s",
+    "an",
+    "1"
+   ],
+   "explain": "“三”读 sān：声母 s + 韵母 an + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0113",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“上”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "b",
+     "l"
+    ],
+    "韵母": [
+     "ang",
+     "u",
+     "ao"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "ang",
+    "4"
+   ],
+   "explain": "“上”读 shàng：声母 sh + 韵母 ang + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0114",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“下”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "x",
+     "g",
+     "sh"
+    ],
+    "韵母": [
+     "ia",
+     "er",
+     "iu"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "x",
+    "ia",
+    "4"
+   ],
+   "explain": "“下”读 xià：声母 x + 韵母 ia + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0115",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“大”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "d",
+     "l",
+     "k"
+    ],
+    "韵母": [
+     "a",
+     "ie",
+     "iu"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "d",
+    "a",
+    "4"
+   ],
+   "explain": "“大”读 dà：声母 d + 韵母 a + 第四声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0116",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“小”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "x",
+     "t",
+     "d"
+    ],
+    "韵母": [
+     "iao",
+     "ong",
+     "ing"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "x",
+    "iao",
+    "3"
+   ],
+   "explain": "“小”读 xiǎo：声母 x + 韵母 iao + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0117",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“多”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "d",
+     "x",
+     "h"
+    ],
+    "韵母": [
+     "uo",
+     "ou",
+     "ong"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "d",
+    "uo",
+    "1"
+   ],
+   "explain": "“多”读 duō：声母 d + 韵母 uo + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0118",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“少”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "d",
+     "m"
+    ],
+    "韵母": [
+     "ao",
+     "ing",
+     "v"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "ao",
+    "3"
+   ],
+   "explain": "“少”读 shǎo：声母 sh + 韵母 ao + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0119",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“口”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "k",
+     "h",
+     "r"
+    ],
+    "韵母": [
+     "ou",
+     "a",
+     "ian"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "k",
+    "ou",
+    "3"
+   ],
+   "explain": "“口”读 kǒu：声母 k + 韵母 ou + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0120",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“手”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "m",
+     "x"
+    ],
+    "韵母": [
+     "ou",
+     "ian",
+     "ie"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "ou",
+    "3"
+   ],
+   "explain": "“手”读 shǒu：声母 sh + 韵母 ou + 第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0121",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“足”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "z",
+     "ch",
+     "w"
+    ],
+    "韵母": [
+     "u",
+     "ie",
+     "iu"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "z",
+    "u",
+    "2"
+   ],
+   "explain": "“足”读 zú：声母 z + 韵母 u + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0122",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“日”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "r",
+     "w",
+     "n"
+    ],
+    "韵母": [
+     "i",
+     "er",
+     "ai"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "r",
+    "i",
+    "4"
+   ],
+   "explain": "“日”读 rì：声母 r + 韵母 i + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0123",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“月”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "y",
+     "s",
+     "g"
+    ],
+    "韵母": [
+     "ue",
+     "uang",
+     "er"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "y",
+    "ue",
+    "4"
+   ],
+   "explain": "“月”读 yuè：声母 y + 韵母 ue + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0124",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“水”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "w",
+     "r"
+    ],
+    "韵母": [
+     "ui",
+     "uang",
+     "er"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "ui",
+    "3"
+   ],
+   "explain": "“水”读 shuǐ：声母 sh + 韵母 ui + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0125",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“火”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "h",
+     "ch",
+     "y"
+    ],
+    "韵母": [
+     "uo",
+     "ue",
+     "ian"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "h",
+    "uo",
+    "3"
+   ],
+   "explain": "“火”读 huǒ：声母 h + 韵母 uo + 第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0126",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“山”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "zh",
+     "d"
+    ],
+    "韵母": [
+     "an",
+     "iao",
+     "ia"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "an",
+    "1"
+   ],
+   "explain": "“山”读 shān：声母 sh + 韵母 an + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0127",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“石”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "h",
+     "k"
+    ],
+    "韵母": [
+     "i",
+     "ong",
+     "ui"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "i",
+    "2"
+   ],
+   "explain": "“石”读 shí：声母 sh + 韵母 i + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0128",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“田”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "t",
+     "g",
+     "z"
+    ],
+    "韵母": [
+     "ian",
+     "en",
+     "ao"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "t",
+    "ian",
+    "2"
+   ],
+   "explain": "“田”读 tián：声母 t + 韵母 ian + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0129",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“土”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "t",
+     "p",
+     "n"
+    ],
+    "韵母": [
+     "u",
+     "uang",
+     "iu"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "t",
+    "u",
+    "3"
+   ],
+   "explain": "“土”读 tǔ：声母 t + 韵母 u + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0130",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“木”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "m",
+     "z",
+     "ch"
+    ],
+    "韵母": [
+     "u",
+     "er",
+     "a"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "m",
+    "u",
+    "4"
+   ],
+   "explain": "“木”读 mù：声母 m + 韵母 u + 第四声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0131",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“禾”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "h",
+     "t",
+     "l"
+    ],
+    "韵母": [
+     "e",
+     "v",
+     "ang"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "h",
+    "e",
+    "2"
+   ],
+   "explain": "“禾”读 hé：声母 h + 韵母 e + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0132",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“竹”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "zh",
+     "g",
+     "d"
+    ],
+    "韵母": [
+     "u",
+     "ing",
+     "ian"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "zh",
+    "u",
+    "2"
+   ],
+   "explain": "“竹”读 zhú：声母 zh + 韵母 u + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0133",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“花”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "h",
+     "z",
+     "d"
+    ],
+    "韵母": [
+     "ua",
+     "i",
+     "ing"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "h",
+    "ua",
+    "1"
+   ],
+   "explain": "“花”读 huā：声母 h + 韵母 ua + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0134",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“鸟”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "n",
+     "sh",
+     "d"
+    ],
+    "韵母": [
+     "iao",
+     "ing",
+     "ue"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "n",
+    "iao",
+    "3"
+   ],
+   "explain": "“鸟”读 niǎo：声母 n + 韵母 iao + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0135",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“虫”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "ch",
+     "k",
+     "x"
+    ],
+    "韵母": [
+     "ong",
+     "ai",
+     "ang"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "ch",
+    "ong",
+    "2"
+   ],
+   "explain": "“虫”读 chóng：声母 ch + 韵母 ong + 第二声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0136",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“马”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "m",
+     "p",
+     "k"
+    ],
+    "韵母": [
+     "a",
+     "e",
+     "o"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "m",
+    "a",
+    "3"
+   ],
+   "explain": "“马”读 mǎ：声母 m + 韵母 a + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0137",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“牛”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "n",
+     "s",
+     "y"
+    ],
+    "韵母": [
+     "iu",
+     "o",
+     "uo"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "n",
+    "iu",
+    "2"
+   ],
+   "explain": "“牛”读 niú：声母 n + 韵母 iu + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0138",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“羊”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "y",
+     "h",
+     "n"
+    ],
+    "韵母": [
+     "ang",
+     "o",
+     "a"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "y",
+    "ang",
+    "2"
+   ],
+   "explain": "“羊”读 yáng：声母 y + 韵母 ang + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0139",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“猫”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "m",
+     "t",
+     "z"
+    ],
+    "韵母": [
+     "ao",
+     "ui",
+     "u"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "m",
+    "ao",
+    "1"
+   ],
+   "explain": "“猫”读 māo：声母 m + 韵母 ao + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0140",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“狗”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "g",
+     "zh",
+     "x"
+    ],
+    "韵母": [
+     "ou",
+     "o",
+     "ui"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "g",
+    "ou",
+    "3"
+   ],
+   "explain": "“狗”读 gǒu：声母 g + 韵母 ou + 第三声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0141",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“鱼”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "y",
+     "p",
+     "f"
+    ],
+    "韵母": [
+     "u",
+     "v",
+     "e"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "y",
+    "u",
+    "2"
+   ],
+   "explain": "“鱼”读 yú：声母 y + 韵母 u + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0142",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“白”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "b",
+     "w",
+     "ch"
+    ],
+    "韵母": [
+     "ai",
+     "v",
+     "ou"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "b",
+    "ai",
+    "2"
+   ],
+   "explain": "“白”读 bái：声母 b + 韵母 ai + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0143",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“黑”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "h",
+     "b",
+     "zh"
+    ],
+    "韵母": [
+     "ei",
+     "a",
+     "o"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "h",
+    "ei",
+    "1"
+   ],
+   "explain": "“黑”读 hēi：声母 h + 韵母 ei + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0144",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“红”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "h",
+     "m",
+     "zh"
+    ],
+    "韵母": [
+     "ong",
+     "ang",
+     "a"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "h",
+    "ong",
+    "2"
+   ],
+   "explain": "“红”读 hóng：声母 h + 韵母 ong + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0145",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“黄”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "h",
+     "w",
+     "g"
+    ],
+    "韵母": [
+     "uang",
+     "er",
+     "ou"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "h",
+    "uang",
+    "2"
+   ],
+   "explain": "“黄”读 huáng：声母 h + 韵母 uang + 第二声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0146",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“蓝”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "l",
+     "n",
+     "s"
+    ],
+    "韵母": [
+     "an",
+     "ua",
+     "ia"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "l",
+    "an",
+    "2"
+   ],
+   "explain": "“蓝”读 lán：声母 l + 韵母 an + 第二声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0147",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“绿”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "l",
+     "f",
+     "n"
+    ],
+    "韵母": [
+     "v",
+     "er",
+     "iao"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "l",
+    "v",
+    "4"
+   ],
+   "explain": "“绿”读 lǜ：声母 l + 韵母 v + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0148",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“爸”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "b",
+     "y",
+     "p"
+    ],
+    "韵母": [
+     "a",
+     "ie",
+     "ian"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "b",
+    "a",
+    "4"
+   ],
+   "explain": "“爸”读 bà：声母 b + 韵母 a + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0149",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“妈”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "m",
+     "ch",
+     "k"
+    ],
+    "韵母": [
+     "a",
+     "ie",
+     "ing"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "m",
+    "a",
+    "1"
+   ],
+   "explain": "“妈”读 mā：声母 m + 韵母 a + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0150",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“爷”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "y",
+     "n",
+     "b"
+    ],
+    "韵母": [
+     "e",
+     "ao",
+     "ia"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "y",
+    "e",
+    "2"
+   ],
+   "explain": "“爷”读 yé：声母 y + 韵母 e + 第二声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0151",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“奶”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "n",
+     "z",
+     "l"
+    ],
+    "韵母": [
+     "ai",
+     "ei",
+     "v"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "n",
+    "ai",
+    "3"
+   ],
+   "explain": "“奶”读 nǎi：声母 n + 韵母 ai + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0152",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“哥”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "g",
+     "k",
+     "j"
+    ],
+    "韵母": [
+     "e",
+     "v",
+     "ua"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "g",
+    "e",
+    "1"
+   ],
+   "explain": "“哥”读 gē：声母 g + 韵母 e + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0153",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“姐”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "j",
+     "y",
+     "n"
+    ],
+    "韵母": [
+     "ie",
+     "er",
+     "e"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "j",
+    "ie",
+    "3"
+   ],
+   "explain": "“姐”读 jiě：声母 j + 韵母 ie + 第三声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0154",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“弟”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "d",
+     "j",
+     "zh"
+    ],
+    "韵母": [
+     "i",
+     "ong",
+     "ue"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "d",
+    "i",
+    "4"
+   ],
+   "explain": "“弟”读 dì：声母 d + 韵母 i + 第四声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0155",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“妹”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "m",
+     "w",
+     "x"
+    ],
+    "韵母": [
+     "ei",
+     "ou",
+     "ie"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "m",
+    "ei",
+    "4"
+   ],
+   "explain": "“妹”读 mèi：声母 m + 韵母 ei + 第四声。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0156",
+   "pack": "yw-g1-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_build",
+   "point": "pinyin_build",
+   "stem": "拼出“书”的拼音",
+   "slots": [
+    "声母",
+    "韵母",
+    "声调"
+   ],
+   "options": {
+    "声母": [
+     "sh",
+     "m",
+     "g"
+    ],
+    "韵母": [
+     "u",
+     "ui",
+     "iao"
+    ],
+    "声调": [
+     "1",
+     "2",
+     "3",
+     "4"
+    ]
+   },
+   "answer": [
+    "sh",
+    "u",
+    "1"
+   ],
+   "explain": "“书”读 shū：声母 sh + 韵母 u + 第一声。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "拼音拼读",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0157",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0158",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0159",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0160",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0161",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“口”字的笔画按笔顺排好",
+   "items": [
+    "横折",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "explain": "“口”共 3 画，笔顺是：竖、横折、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0162",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“日”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横",
+    "竖",
+    "横折"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ],
+   "explain": "“日”共 4 画，笔顺是：竖、横折、横、横。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0163",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“山”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "explain": "“山”共 3 画，笔顺是：竖、竖折、竖。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0164",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“小”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "竖钩",
+    "点"
+   ],
+   "answer": [
+    "竖钩",
+    "撇",
+    "点"
+   ],
+   "explain": "“小”共 3 画，笔顺是：竖钩、撇、点。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0165",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "捺",
+    "横",
+    "横"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0166",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0167",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "横",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0168",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0169",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“口”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "横",
+    "横折"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "explain": "“口”共 3 画，笔顺是：竖、横折、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0170",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“日”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横折",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ],
+   "explain": "“日”共 4 画，笔顺是：竖、横折、横、横。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0171",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“山”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "竖",
+    "竖折"
+   ],
+   "answer": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "explain": "“山”共 3 画，笔顺是：竖、竖折、竖。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0172",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“小”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "竖钩",
+    "点"
+   ],
+   "answer": [
+    "竖钩",
+    "撇",
+    "点"
+   ],
+   "explain": "“小”共 3 画，笔顺是：竖钩、撇、点。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0173",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "横",
+    "横",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0174",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "撇"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0175",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0176",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0177",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“口”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横折",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "explain": "“口”共 3 画，笔顺是：竖、横折、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0178",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“日”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "横",
+    "横折",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ],
+   "explain": "“日”共 4 画，笔顺是：竖、横折、横、横。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0179",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“山”字的笔画按笔顺排好",
+   "items": [
+    "竖折",
+    "竖",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "explain": "“山”共 3 画，笔顺是：竖、竖折、竖。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0180",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“小”字的笔画按笔顺排好",
+   "items": [
+    "竖钩",
+    "点",
+    "撇"
+   ],
+   "answer": [
+    "竖钩",
+    "撇",
+    "点"
+   ],
+   "explain": "“小”共 3 画，笔顺是：竖钩、撇、点。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0181",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "撇",
+    "横",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0182",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "撇"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0183",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "捺",
+    "横"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0184",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "竖",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0185",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“口”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "explain": "“口”共 3 画，笔顺是：竖、横折、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0186",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“日”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横",
+    "竖",
+    "横折"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ],
+   "explain": "“日”共 4 画，笔顺是：竖、横折、横、横。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0187",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“山”字的笔画按笔顺排好",
+   "items": [
+    "竖折",
+    "竖",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "explain": "“山”共 3 画，笔顺是：竖、竖折、竖。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0188",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“小”字的笔画按笔顺排好",
+   "items": [
+    "点",
+    "竖钩",
+    "撇"
+   ],
+   "answer": [
+    "竖钩",
+    "撇",
+    "点"
+   ],
+   "explain": "“小”共 3 画，笔顺是：竖钩、撇、点。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0189",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "横",
+    "撇",
+    "横"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0190",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "撇"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0191",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "横",
+    "撇"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0192",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0193",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“口”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "横",
+    "横折"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "explain": "“口”共 3 画，笔顺是：竖、横折、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0194",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“日”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横折",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ],
+   "explain": "“日”共 4 画，笔顺是：竖、横折、横、横。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0195",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“山”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "竖",
+    "竖折"
+   ],
+   "answer": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "explain": "“山”共 3 画，笔顺是：竖、竖折、竖。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0196",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“小”字的笔画按笔顺排好",
+   "items": [
+    "点",
+    "撇",
+    "竖钩"
+   ],
+   "answer": [
+    "竖钩",
+    "撇",
+    "点"
+   ],
+   "explain": "“小”共 3 画，笔顺是：竖钩、撇、点。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0197",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "捺",
+    "撇",
+    "横"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0198",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "撇"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0199",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "撇",
+    "横",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0200",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "竖",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0201",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“口”字的笔画按笔顺排好",
+   "items": [
+    "横折",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横"
+   ],
+   "explain": "“口”共 3 画，笔顺是：竖、横折、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0202",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“日”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横折",
+    "横",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "横折",
+    "横",
+    "横"
+   ],
+   "explain": "“日”共 4 画，笔顺是：竖、横折、横、横。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0203",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“山”字的笔画按笔顺排好",
+   "items": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "answer": [
+    "竖",
+    "竖折",
+    "竖"
+   ],
+   "explain": "“山”共 3 画，笔顺是：竖、竖折、竖。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0204",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“小”字的笔画按笔顺排好",
+   "items": [
+    "竖钩",
+    "点",
+    "撇"
+   ],
+   "answer": [
+    "竖钩",
+    "撇",
+    "点"
+   ],
+   "explain": "“小”共 3 画，笔顺是：竖钩、撇、点。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0205",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“天”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“天”共 4 画，笔顺是：横、横、撇、捺。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0206",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“人”字的笔画按笔顺排好",
+   "items": [
+    "捺",
+    "撇"
+   ],
+   "answer": [
+    "撇",
+    "捺"
+   ],
+   "explain": "“人”共 2 画，笔顺是：撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0207",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“大”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "answer": [
+    "横",
+    "撇",
+    "捺"
+   ],
+   "explain": "“大”共 3 画，笔顺是：横、撇、捺。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0208",
+   "pack": "yw-g1-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "drag_sort",
+   "point": "stroke_order",
+   "stem": "把“上”字的笔画按笔顺排好",
+   "items": [
+    "横",
+    "竖",
+    "横"
+   ],
+   "answer": [
+    "竖",
+    "横",
+    "横"
+   ],
+   "explain": "“上”共 3 画，笔顺是：竖、横、横。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "笔画笔顺",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0209",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "海",
+    "河",
+    "休",
+    "江"
+   ],
+   "answer": 2,
+   "explain": "“休”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0210",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "们",
+    "他",
+    "汉",
+    "你"
+   ],
+   "answer": 2,
+   "explain": "“汉”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0211",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "们",
+    "你",
+    "他",
+    "树"
+   ],
+   "answer": 3,
+   "explain": "“树”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0212",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "他",
+    "你",
+    "吃",
+    "们"
+   ],
+   "answer": 2,
+   "explain": "“吃”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0213",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "你",
+    "河",
+    "海",
+    "江"
+   ],
+   "answer": 0,
+   "explain": "“你”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0214",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "汉",
+    "他",
+    "们",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“汉”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0215",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "林",
+    "他",
+    "你",
+    "们"
+   ],
+   "answer": 0,
+   "explain": "“林”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0216",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "吃",
+    "他",
+    "们",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“吃”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0217",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "海",
+    "河",
+    "你",
+    "江"
+   ],
+   "answer": 2,
+   "explain": "“你”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0218",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "们",
+    "你",
+    "他",
+    "河"
+   ],
+   "answer": 3,
+   "explain": "“河”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0219",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "林",
+    "他",
+    "们",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“林”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0220",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "他",
+    "吹",
+    "们",
+    "你"
+   ],
+   "answer": 1,
+   "explain": "“吹”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0221",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "江",
+    "休",
+    "海",
+    "河"
+   ],
+   "answer": 1,
+   "explain": "“休”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0222",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "们",
+    "他",
+    "海",
+    "你"
+   ],
+   "answer": 2,
+   "explain": "“海”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0223",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "们",
+    "你",
+    "他",
+    "根"
+   ],
+   "answer": 3,
+   "explain": "“根”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0224",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "叫",
+    "他",
+    "们",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“叫”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0225",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "河",
+    "江",
+    "海",
+    "休"
+   ],
+   "answer": 3,
+   "explain": "“休”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0226",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "们",
+    "汉",
+    "你",
+    "他"
+   ],
+   "answer": 1,
+   "explain": "“汉”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0227",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "你",
+    "林",
+    "们",
+    "他"
+   ],
+   "answer": 1,
+   "explain": "“林”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0228",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "你",
+    "叫",
+    "他",
+    "们"
+   ],
+   "answer": 1,
+   "explain": "“叫”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0229",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "江",
+    "休",
+    "河",
+    "海"
+   ],
+   "answer": 1,
+   "explain": "“休”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0230",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "他",
+    "们",
+    "你",
+    "海"
+   ],
+   "answer": 3,
+   "explain": "“海”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0231",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "他",
+    "树",
+    "们",
+    "你"
+   ],
+   "answer": 1,
+   "explain": "“树”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0232",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "他",
+    "你",
+    "们",
+    "叫"
+   ],
+   "answer": 3,
+   "explain": "“叫”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0233",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "们",
+    "江",
+    "海",
+    "河"
+   ],
+   "answer": 0,
+   "explain": "“们”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0234",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "海",
+    "他",
+    "们",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“海”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0235",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "林",
+    "们",
+    "他",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“林”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0236",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "你",
+    "唱",
+    "他",
+    "们"
+   ],
+   "answer": 1,
+   "explain": "“唱”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0237",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "江",
+    "们",
+    "河",
+    "海"
+   ],
+   "answer": 1,
+   "explain": "“们”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0238",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "他",
+    "海",
+    "你",
+    "们"
+   ],
+   "answer": 1,
+   "explain": "“海”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0239",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "根",
+    "他",
+    "们",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“根”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0240",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "们",
+    "叫",
+    "他",
+    "你"
+   ],
+   "answer": 1,
+   "explain": "“叫”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0241",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "海",
+    "们",
+    "河",
+    "江"
+   ],
+   "answer": 1,
+   "explain": "“们”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0242",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "们",
+    "他",
+    "海",
+    "你"
+   ],
+   "answer": 2,
+   "explain": "“海”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0243",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "他",
+    "你",
+    "们",
+    "林"
+   ],
+   "answer": 3,
+   "explain": "“林”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0244",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "唱",
+    "你",
+    "们",
+    "他"
+   ],
+   "answer": 0,
+   "explain": "“唱”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0245",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "河",
+    "江",
+    "休",
+    "海"
+   ],
+   "answer": 2,
+   "explain": "“休”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0246",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "你",
+    "江",
+    "他",
+    "们"
+   ],
+   "answer": 1,
+   "explain": "“江”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0247",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "他",
+    "你",
+    "枝",
+    "们"
+   ],
+   "answer": 2,
+   "explain": "“枝”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0248",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "们",
+    "吹",
+    "你",
+    "他"
+   ],
+   "answer": 1,
+   "explain": "“吹”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0249",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "休",
+    "河",
+    "江",
+    "海"
+   ],
+   "answer": 0,
+   "explain": "“休”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0250",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "你",
+    "河",
+    "他",
+    "们"
+   ],
+   "answer": 1,
+   "explain": "“河”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0251",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "树",
+    "们",
+    "他",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“树”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0252",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "们",
+    "你",
+    "吹",
+    "他"
+   ],
+   "answer": 2,
+   "explain": "“吹”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0253",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "江",
+    "海",
+    "他",
+    "河"
+   ],
+   "answer": 2,
+   "explain": "“他”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0254",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "们",
+    "江",
+    "他",
+    "你"
+   ],
+   "answer": 1,
+   "explain": "“江”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0255",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "他",
+    "你",
+    "林",
+    "们"
+   ],
+   "answer": 2,
+   "explain": "“林”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0256",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "们",
+    "你",
+    "吃",
+    "他"
+   ],
+   "answer": 2,
+   "explain": "“吃”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0257",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是单人旁（亻）？",
+   "options": [
+    "海",
+    "江",
+    "们",
+    "河"
+   ],
+   "answer": 2,
+   "explain": "“们”是单人旁（亻）。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0258",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是三点水（氵）？",
+   "options": [
+    "你",
+    "他",
+    "河",
+    "们"
+   ],
+   "answer": 2,
+   "explain": "“河”是三点水（氵）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0259",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是木字旁（木）？",
+   "options": [
+    "他",
+    "根",
+    "们",
+    "你"
+   ],
+   "answer": 1,
+   "explain": "“根”是木字旁（木）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  },
+  {
+   "id": "yw-g1-0260",
+   "pack": "yw-g1-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 1,
+   "type": "choice",
+   "point": "radical_group",
+   "stem": "下面哪个字是口字旁（口）？",
+   "options": [
+    "唱",
+    "们",
+    "他",
+    "你"
+   ],
+   "answer": 0,
+   "explain": "“唱”是口字旁（口）。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "偏旁部首",
+    "一年级上册"
+   ]
+  }
+ ]
+}

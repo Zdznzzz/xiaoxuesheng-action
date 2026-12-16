@@ -1,0 +1,5145 @@
+{
+ "id": "sx-g1-s2",
+ "name": "数学·一年级下册",
+ "subject": "math",
+ "grade": 1,
+ "semester": 2,
+ "batchDefault": 10,
+ "units": [
+  {
+   "id": "u1",
+   "name": "100以内数的认识",
+   "codename": "代号：数位侦测",
+   "count": 55
+  },
+  {
+   "id": "u2",
+   "name": "100以内加减",
+   "codename": "代号：百数推演",
+   "count": 60
+  },
+  {
+   "id": "u3",
+   "name": "认识人民币",
+   "codename": "代号：币值核算",
+   "count": 55
+  },
+  {
+   "id": "u4",
+   "name": "找规律",
+   "codename": "代号：序列识别",
+   "count": 50
+  }
+ ],
+ "questions": [
+  {
+   "id": "sx-g1-s2-0001",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "90 的十位上是几？",
+   "options": [
+    "1",
+    "9",
+    "5",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "90 的十位是 9，个位是 0。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0002",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "6 个十和 3 个一组成的数是多少？",
+   "options": [
+    "64",
+    "72",
+    "63",
+    "53"
+   ],
+   "answer": 2,
+   "explain": "6 个十是 60，3 个一是 3，合起来是 63。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0003",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "43 的十位上是几？",
+   "options": [
+    "2",
+    "4",
+    "9",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "43 的十位是 4，个位是 3。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0004",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "1 个十和 4 个一组成的数是多少？",
+   "options": [
+    "15",
+    "24",
+    "14",
+    "23"
+   ],
+   "answer": 2,
+   "explain": "1 个十是 10，4 个一是 4，合起来是 14。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0005",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "37 的十位上是几？",
+   "options": [
+    "1",
+    "0",
+    "5",
+    "3"
+   ],
+   "answer": 3,
+   "explain": "37 的十位是 3，个位是 7。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0006",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "8 个十和 1 个一组成的数是多少？",
+   "options": [
+    "82",
+    "90",
+    "71",
+    "81"
+   ],
+   "answer": 3,
+   "explain": "8 个十是 80，1 个一是 1，合起来是 81。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0007",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "72 的十位上是几？",
+   "options": [
+    "8",
+    "7",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "72 的十位是 7，个位是 2。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0008",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "8 个十和 5 个一组成的数是多少？",
+   "options": [
+    "84",
+    "75",
+    "85",
+    "86"
+   ],
+   "answer": 2,
+   "explain": "8 个十是 80，5 个一是 5，合起来是 85。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0009",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "86 的十位上是几？",
+   "options": [
+    "8",
+    "2",
+    "3",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "86 的十位是 8，个位是 6。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0010",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "6 个十和 1 个一组成的数是多少？",
+   "options": [
+    "61",
+    "70",
+    "60",
+    "62"
+   ],
+   "answer": 0,
+   "explain": "6 个十是 60，1 个一是 1，合起来是 61。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0011",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "90 的十位上是几？",
+   "options": [
+    "4",
+    "1",
+    "9",
+    "3"
+   ],
+   "answer": 2,
+   "explain": "90 的十位是 9，个位是 0。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0012",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "8 个十和 6 个一组成的数是多少？",
+   "options": [
+    "87",
+    "95",
+    "76",
+    "86"
+   ],
+   "answer": 3,
+   "explain": "8 个十是 80，6 个一是 6，合起来是 86。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0013",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "33 的十位上是几？",
+   "options": [
+    "1",
+    "8",
+    "3",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "33 的十位是 3，个位是 3。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0014",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "6 个十和 6 个一组成的数是多少？",
+   "options": [
+    "66",
+    "75",
+    "67",
+    "56"
+   ],
+   "answer": 0,
+   "explain": "6 个十是 60，6 个一是 6，合起来是 66。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0015",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "50 的十位上是几？",
+   "options": [
+    "3",
+    "6",
+    "5",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "50 的十位是 5，个位是 0。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0016",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "6 个十和 6 个一组成的数是多少？",
+   "options": [
+    "56",
+    "65",
+    "66",
+    "76"
+   ],
+   "answer": 2,
+   "explain": "6 个十是 60，6 个一是 6，合起来是 66。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0017",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "60 的十位上是几？",
+   "options": [
+    "6",
+    "0",
+    "8",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "60 的十位是 6，个位是 0。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0018",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "1 个十和 9 个一组成的数是多少？",
+   "options": [
+    "20",
+    "29",
+    "19",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "1 个十是 10，9 个一是 9，合起来是 19。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0019",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "71 的十位上是几？",
+   "options": [
+    "8",
+    "7",
+    "1",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "71 的十位是 7，个位是 1。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0020",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "6 个十和 4 个一组成的数是多少？",
+   "options": [
+    "65",
+    "64",
+    "74",
+    "63"
+   ],
+   "answer": 1,
+   "explain": "6 个十是 60，4 个一是 4，合起来是 64。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0021",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "21 的十位上是几？",
+   "options": [
+    "1",
+    "4",
+    "9",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "21 的十位是 2，个位是 1。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0022",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "1 个十和 9 个一组成的数是多少？",
+   "options": [
+    "20",
+    "18",
+    "28",
+    "19"
+   ],
+   "answer": 3,
+   "explain": "1 个十是 10，9 个一是 9，合起来是 19。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0023",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "91 的十位上是几？",
+   "options": [
+    "8",
+    "9",
+    "1",
+    "5"
+   ],
+   "answer": 1,
+   "explain": "91 的十位是 9，个位是 1。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0024",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "3 个十和 4 个一组成的数是多少？",
+   "options": [
+    "43",
+    "44",
+    "33",
+    "34"
+   ],
+   "answer": 3,
+   "explain": "3 个十是 30，4 个一是 4，合起来是 34。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0025",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "95 的十位上是几？",
+   "options": [
+    "7",
+    "9",
+    "5",
+    "8"
+   ],
+   "answer": 1,
+   "explain": "95 的十位是 9，个位是 5。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0026",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "3 个十和 0 个一组成的数是多少？",
+   "options": [
+    "40",
+    "30",
+    "29",
+    "39"
+   ],
+   "answer": 1,
+   "explain": "3 个十是 30，0 个一是 0，合起来是 30。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0027",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "65 的十位上是几？",
+   "options": [
+    "4",
+    "8",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "65 的十位是 6，个位是 5。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0028",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "9 个十和 9 个一组成的数是多少？",
+   "options": [
+    "108",
+    "100",
+    "99",
+    "109"
+   ],
+   "answer": 2,
+   "explain": "9 个十是 90，9 个一是 9，合起来是 99。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0029",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "83 的十位上是几？",
+   "options": [
+    "0",
+    "7",
+    "8",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "83 的十位是 8，个位是 3。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0030",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "4 个十和 6 个一组成的数是多少？",
+   "options": [
+    "55",
+    "45",
+    "36",
+    "46"
+   ],
+   "answer": 3,
+   "explain": "4 个十是 40，6 个一是 6，合起来是 46。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0031",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "46 的十位上是几？",
+   "options": [
+    "4",
+    "7",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "46 的十位是 4，个位是 6。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0032",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "7 个十和 8 个一组成的数是多少？",
+   "options": [
+    "88",
+    "77",
+    "78",
+    "79"
+   ],
+   "answer": 2,
+   "explain": "7 个十是 70，8 个一是 8，合起来是 78。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0033",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "52 的十位上是几？",
+   "options": [
+    "8",
+    "9",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "52 的十位是 5，个位是 2。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0034",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "5 个十和 3 个一组成的数是多少？",
+   "options": [
+    "63",
+    "52",
+    "53",
+    "43"
+   ],
+   "answer": 2,
+   "explain": "5 个十是 50，3 个一是 3，合起来是 53。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0035",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "98 的十位上是几？",
+   "options": [
+    "3",
+    "4",
+    "0",
+    "9"
+   ],
+   "answer": 3,
+   "explain": "98 的十位是 9，个位是 8。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0036",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "9 个十和 7 个一组成的数是多少？",
+   "options": [
+    "97",
+    "98",
+    "106",
+    "87"
+   ],
+   "answer": 0,
+   "explain": "9 个十是 90，7 个一是 7，合起来是 97。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0037",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "30 的十位上是几？",
+   "options": [
+    "3",
+    "6",
+    "0",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "30 的十位是 3，个位是 0。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0038",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "7 个十和 7 个一组成的数是多少？",
+   "options": [
+    "78",
+    "86",
+    "76",
+    "77"
+   ],
+   "answer": 3,
+   "explain": "7 个十是 70，7 个一是 7，合起来是 77。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0039",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "79 的十位上是几？",
+   "options": [
+    "0",
+    "5",
+    "7",
+    "4"
+   ],
+   "answer": 2,
+   "explain": "79 的十位是 7，个位是 9。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0040",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "5 个十和 4 个一组成的数是多少？",
+   "options": [
+    "63",
+    "54",
+    "53",
+    "55"
+   ],
+   "answer": 1,
+   "explain": "5 个十是 50，4 个一是 4，合起来是 54。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0041",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "47 的十位上是几？",
+   "options": [
+    "4",
+    "6",
+    "5",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "47 的十位是 4，个位是 7。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0042",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "2 个十和 9 个一组成的数是多少？",
+   "options": [
+    "30",
+    "29",
+    "38",
+    "28"
+   ],
+   "answer": 1,
+   "explain": "2 个十是 20，9 个一是 9，合起来是 29。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0043",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "29 的十位上是几？",
+   "options": [
+    "2",
+    "8",
+    "0",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "29 的十位是 2，个位是 9。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0044",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "2 个十和 5 个一组成的数是多少？",
+   "options": [
+    "25",
+    "26",
+    "34",
+    "24"
+   ],
+   "answer": 0,
+   "explain": "2 个十是 20，5 个一是 5，合起来是 25。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0045",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "57 的十位上是几？",
+   "options": [
+    "6",
+    "0",
+    "2",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "57 的十位是 5，个位是 7。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0046",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "5 个十和 3 个一组成的数是多少？",
+   "options": [
+    "53",
+    "63",
+    "62",
+    "54"
+   ],
+   "answer": 0,
+   "explain": "5 个十是 50，3 个一是 3，合起来是 53。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0047",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "59 的十位上是几？",
+   "options": [
+    "1",
+    "2",
+    "8",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "59 的十位是 5，个位是 9。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0048",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "8 个十和 4 个一组成的数是多少？",
+   "options": [
+    "85",
+    "94",
+    "84",
+    "93"
+   ],
+   "answer": 2,
+   "explain": "8 个十是 80，4 个一是 4，合起来是 84。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0049",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "46 的十位上是几？",
+   "options": [
+    "4",
+    "9",
+    "0",
+    "2"
+   ],
+   "answer": 0,
+   "explain": "46 的十位是 4，个位是 6。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0050",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "7 个十和 7 个一组成的数是多少？",
+   "options": [
+    "86",
+    "77",
+    "76",
+    "87"
+   ],
+   "answer": 1,
+   "explain": "7 个十是 70，7 个一是 7，合起来是 77。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0051",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "35 的十位上是几？",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "9"
+   ],
+   "answer": 1,
+   "explain": "35 的十位是 3，个位是 5。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0052",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "5 个十和 3 个一组成的数是多少？",
+   "options": [
+    "43",
+    "53",
+    "63",
+    "62"
+   ],
+   "answer": 1,
+   "explain": "5 个十是 50，3 个一是 3，合起来是 53。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0053",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "53 的十位上是几？",
+   "options": [
+    "5",
+    "2",
+    "7",
+    "0"
+   ],
+   "answer": 0,
+   "explain": "53 的十位是 5，个位是 3。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0054",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_compose",
+   "stem": "1 个十和 8 个一组成的数是多少？",
+   "options": [
+    "27",
+    "8",
+    "18",
+    "19"
+   ],
+   "answer": 2,
+   "explain": "1 个十是 10，8 个一是 8，合起来是 18。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0055",
+   "pack": "sx-g1-s2",
+   "unit": "u1",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "number_100_tens",
+   "stem": "63 的十位上是几？",
+   "options": [
+    "3",
+    "8",
+    "6",
+    "7"
+   ],
+   "answer": 2,
+   "explain": "63 的十位是 6，个位是 3。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内数的认识",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0056",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "47 + 30 = ?",
+   "answer": "77",
+   "explain": "47 + 30：个位 7 + 0 = 7，结果是 77。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0057",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "55 − 53 = ?",
+   "answer": "2",
+   "explain": "55 − 53：个位 5 − 3，结果是 2。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0058",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "15 + 67 = ?",
+   "answer": "82",
+   "explain": "15 + 67：个位 5 + 7 = 12，结果是 82。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0059",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "32 − 3 = ?",
+   "answer": "29",
+   "explain": "32 − 3：个位 2 − 3（需退位），结果是 29。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0060",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "20 + 60 = ?",
+   "answer": "80",
+   "explain": "20 + 60：个位 0 + 0 = 0，结果是 80。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0061",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "84 − 6 = ?",
+   "answer": "78",
+   "explain": "84 − 6：个位 4 − 6（需退位），结果是 78。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0062",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "31 + 29 = ?",
+   "answer": "60",
+   "explain": "31 + 29：个位 1 + 9 = 10，结果是 60。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0063",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "41 − 16 = ?",
+   "answer": "25",
+   "explain": "41 − 16：个位 1 − 6（需退位），结果是 25。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0064",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "50 + 24 = ?",
+   "answer": "74",
+   "explain": "50 + 24：个位 0 + 4 = 4，结果是 74。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0065",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "29 − 16 = ?",
+   "answer": "13",
+   "explain": "29 − 16：个位 9 − 6，结果是 13。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0066",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "37 + 42 = ?",
+   "answer": "79",
+   "explain": "37 + 42：个位 7 + 2 = 9，结果是 79。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0067",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "97 − 36 = ?",
+   "answer": "61",
+   "explain": "97 − 36：个位 7 − 6，结果是 61。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0068",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "49 + 18 = ?",
+   "answer": "67",
+   "explain": "49 + 18：个位 9 + 8 = 17，结果是 67。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0069",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "50 − 37 = ?",
+   "answer": "13",
+   "explain": "50 − 37：个位 0 − 7（需退位），结果是 13。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0070",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "24 + 31 = ?",
+   "answer": "55",
+   "explain": "24 + 31：个位 4 + 1 = 5，结果是 55。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0071",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "95 − 53 = ?",
+   "answer": "42",
+   "explain": "95 − 53：个位 5 − 3，结果是 42。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0072",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "64 + 32 = ?",
+   "answer": "96",
+   "explain": "64 + 32：个位 4 + 2 = 6，结果是 96。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0073",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "97 − 44 = ?",
+   "answer": "53",
+   "explain": "97 − 44：个位 7 − 4，结果是 53。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0074",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "58 + 6 = ?",
+   "answer": "64",
+   "explain": "58 + 6：个位 8 + 6 = 14，结果是 64。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0075",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "77 − 25 = ?",
+   "answer": "52",
+   "explain": "77 − 25：个位 7 − 5，结果是 52。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0076",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "66 + 23 = ?",
+   "answer": "89",
+   "explain": "66 + 23：个位 6 + 3 = 9，结果是 89。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0077",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "65 − 50 = ?",
+   "answer": "15",
+   "explain": "65 − 50：个位 5 − 0，结果是 15。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0078",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "10 + 32 = ?",
+   "answer": "42",
+   "explain": "10 + 32：个位 0 + 2 = 2，结果是 42。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0079",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "37 − 8 = ?",
+   "answer": "29",
+   "explain": "37 − 8：个位 7 − 8（需退位），结果是 29。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0080",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "52 + 42 = ?",
+   "answer": "94",
+   "explain": "52 + 42：个位 2 + 2 = 4，结果是 94。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0081",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "28 − 18 = ?",
+   "answer": "10",
+   "explain": "28 − 18：个位 8 − 8，结果是 10。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0082",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "42 + 1 = ?",
+   "answer": "43",
+   "explain": "42 + 1：个位 2 + 1 = 3，结果是 43。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0083",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "60 − 31 = ?",
+   "answer": "29",
+   "explain": "60 − 31：个位 0 − 1（需退位），结果是 29。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0084",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "26 + 57 = ?",
+   "answer": "83",
+   "explain": "26 + 57：个位 6 + 7 = 13，结果是 83。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0085",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "69 − 27 = ?",
+   "answer": "42",
+   "explain": "69 − 27：个位 9 − 7，结果是 42。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0086",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "24 + 38 = ?",
+   "answer": "62",
+   "explain": "24 + 38：个位 4 + 8 = 12，结果是 62。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0087",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "61 − 14 = ?",
+   "answer": "47",
+   "explain": "61 − 14：个位 1 − 4（需退位），结果是 47。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0088",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "28 + 25 = ?",
+   "answer": "53",
+   "explain": "28 + 25：个位 8 + 5 = 13，结果是 53。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0089",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "78 − 44 = ?",
+   "answer": "34",
+   "explain": "78 − 44：个位 8 − 4，结果是 34。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0090",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "12 + 7 = ?",
+   "answer": "19",
+   "explain": "12 + 7：个位 2 + 7 = 9，结果是 19。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0091",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "64 − 25 = ?",
+   "answer": "39",
+   "explain": "64 − 25：个位 4 − 5（需退位），结果是 39。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0092",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "78 + 1 = ?",
+   "answer": "79",
+   "explain": "78 + 1：个位 8 + 1 = 9，结果是 79。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0093",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "49 − 36 = ?",
+   "answer": "13",
+   "explain": "49 − 36：个位 9 − 6，结果是 13。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0094",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "36 + 43 = ?",
+   "answer": "79",
+   "explain": "36 + 43：个位 6 + 3 = 9，结果是 79。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0095",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "86 − 1 = ?",
+   "answer": "85",
+   "explain": "86 − 1：个位 6 − 1，结果是 85。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0096",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "55 + 33 = ?",
+   "answer": "88",
+   "explain": "55 + 33：个位 5 + 3 = 8，结果是 88。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0097",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "58 − 27 = ?",
+   "answer": "31",
+   "explain": "58 − 27：个位 8 − 7，结果是 31。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0098",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "51 + 48 = ?",
+   "answer": "99",
+   "explain": "51 + 48：个位 1 + 8 = 9，结果是 99。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0099",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "99 − 24 = ?",
+   "answer": "75",
+   "explain": "99 − 24：个位 9 − 4，结果是 75。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0100",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "44 + 19 = ?",
+   "answer": "63",
+   "explain": "44 + 19：个位 4 + 9 = 13，结果是 63。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0101",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "93 − 35 = ?",
+   "answer": "58",
+   "explain": "93 − 35：个位 3 − 5（需退位），结果是 58。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0102",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "30 + 62 = ?",
+   "answer": "92",
+   "explain": "30 + 62：个位 0 + 2 = 2，结果是 92。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0103",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "57 − 14 = ?",
+   "answer": "43",
+   "explain": "57 − 14：个位 7 − 4，结果是 43。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0104",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "76 + 15 = ?",
+   "answer": "91",
+   "explain": "76 + 15：个位 6 + 5 = 11，结果是 91。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0105",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "68 − 67 = ?",
+   "answer": "1",
+   "explain": "68 − 67：个位 8 − 7，结果是 1。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0106",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "51 + 27 = ?",
+   "answer": "78",
+   "explain": "51 + 27：个位 1 + 7 = 8，结果是 78。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0107",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "35 − 30 = ?",
+   "answer": "5",
+   "explain": "35 − 30：个位 5 − 0，结果是 5。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0108",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "66 + 17 = ?",
+   "answer": "83",
+   "explain": "66 + 17：个位 6 + 7 = 13，结果是 83。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0109",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "91 − 8 = ?",
+   "answer": "83",
+   "explain": "91 − 8：个位 1 − 8（需退位），结果是 83。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0110",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "50 + 24 = ?",
+   "answer": "74",
+   "explain": "50 + 24：个位 0 + 4 = 4，结果是 74。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0111",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "66 − 33 = ?",
+   "answer": "33",
+   "explain": "66 − 33：个位 6 − 3，结果是 33。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0112",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "42 + 37 = ?",
+   "answer": "79",
+   "explain": "42 + 37：个位 2 + 7 = 9，结果是 79。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0113",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "23 − 16 = ?",
+   "answer": "7",
+   "explain": "23 − 16：个位 3 − 6（需退位），结果是 7。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0114",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "add_100",
+   "stem": "59 + 14 = ?",
+   "answer": "73",
+   "explain": "59 + 14：个位 9 + 4 = 13，结果是 73。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "100以内加法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0115",
+   "pack": "sx-g1-s2",
+   "unit": "u2",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "sub_100",
+   "stem": "37 − 29 = ?",
+   "answer": "8",
+   "explain": "37 − 29：个位 7 − 9（需退位），结果是 8。",
+   "difficulty": 1,
+   "input": "numeric_keypad",
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "100以内减法",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0116",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 10 元，应找回多少元？",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "10 − 8 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0117",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 5 元，应找回多少元？",
+   "options": [
+    "3",
+    "4",
+    "2",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "5 − 2 = 3，所以找回 3 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0118",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "8 元 = ? 角",
+   "answer": "80",
+   "explain": "1 元 = 10 角，所以 8 元 = 8 × 10 = 80 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0119",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一本本子要 5 元，付了 10 元，应找回多少元？",
+   "options": [
+    "10",
+    "5",
+    "6",
+    "4"
+   ],
+   "answer": 1,
+   "explain": "10 − 5 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0120",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一支铅笔要 2 元，付了 7 元，应找回多少元？",
+   "options": [
+    "2",
+    "6",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "7 − 2 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0121",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "3 元 = ? 角",
+   "answer": "30",
+   "explain": "1 元 = 10 角，所以 3 元 = 3 × 10 = 30 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0122",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 7 元，应找回多少元？",
+   "options": [
+    "6",
+    "5",
+    "4",
+    "7"
+   ],
+   "answer": 1,
+   "explain": "7 − 2 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0123",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 12 元，应找回多少元？",
+   "options": [
+    "3",
+    "5",
+    "12",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "12 − 8 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0124",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "6 元 = ? 角",
+   "answer": "60",
+   "explain": "1 元 = 10 角，所以 6 元 = 6 × 10 = 60 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0125",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 9 元，应找回多少元？",
+   "options": [
+    "1",
+    "2",
+    "8",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "9 − 8 = 1，所以找回 1 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0126",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一把尺子要 3 元，付了 5 元，应找回多少元？",
+   "options": [
+    "5",
+    "1",
+    "3",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "5 − 3 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0127",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "9 元 = ? 角",
+   "answer": "90",
+   "explain": "1 元 = 10 角，所以 9 元 = 9 × 10 = 90 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0128",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 10 元，应找回多少元？",
+   "options": [
+    "10",
+    "2",
+    "3",
+    "1"
+   ],
+   "answer": 1,
+   "explain": "10 − 8 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0129",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 12 元，应找回多少元？",
+   "options": [
+    "4",
+    "3",
+    "12",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "12 − 8 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0130",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "9 元 = ? 角",
+   "answer": "90",
+   "explain": "1 元 = 10 角，所以 9 元 = 9 × 10 = 90 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0131",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 13 元，应找回多少元？",
+   "options": [
+    "4",
+    "8",
+    "5",
+    "6"
+   ],
+   "answer": 2,
+   "explain": "13 − 8 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0132",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 12 元，应找回多少元？",
+   "options": [
+    "4",
+    "8",
+    "5",
+    "12"
+   ],
+   "answer": 0,
+   "explain": "12 − 8 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0133",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "7 元 = ? 角",
+   "answer": "70",
+   "explain": "1 元 = 10 角，所以 7 元 = 7 × 10 = 70 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0134",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一本本子要 5 元，付了 9 元，应找回多少元？",
+   "options": [
+    "4",
+    "3",
+    "5",
+    "9"
+   ],
+   "answer": 0,
+   "explain": "9 − 5 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0135",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一支铅笔要 2 元，付了 5 元，应找回多少元？",
+   "options": [
+    "3",
+    "2",
+    "5",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "5 − 2 = 3，所以找回 3 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0136",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "1 元 = ? 角",
+   "answer": "10",
+   "explain": "1 元 = 10 角，所以 1 元 = 1 × 10 = 10 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0137",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 6 元，应找回多少元？",
+   "options": [
+    "4",
+    "3",
+    "6",
+    "5"
+   ],
+   "answer": 0,
+   "explain": "6 − 2 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0138",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一把尺子要 3 元，付了 5 元，应找回多少元？",
+   "options": [
+    "5",
+    "3",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "5 − 3 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0139",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "4 元 = ? 角",
+   "answer": "40",
+   "explain": "1 元 = 10 角，所以 4 元 = 4 × 10 = 40 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0140",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 5 元，应找回多少元？",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "2"
+   ],
+   "answer": 1,
+   "explain": "5 − 2 = 3，所以找回 3 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0141",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一把尺子要 3 元，付了 6 元，应找回多少元？",
+   "options": [
+    "3",
+    "2",
+    "4",
+    "6"
+   ],
+   "answer": 0,
+   "explain": "6 − 3 = 3，所以找回 3 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0142",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "6 元 = ? 角",
+   "answer": "60",
+   "explain": "1 元 = 10 角，所以 6 元 = 6 × 10 = 60 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0143",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 13 元，应找回多少元？",
+   "options": [
+    "5",
+    "8",
+    "6",
+    "13"
+   ],
+   "answer": 0,
+   "explain": "13 − 8 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0144",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一把尺子要 3 元，付了 7 元，应找回多少元？",
+   "options": [
+    "7",
+    "5",
+    "3",
+    "4"
+   ],
+   "answer": 3,
+   "explain": "7 − 3 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0145",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "3 元 = ? 角",
+   "answer": "30",
+   "explain": "1 元 = 10 角，所以 3 元 = 3 × 10 = 30 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0146",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 13 元，应找回多少元？",
+   "options": [
+    "5",
+    "13",
+    "6",
+    "8"
+   ],
+   "answer": 0,
+   "explain": "13 − 8 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0147",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一支铅笔要 2 元，付了 7 元，应找回多少元？",
+   "options": [
+    "2",
+    "6",
+    "7",
+    "5"
+   ],
+   "answer": 3,
+   "explain": "7 − 2 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0148",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "5 元 = ? 角",
+   "answer": "50",
+   "explain": "1 元 = 10 角，所以 5 元 = 5 × 10 = 50 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0149",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 7 元，应找回多少元？",
+   "options": [
+    "5",
+    "6",
+    "2",
+    "7"
+   ],
+   "answer": 0,
+   "explain": "7 − 2 = 5，所以找回 5 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0150",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 9 元，应找回多少元？",
+   "options": [
+    "9",
+    "0",
+    "8",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "9 − 8 = 1，所以找回 1 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0151",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "2 元 = ? 角",
+   "answer": "20",
+   "explain": "1 元 = 10 角，所以 2 元 = 2 × 10 = 20 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0152",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 3 元，应找回多少元？",
+   "options": [
+    "2",
+    "1",
+    "0",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "3 − 2 = 1，所以找回 1 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0153",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一本本子要 5 元，付了 9 元，应找回多少元？",
+   "options": [
+    "5",
+    "3",
+    "4",
+    "9"
+   ],
+   "answer": 2,
+   "explain": "9 − 5 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0154",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "1 元 = ? 角",
+   "answer": "10",
+   "explain": "1 元 = 10 角，所以 1 元 = 1 × 10 = 10 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0155",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 10 元，应找回多少元？",
+   "options": [
+    "8",
+    "10",
+    "1",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "10 − 8 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0156",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一支铅笔要 2 元，付了 4 元，应找回多少元？",
+   "options": [
+    "2",
+    "3",
+    "1",
+    "4"
+   ],
+   "answer": 0,
+   "explain": "4 − 2 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0157",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "4 元 = ? 角",
+   "answer": "40",
+   "explain": "1 元 = 10 角，所以 4 元 = 4 × 10 = 40 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0158",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一本本子要 5 元，付了 9 元，应找回多少元？",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "9"
+   ],
+   "answer": 1,
+   "explain": "9 − 5 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0159",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一块橡皮要 1 元，付了 3 元，应找回多少元？",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "3 − 1 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0160",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "2 元 = ? 角",
+   "answer": "20",
+   "explain": "1 元 = 10 角，所以 2 元 = 2 × 10 = 20 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0161",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 11 元，应找回多少元？",
+   "options": [
+    "2",
+    "3",
+    "8",
+    "11"
+   ],
+   "answer": 1,
+   "explain": "11 − 8 = 3，所以找回 3 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0162",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 3 元，应找回多少元？",
+   "options": [
+    "3",
+    "1",
+    "2",
+    "0"
+   ],
+   "answer": 1,
+   "explain": "3 − 2 = 1，所以找回 1 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0163",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "1 元 = ? 角",
+   "answer": "10",
+   "explain": "1 元 = 10 角，所以 1 元 = 1 × 10 = 10 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0164",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 9 元，应找回多少元？",
+   "options": [
+    "9",
+    "2",
+    "0",
+    "1"
+   ],
+   "answer": 3,
+   "explain": "9 − 8 = 1，所以找回 1 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0165",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一把尺子要 3 元，付了 7 元，应找回多少元？",
+   "options": [
+    "7",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "explain": "7 − 3 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0166",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "5 元 = ? 角",
+   "answer": "50",
+   "explain": "1 元 = 10 角，所以 5 元 = 5 × 10 = 50 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0167",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一瓶水要 2 元，付了 3 元，应找回多少元？",
+   "options": [
+    "3",
+    "0",
+    "1",
+    "2"
+   ],
+   "answer": 2,
+   "explain": "3 − 2 = 1，所以找回 1 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0168",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一个面包要 8 元，付了 12 元，应找回多少元？",
+   "options": [
+    "8",
+    "4",
+    "5",
+    "3"
+   ],
+   "answer": 1,
+   "explain": "12 − 8 = 4，所以找回 4 元。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0169",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "calc",
+   "point": "yuan_jiao",
+   "stem": "2 元 = ? 角",
+   "answer": "20",
+   "explain": "1 元 = 10 角，所以 2 元 = 2 × 10 = 20 角。",
+   "difficulty": 2,
+   "input": "numeric_keypad",
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0170",
+   "pack": "sx-g1-s2",
+   "unit": "u3",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "change_calc",
+   "stem": "买一本本子要 5 元，付了 7 元，应找回多少元？",
+   "options": [
+    "5",
+    "3",
+    "7",
+    "2"
+   ],
+   "answer": 3,
+   "explain": "7 − 5 = 2，所以找回 2 元。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "认识人民币",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0171",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "7、12、17、22、（　）",
+   "options": [
+    "27",
+    "28",
+    "26",
+    "22"
+   ],
+   "answer": 0,
+   "explain": "每次加 5：22 + 5 = 27。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0172",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "39、37、35、33、（　）",
+   "options": [
+    "33",
+    "31",
+    "30",
+    "29"
+   ],
+   "answer": 1,
+   "explain": "每次减 2：33 − 2 = 31。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0173",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○○△○○△○（　）",
+   "options": [
+    "○",
+    "☆",
+    "□",
+    "△"
+   ],
+   "answer": 0,
+   "explain": "规律是「两个圆一个三角」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0174",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "6、8、10、12、（　）",
+   "options": [
+    "13",
+    "15",
+    "16",
+    "14"
+   ],
+   "answer": 3,
+   "explain": "每次加 2：12 + 2 = 14。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0175",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "32、28、24、20、（　）",
+   "options": [
+    "15",
+    "17",
+    "12",
+    "16"
+   ],
+   "answer": 3,
+   "explain": "每次减 4：20 − 4 = 16。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0176",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "□△□△□（　）",
+   "options": [
+    "□",
+    "○",
+    "☆",
+    "△"
+   ],
+   "answer": 3,
+   "explain": "规律是「方、三角」交替，接下来该填「△」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0177",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "16、18、20、22、（　）",
+   "options": [
+    "23",
+    "26",
+    "24",
+    "25"
+   ],
+   "answer": 2,
+   "explain": "每次加 2：22 + 2 = 24。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0178",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "38、35、32、29、（　）",
+   "options": [
+    "23",
+    "29",
+    "27",
+    "26"
+   ],
+   "answer": 3,
+   "explain": "每次减 3：29 − 3 = 26。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0179",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○○△○○△○（　）",
+   "options": [
+    "△",
+    "☆",
+    "○",
+    "□"
+   ],
+   "answer": 2,
+   "explain": "规律是「两个圆一个三角」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0180",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "8、13、18、23、（　）",
+   "options": [
+    "29",
+    "27",
+    "28",
+    "23"
+   ],
+   "answer": 2,
+   "explain": "每次加 5：23 + 5 = 28。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0181",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "23、21、19、17、（　）",
+   "options": [
+    "14",
+    "17",
+    "13",
+    "15"
+   ],
+   "answer": 3,
+   "explain": "每次减 2：17 − 2 = 15。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0182",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "□△□△□（　）",
+   "options": [
+    "△",
+    "□",
+    "○",
+    "☆"
+   ],
+   "answer": 0,
+   "explain": "规律是「方、三角」交替，接下来该填「△」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0183",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "5、8、11、14、（　）",
+   "options": [
+    "17",
+    "18",
+    "16",
+    "20"
+   ],
+   "answer": 0,
+   "explain": "每次加 3：14 + 3 = 17。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0184",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "30、28、26、24、（　）",
+   "options": [
+    "22",
+    "24",
+    "20",
+    "23"
+   ],
+   "answer": 0,
+   "explain": "每次减 2：24 − 2 = 22。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0185",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "△△○△△（　）",
+   "options": [
+    "☆",
+    "△",
+    "□",
+    "○"
+   ],
+   "answer": 3,
+   "explain": "规律是「两个三角一个圆」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0186",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "16、18、20、22、（　）",
+   "options": [
+    "26",
+    "23",
+    "25",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "每次加 2：22 + 2 = 24。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0187",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "39、34、29、24、（　）",
+   "options": [
+    "18",
+    "24",
+    "20",
+    "19"
+   ],
+   "answer": 3,
+   "explain": "每次减 5：24 − 5 = 19。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0188",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "□△□△□（　）",
+   "options": [
+    "△",
+    "□",
+    "○",
+    "☆"
+   ],
+   "answer": 0,
+   "explain": "规律是「方、三角」交替，接下来该填「△」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0189",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "8、10、12、14、（　）",
+   "options": [
+    "15",
+    "16",
+    "17",
+    "14"
+   ],
+   "answer": 1,
+   "explain": "每次加 2：14 + 2 = 16。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0190",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "21、17、13、9、（　）",
+   "options": [
+    "5",
+    "4",
+    "6",
+    "1"
+   ],
+   "answer": 0,
+   "explain": "每次减 4：9 − 4 = 5。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0191",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○□○□○（　）",
+   "options": [
+    "☆",
+    "△",
+    "○",
+    "□"
+   ],
+   "answer": 3,
+   "explain": "规律是「圆、方」交替，接下来该填「□」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0192",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "11、15、19、23、（　）",
+   "options": [
+    "23",
+    "26",
+    "31",
+    "27"
+   ],
+   "answer": 3,
+   "explain": "每次加 4：23 + 4 = 27。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0193",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "31、28、25、22、（　）",
+   "options": [
+    "20",
+    "19",
+    "16",
+    "18"
+   ],
+   "answer": 1,
+   "explain": "每次减 3：22 − 3 = 19。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0194",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○○△○○△○（　）",
+   "options": [
+    "□",
+    "△",
+    "○",
+    "☆"
+   ],
+   "answer": 2,
+   "explain": "规律是「两个圆一个三角」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0195",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "3、5、7、9、（　）",
+   "options": [
+    "12",
+    "11",
+    "10",
+    "9"
+   ],
+   "answer": 1,
+   "explain": "每次加 2：9 + 2 = 11。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0196",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "32、30、28、26、（　）",
+   "options": [
+    "25",
+    "23",
+    "26",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "每次减 2：26 − 2 = 24。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0197",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○□○□○（　）",
+   "options": [
+    "○",
+    "△",
+    "☆",
+    "□"
+   ],
+   "answer": 3,
+   "explain": "规律是「圆、方」交替，接下来该填「□」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0198",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "10、15、20、25、（　）",
+   "options": [
+    "31",
+    "29",
+    "25",
+    "30"
+   ],
+   "answer": 3,
+   "explain": "每次加 5：25 + 5 = 30。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0199",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "35、31、27、23、（　）",
+   "options": [
+    "18",
+    "19",
+    "15",
+    "20"
+   ],
+   "answer": 1,
+   "explain": "每次减 4：23 − 4 = 19。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0200",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○○△○○△○（　）",
+   "options": [
+    "□",
+    "☆",
+    "△",
+    "○"
+   ],
+   "answer": 3,
+   "explain": "规律是「两个圆一个三角」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0201",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "16、18、20、22、（　）",
+   "options": [
+    "26",
+    "24",
+    "25",
+    "22"
+   ],
+   "answer": 1,
+   "explain": "每次加 2：22 + 2 = 24。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0202",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "36、34、32、30、（　）",
+   "options": [
+    "26",
+    "28",
+    "27",
+    "29"
+   ],
+   "answer": 1,
+   "explain": "每次减 2：30 − 2 = 28。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0203",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "△△○△△（　）",
+   "options": [
+    "□",
+    "○",
+    "☆",
+    "△"
+   ],
+   "answer": 1,
+   "explain": "规律是「两个三角一个圆」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0204",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "20、23、26、29、（　）",
+   "options": [
+    "31",
+    "33",
+    "35",
+    "32"
+   ],
+   "answer": 3,
+   "explain": "每次加 3：29 + 3 = 32。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0205",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "26、24、22、20、（　）",
+   "options": [
+    "18",
+    "17",
+    "16",
+    "19"
+   ],
+   "answer": 0,
+   "explain": "每次减 2：20 − 2 = 18。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0206",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "△△○△△（　）",
+   "options": [
+    "○",
+    "□",
+    "☆",
+    "△"
+   ],
+   "answer": 0,
+   "explain": "规律是「两个三角一个圆」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0207",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "20、22、24、26、（　）",
+   "options": [
+    "28",
+    "26",
+    "27",
+    "29"
+   ],
+   "answer": 0,
+   "explain": "每次加 2：26 + 2 = 28。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0208",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "40、36、32、28、（　）",
+   "options": [
+    "25",
+    "23",
+    "20",
+    "24"
+   ],
+   "answer": 3,
+   "explain": "每次减 4：28 − 4 = 24。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0209",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "△△○△△（　）",
+   "options": [
+    "△",
+    "□",
+    "○",
+    "☆"
+   ],
+   "answer": 2,
+   "explain": "规律是「两个三角一个圆」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0210",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "15、18、21、24、（　）",
+   "options": [
+    "27",
+    "26",
+    "24",
+    "28"
+   ],
+   "answer": 0,
+   "explain": "每次加 3：24 + 3 = 27。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0211",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "20、18、16、14、（　）",
+   "options": [
+    "14",
+    "13",
+    "12",
+    "11"
+   ],
+   "answer": 2,
+   "explain": "每次减 2：14 − 2 = 12。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0212",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○○△○○△○（　）",
+   "options": [
+    "○",
+    "△",
+    "☆",
+    "□"
+   ],
+   "answer": 0,
+   "explain": "规律是「两个圆一个三角」循环，接下来该填「○」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0213",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "19、24、29、34、（　）",
+   "options": [
+    "34",
+    "39",
+    "44",
+    "38"
+   ],
+   "answer": 1,
+   "explain": "每次加 5：34 + 5 = 39。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0214",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "20、16、12、8、（　）",
+   "options": [
+    "4",
+    "8",
+    "5",
+    "3"
+   ],
+   "answer": 0,
+   "explain": "每次减 4：8 − 4 = 4。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0215",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "○□○□○（　）",
+   "options": [
+    "☆",
+    "□",
+    "○",
+    "△"
+   ],
+   "answer": 1,
+   "explain": "规律是「圆、方」交替，接下来该填「□」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0216",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "13、17、21、25、（　）",
+   "options": [
+    "29",
+    "28",
+    "30",
+    "25"
+   ],
+   "answer": 0,
+   "explain": "每次加 4：25 + 4 = 29。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0217",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "35、33、31、29、（　）",
+   "options": [
+    "28",
+    "27",
+    "25",
+    "26"
+   ],
+   "answer": 1,
+   "explain": "每次减 2：29 − 2 = 27。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0218",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_shape",
+   "stem": "□△□△□（　）",
+   "options": [
+    "☆",
+    "○",
+    "△",
+    "□"
+   ],
+   "answer": 2,
+   "explain": "规律是「方、三角」交替，接下来该填「△」。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0219",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "9、13、17、21、（　）",
+   "options": [
+    "29",
+    "24",
+    "25",
+    "21"
+   ],
+   "answer": 2,
+   "explain": "每次加 4：21 + 4 = 25。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  },
+  {
+   "id": "sx-g1-s2-0220",
+   "pack": "sx-g1-s2",
+   "unit": "u4",
+   "subject": "math",
+   "grade": 1,
+   "type": "choice",
+   "point": "pattern_number",
+   "stem": "31、27、23、19、（　）",
+   "options": [
+    "16",
+    "19",
+    "15",
+    "14"
+   ],
+   "answer": 2,
+   "explain": "每次减 4：19 − 4 = 15。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "找规律",
+    "一年级下册"
+   ]
+  }
+ ]
+}

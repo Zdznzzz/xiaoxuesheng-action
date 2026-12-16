@@ -1,0 +1,6648 @@
+{
+ "id": "yw-g2-s2",
+ "name": "语文·二年级下册",
+ "subject": "chinese",
+ "grade": 2,
+ "semester": 2,
+ "batchDefault": 5,
+ "units": [
+  {
+   "id": "u1",
+   "name": "识字",
+   "codename": "代号：字库纵深",
+   "count": 44
+  },
+  {
+   "id": "u2",
+   "name": "多音字",
+   "codename": "代号：异读识别",
+   "count": 44
+  },
+  {
+   "id": "u3",
+   "name": "成语启蒙",
+   "codename": "代号：成语解码",
+   "count": 44
+  },
+  {
+   "id": "u4",
+   "name": "句子仿写",
+   "codename": "代号：句式复刻",
+   "count": 44
+  },
+  {
+   "id": "u5",
+   "name": "看图写话",
+   "codename": "代号：图意研判",
+   "count": 44
+  },
+  {
+   "id": "u6",
+   "name": "古诗",
+   "codename": "代号：诗文校验",
+   "count": 44
+  }
+ ],
+ "questions": [
+  {
+   "id": "yw-g2-s2-0001",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“脱”读音正确的是哪个？",
+   "options": [
+    "lè",
+    "liǔ",
+    "dì",
+    "tuō"
+   ],
+   "answer": 3,
+   "explain": "“脱”读 tuō。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0002",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“冰”读音正确的是哪个？",
+   "options": [
+    "bīng",
+    "jú",
+    "dòng",
+    "làn"
+   ],
+   "answer": 0,
+   "explain": "“冰”读 bīng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0003",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“溪”读音正确的是哪个？",
+   "options": [
+    "làn",
+    "càn",
+    "shū",
+    "xī"
+   ],
+   "answer": 3,
+   "explain": "“溪”读 xī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0004",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“棉”读音正确的是哪个？",
+   "options": [
+    "dù",
+    "lǐ",
+    "juān",
+    "mián"
+   ],
+   "answer": 3,
+   "explain": "“棉”读 mián。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0005",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“探”读音正确的是哪个？",
+   "options": [
+    "wū",
+    "lǐ",
+    "léi",
+    "tàn"
+   ],
+   "answer": 3,
+   "explain": "“探”读 tàn。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0006",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“摇”读音正确的是哪个？",
+   "options": [
+    "léi",
+    "mí",
+    "yáo",
+    "zhī"
+   ],
+   "answer": 2,
+   "explain": "“摇”读 yáo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0007",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“野”读音正确的是哪个？",
+   "options": [
+    "mián",
+    "jiě",
+    "shū",
+    "yě"
+   ],
+   "answer": 3,
+   "explain": "“野”读 yě。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0008",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“芽”读音正确的是哪个？",
+   "options": [
+    "shū",
+    "duī",
+    "yá",
+    "wū"
+   ],
+   "answer": 2,
+   "explain": "“芽”读 yá。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0009",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“解”读音正确的是哪个？",
+   "options": [
+    "tàn",
+    "jiě",
+    "yuán",
+    "yóu"
+   ],
+   "answer": 1,
+   "explain": "“解”读 jiě。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0010",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“冻”读音正确的是哪个？",
+   "options": [
+    "zhī",
+    "xī",
+    "làn",
+    "dòng"
+   ],
+   "answer": 3,
+   "explain": "“冻”读 dòng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0011",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“柳”读音正确的是哪个？",
+   "options": [
+    "dī",
+    "liǔ",
+    "jú",
+    "duī"
+   ],
+   "answer": 1,
+   "explain": "“柳”读 liǔ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0012",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“枝”读音正确的是哪个？",
+   "options": [
+    "zhī",
+    "jié",
+    "mí",
+    "fēng"
+   ],
+   "answer": 0,
+   "explain": "“枝”读 zhī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0013",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“杜”读音正确的是哪个？",
+   "options": [
+    "fēng",
+    "xī",
+    "dù",
+    "rán"
+   ],
+   "answer": 2,
+   "explain": "“杜”读 dù。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0014",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“鹃”读音正确的是哪个？",
+   "options": [
+    "jiě",
+    "liǔ",
+    "juān",
+    "lè"
+   ],
+   "answer": 2,
+   "explain": "“鹃”读 juān。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0015",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“郵”读音正确的是哪个？",
+   "options": [
+    "yóu",
+    "mí",
+    "lǐ",
+    "xiá"
+   ],
+   "answer": 0,
+   "explain": "“郵”读 yóu。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0016",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“递”读音正确的是哪个？",
+   "options": [
+    "dì",
+    "kuài",
+    "yě",
+    "shí"
+   ],
+   "answer": 0,
+   "explain": "“递”读 dì。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0017",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“员”读音正确的是哪个？",
+   "options": [
+    "xǐng",
+    "yuán",
+    "dù",
+    "quán"
+   ],
+   "answer": 1,
+   "explain": "“员”读 yuán。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0018",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“原”读音正确的是哪个？",
+   "options": [
+    "jiě",
+    "dù",
+    "yuán",
+    "tuō"
+   ],
+   "answer": 2,
+   "explain": "“原”读 yuán。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0019",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“堆”读音正确的是哪个？",
+   "options": [
+    "liǔ",
+    "quán",
+    "duī",
+    "léi"
+   ],
+   "answer": 2,
+   "explain": "“堆”读 duī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0020",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“礼”读音正确的是哪个？",
+   "options": [
+    "yá",
+    "lǐ",
+    "léi",
+    "tuō"
+   ],
+   "answer": 1,
+   "explain": "“礼”读 lǐ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0021",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“邮”读音正确的是哪个？",
+   "options": [
+    "yóu",
+    "liǔ",
+    "tuō",
+    "càn"
+   ],
+   "answer": 0,
+   "explain": "“邮”读 yóu。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0022",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“局”读音正确的是哪个？",
+   "options": [
+    "léi",
+    "wū",
+    "jú",
+    "lǐ"
+   ],
+   "answer": 2,
+   "explain": "“局”读 jú。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0023",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“快”读音正确的是哪个？",
+   "options": [
+    "yáo",
+    "xǐng",
+    "yuán",
+    "kuài"
+   ],
+   "answer": 3,
+   "explain": "“快”读 kuài。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0024",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“乐”读音正确的是哪个？",
+   "options": [
+    "jú",
+    "làn",
+    "lè",
+    "xī"
+   ],
+   "answer": 2,
+   "explain": "“乐”读 lè。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0025",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“醒”读音正确的是哪个？",
+   "options": [
+    "jiě",
+    "léi",
+    "xǐng",
+    "dì"
+   ],
+   "answer": 2,
+   "explain": "“醒”读 xǐng。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0026",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“雷”读音正确的是哪个？",
+   "options": [
+    "zhī",
+    "jú",
+    "xī",
+    "léi"
+   ],
+   "answer": 3,
+   "explain": "“雷”读 léi。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0027",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“锋”读音正确的是哪个？",
+   "options": [
+    "rán",
+    "xī",
+    "fēng",
+    "mián"
+   ],
+   "answer": 2,
+   "explain": "“锋”读 fēng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0028",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“叔”读音正确的是哪个？",
+   "options": [
+    "yuán",
+    "shū",
+    "liǔ",
+    "dòng"
+   ],
+   "answer": 1,
+   "explain": "“叔”读 shū。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0029",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“屋”读音正确的是哪个？",
+   "options": [
+    "yě",
+    "wū",
+    "mí",
+    "yóu"
+   ],
+   "answer": 1,
+   "explain": "“屋”读 wū。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0030",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“滴”读音正确的是哪个？",
+   "options": [
+    "càn",
+    "dī",
+    "yě",
+    "fēng"
+   ],
+   "answer": 1,
+   "explain": "“滴”读 dī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0031",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“泉”读音正确的是哪个？",
+   "options": [
+    "liǔ",
+    "lǐ",
+    "léi",
+    "quán"
+   ],
+   "answer": 3,
+   "explain": "“泉”读 quán。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0032",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“瓦”读音正确的是哪个？",
+   "options": [
+    "wǎ",
+    "rán",
+    "mián",
+    "xiá"
+   ],
+   "answer": 0,
+   "explain": "“瓦”读 wǎ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0033",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“泉”读音正确的是哪个？",
+   "options": [
+    "quán",
+    "yuán",
+    "fēng",
+    "mí"
+   ],
+   "answer": 0,
+   "explain": "“泉”读 quán。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0034",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“然”读音正确的是哪个？",
+   "options": [
+    "kuài",
+    "yuán",
+    "yáo",
+    "rán"
+   ],
+   "answer": 3,
+   "explain": "“然”读 rán。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0035",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“结”读音正确的是哪个？",
+   "options": [
+    "jiě",
+    "jié",
+    "mián",
+    "duī"
+   ],
+   "answer": 1,
+   "explain": "“结”读 jié。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0036",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“实”读音正确的是哪个？",
+   "options": [
+    "liǔ",
+    "mián",
+    "yuán",
+    "shí"
+   ],
+   "answer": 3,
+   "explain": "“实”读 shí。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0037",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“灿”读音正确的是哪个？",
+   "options": [
+    "léi",
+    "yá",
+    "càn",
+    "lǐ"
+   ],
+   "answer": 2,
+   "explain": "“灿”读 càn。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0038",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“烂”读音正确的是哪个？",
+   "options": [
+    "mí",
+    "làn",
+    "fēng",
+    "wū"
+   ],
+   "answer": 1,
+   "explain": "“烂”读 làn。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0039",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“朝”读音正确的是哪个？",
+   "options": [
+    "zhāo",
+    "kuài",
+    "yě",
+    "zhī"
+   ],
+   "answer": 0,
+   "explain": "“朝”读 zhāo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0040",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“霞”读音正确的是哪个？",
+   "options": [
+    "léi",
+    "wǎ",
+    "zhī",
+    "xiá"
+   ],
+   "answer": 3,
+   "explain": "“霞”读 xiá。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0041",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“夕”读音正确的是哪个？",
+   "options": [
+    "yáo",
+    "lè",
+    "yě",
+    "xī"
+   ],
+   "answer": 3,
+   "explain": "“夕”读 xī。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0042",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“岭”读音正确的是哪个？",
+   "options": [
+    "lǐng",
+    "yóu",
+    "juān",
+    "dòng"
+   ],
+   "answer": 0,
+   "explain": "“岭”读 lǐng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0043",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“峰”读音正确的是哪个？",
+   "options": [
+    "mián",
+    "dù",
+    "fēng",
+    "càn"
+   ],
+   "answer": 2,
+   "explain": "“峰”读 fēng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0044",
+   "pack": "yw-g2-s2",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s2",
+   "stem": "“迷”读音正确的是哪个？",
+   "options": [
+    "yáo",
+    "mí",
+    "yuán",
+    "xǐng"
+   ],
+   "answer": 1,
+   "explain": "“迷”读 mí。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0045",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“数数”中的“数”读什么？",
+   "options": [
+    "shǎo",
+    "cháng",
+    "lè",
+    "shǔ"
+   ],
+   "answer": 3,
+   "explain": "“数数”里“数”读 shǔ；另一个读音是 shù（数学）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0046",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“数数”中的“数”读什么？",
+   "options": [
+    "shǔ",
+    "shù",
+    "hǎo",
+    "dà"
+   ],
+   "answer": 0,
+   "explain": "“数数”里“数”读 shǔ；另一个读音是 shù（数学）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0047",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“快乐”中的“乐”读什么？",
+   "options": [
+    "hǎo",
+    "lè",
+    "yuè",
+    "zhǒng"
+   ],
+   "answer": 1,
+   "explain": "“快乐”里“乐”读 lè；另一个读音是 yuè（音乐）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0048",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“长大”中的“长”读什么？",
+   "options": [
+    "cháng",
+    "lè",
+    "fā",
+    "zhǎng"
+   ],
+   "answer": 3,
+   "explain": "“长大”里“长”读 zhǎng；另一个读音是 cháng（长短）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0049",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“行走”中的“行”读什么？",
+   "options": [
+    "fā",
+    "xíng",
+    "zhǒng",
+    "shǎo"
+   ],
+   "answer": 1,
+   "explain": "“行走”里“行”读 xíng；另一个读音是 háng（银行）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0050",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“归还”中的“还”读什么？",
+   "options": [
+    "cháng",
+    "fā",
+    "hái",
+    "huán"
+   ],
+   "answer": 3,
+   "explain": "“归还”里“还”读 huán；另一个读音是 hái（还有）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0051",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“长短”中的“长”读什么？",
+   "options": [
+    "lè",
+    "cháng",
+    "zhǎng",
+    "xíng"
+   ],
+   "answer": 1,
+   "explain": "“长短”里“长”读 cháng；另一个读音是 zhǎng（长大）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0052",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“爱好”中的“好”读什么？",
+   "options": [
+    "hǎo",
+    "dà",
+    "hào",
+    "xíng"
+   ],
+   "answer": 2,
+   "explain": "“爱好”里“好”读 hào；另一个读音是 hǎo（好人）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0053",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“爱好”中的“好”读什么？",
+   "options": [
+    "fā",
+    "xíng",
+    "dà",
+    "hào"
+   ],
+   "answer": 3,
+   "explain": "“爱好”里“好”读 hào；另一个读音是 hǎo（好人）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0054",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种树”中的“种”读什么？",
+   "options": [
+    "zhòng",
+    "hǎo",
+    "cháng",
+    "shǎo"
+   ],
+   "answer": 0,
+   "explain": "“种树”里“种”读 zhòng；另一个读音是 zhǒng（种子）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0055",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“多少”中的“少”读什么？",
+   "options": [
+    "fā",
+    "shǎo",
+    "zhǒng",
+    "xíng"
+   ],
+   "answer": 1,
+   "explain": "“多少”里“少”读 shǎo；另一个读音是 shào（少年）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0056",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“数数”中的“数”读什么？",
+   "options": [
+    "hái",
+    "shù",
+    "zhǒng",
+    "shǔ"
+   ],
+   "answer": 3,
+   "explain": "“数数”里“数”读 shǔ；另一个读音是 shù（数学）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0057",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“头发”中的“发”读什么？",
+   "options": [
+    "xíng",
+    "fà",
+    "shǔ",
+    "cháng"
+   ],
+   "answer": 1,
+   "explain": "“头发”里“发”读 fà；另一个读音是 fā（发现）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0058",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“大夫”中的“大”读什么？",
+   "options": [
+    "dài",
+    "shǔ",
+    "xíng",
+    "cháng"
+   ],
+   "answer": 0,
+   "explain": "“大夫”里“大”读 dài；另一个读音是 dà（大小）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0059",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“长大”中的“长”读什么？",
+   "options": [
+    "hái",
+    "cháng",
+    "hǎo",
+    "zhǎng"
+   ],
+   "answer": 3,
+   "explain": "“长大”里“长”读 zhǎng；另一个读音是 cháng（长短）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0060",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“银行”中的“行”读什么？",
+   "options": [
+    "hái",
+    "zhǒng",
+    "dà",
+    "háng"
+   ],
+   "answer": 3,
+   "explain": "“银行”里“行”读 háng；另一个读音是 xíng（行走）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0061",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种子”中的“种”读什么？",
+   "options": [
+    "zhǒng",
+    "hái",
+    "zhòng",
+    "fā"
+   ],
+   "answer": 0,
+   "explain": "“种子”里“种”读 zhǒng；另一个读音是 zhòng（种树）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0062",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“银行”中的“行”读什么？",
+   "options": [
+    "fā",
+    "shǔ",
+    "háng",
+    "shǎo"
+   ],
+   "answer": 2,
+   "explain": "“银行”里“行”读 háng；另一个读音是 xíng（行走）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0063",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“多少”中的“少”读什么？",
+   "options": [
+    "xíng",
+    "lè",
+    "shào",
+    "shǎo"
+   ],
+   "answer": 3,
+   "explain": "“多少”里“少”读 shǎo；另一个读音是 shào（少年）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0064",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“长短”中的“长”读什么？",
+   "options": [
+    "cháng",
+    "zhǒng",
+    "shǎo",
+    "dà"
+   ],
+   "answer": 0,
+   "explain": "“长短”里“长”读 cháng；另一个读音是 zhǎng（长大）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0065",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“大小”中的“大”读什么？",
+   "options": [
+    "cháng",
+    "hái",
+    "shǔ",
+    "dà"
+   ],
+   "answer": 3,
+   "explain": "“大小”里“大”读 dà；另一个读音是 dài（大夫）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0066",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“长短”中的“长”读什么？",
+   "options": [
+    "zhǎng",
+    "hǎo",
+    "zhǒng",
+    "cháng"
+   ],
+   "answer": 3,
+   "explain": "“长短”里“长”读 cháng；另一个读音是 zhǎng（长大）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0067",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“长大”中的“长”读什么？",
+   "options": [
+    "shǎo",
+    "zhǎng",
+    "lè",
+    "xíng"
+   ],
+   "answer": 1,
+   "explain": "“长大”里“长”读 zhǎng；另一个读音是 cháng（长短）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0068",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“银行”中的“行”读什么？",
+   "options": [
+    "háng",
+    "hái",
+    "shǎo",
+    "hǎo"
+   ],
+   "answer": 0,
+   "explain": "“银行”里“行”读 háng；另一个读音是 xíng（行走）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0069",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“数学”中的“数”读什么？",
+   "options": [
+    "zhǒng",
+    "shù",
+    "shǔ",
+    "fā"
+   ],
+   "answer": 1,
+   "explain": "“数学”里“数”读 shù；另一个读音是 shǔ（数数）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0070",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“还有”中的“还”读什么？",
+   "options": [
+    "hái",
+    "zhǒng",
+    "cháng",
+    "shǎo"
+   ],
+   "answer": 0,
+   "explain": "“还有”里“还”读 hái；另一个读音是 huán（归还）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0071",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种子”中的“种”读什么？",
+   "options": [
+    "zhǒng",
+    "zhòng",
+    "cháng",
+    "hǎo"
+   ],
+   "answer": 0,
+   "explain": "“种子”里“种”读 zhǒng；另一个读音是 zhòng（种树）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0072",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种树”中的“种”读什么？",
+   "options": [
+    "lè",
+    "shǔ",
+    "zhòng",
+    "hǎo"
+   ],
+   "answer": 2,
+   "explain": "“种树”里“种”读 zhòng；另一个读音是 zhǒng（种子）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0073",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“行走”中的“行”读什么？",
+   "options": [
+    "dà",
+    "hǎo",
+    "xíng",
+    "hái"
+   ],
+   "answer": 2,
+   "explain": "“行走”里“行”读 xíng；另一个读音是 háng（银行）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0074",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“归还”中的“还”读什么？",
+   "options": [
+    "hái",
+    "fā",
+    "huán",
+    "lè"
+   ],
+   "answer": 2,
+   "explain": "“归还”里“还”读 huán；另一个读音是 hái（还有）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0075",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“银行”中的“行”读什么？",
+   "options": [
+    "xíng",
+    "háng",
+    "shǔ",
+    "hái"
+   ],
+   "answer": 1,
+   "explain": "“银行”里“行”读 háng；另一个读音是 xíng（行走）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0076",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“音乐”中的“乐”读什么？",
+   "options": [
+    "lè",
+    "shǔ",
+    "yuè",
+    "zhǒng"
+   ],
+   "answer": 2,
+   "explain": "“音乐”里“乐”读 yuè；另一个读音是 lè（快乐）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0077",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“头发”中的“发”读什么？",
+   "options": [
+    "fà",
+    "cháng",
+    "shǔ",
+    "zhǒng"
+   ],
+   "answer": 0,
+   "explain": "“头发”里“发”读 fà；另一个读音是 fā（发现）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0078",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“大小”中的“大”读什么？",
+   "options": [
+    "fā",
+    "dà",
+    "hǎo",
+    "hái"
+   ],
+   "answer": 1,
+   "explain": "“大小”里“大”读 dà；另一个读音是 dài（大夫）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0079",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种子”中的“种”读什么？",
+   "options": [
+    "shǎo",
+    "zhǒng",
+    "hái",
+    "cháng"
+   ],
+   "answer": 1,
+   "explain": "“种子”里“种”读 zhǒng；另一个读音是 zhòng（种树）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0080",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“少年”中的“少”读什么？",
+   "options": [
+    "xíng",
+    "shào",
+    "hái",
+    "zhǒng"
+   ],
+   "answer": 1,
+   "explain": "“少年”里“少”读 shào；另一个读音是 shǎo（多少）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0081",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“大夫”中的“大”读什么？",
+   "options": [
+    "fā",
+    "dài",
+    "hái",
+    "shǔ"
+   ],
+   "answer": 1,
+   "explain": "“大夫”里“大”读 dài；另一个读音是 dà（大小）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0082",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“归还”中的“还”读什么？",
+   "options": [
+    "xíng",
+    "huán",
+    "fā",
+    "hái"
+   ],
+   "answer": 1,
+   "explain": "“归还”里“还”读 huán；另一个读音是 hái（还有）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0083",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“快乐”中的“乐”读什么？",
+   "options": [
+    "shǎo",
+    "lè",
+    "zhǒng",
+    "cháng"
+   ],
+   "answer": 1,
+   "explain": "“快乐”里“乐”读 lè；另一个读音是 yuè（音乐）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0084",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“行走”中的“行”读什么？",
+   "options": [
+    "xíng",
+    "zhǒng",
+    "lè",
+    "shǔ"
+   ],
+   "answer": 0,
+   "explain": "“行走”里“行”读 xíng；另一个读音是 háng（银行）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0085",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“归还”中的“还”读什么？",
+   "options": [
+    "shǔ",
+    "lè",
+    "huán",
+    "fā"
+   ],
+   "answer": 2,
+   "explain": "“归还”里“还”读 huán；另一个读音是 hái（还有）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0086",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种树”中的“种”读什么？",
+   "options": [
+    "dà",
+    "zhǒng",
+    "hái",
+    "zhòng"
+   ],
+   "answer": 3,
+   "explain": "“种树”里“种”读 zhòng；另一个读音是 zhǒng（种子）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0087",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“种子”中的“种”读什么？",
+   "options": [
+    "shǔ",
+    "zhǒng",
+    "zhòng",
+    "hái"
+   ],
+   "answer": 1,
+   "explain": "“种子”里“种”读 zhǒng；另一个读音是 zhòng（种树）。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0088",
+   "pack": "yw-g2-s2",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "polyphone",
+   "stem": "“大小”中的“大”读什么？",
+   "options": [
+    "fā",
+    "xíng",
+    "dà",
+    "shǔ"
+   ],
+   "answer": 2,
+   "explain": "“大小”里“大”读 dà；另一个读音是 dài（大夫）。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "多音字",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0089",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“千军万马”的意思是？",
+   "options": [
+    "每次都能射中目标，形容本领高。",
+    "形容颜色鲜艳，样式繁多。",
+    "形容人马众多，声势浩大。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 2,
+   "explain": "“千军万马”：形容人马众多，声势浩大。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0090",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“每次都能射中目标，形容本领高。”说的是哪个成语？",
+   "options": [
+    "一心一意",
+    "守株待兔",
+    "亡羊补牢",
+    "百发百中"
+   ],
+   "answer": 3,
+   "explain": "“每次都能射中目标，形容本领高。”——这个成语是“百发百中”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0091",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“画蛇添足”的意思是？",
+   "options": [
+    "比喻做了多余的事，反而不合适。",
+    "形容人马众多，声势浩大。",
+    "比喻出了问题及时补救。",
+    "做事专心，没有别的想法。"
+   ],
+   "answer": 0,
+   "explain": "“画蛇添足”：比喻做了多余的事，反而不合适。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0092",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻不主动努力，只想侥幸得到。”说的是哪个成语？",
+   "options": [
+    "七上八下",
+    "一心一意",
+    "三心二意",
+    "守株待兔"
+   ],
+   "answer": 3,
+   "explain": "“比喻不主动努力，只想侥幸得到。”——这个成语是“守株待兔”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0093",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“七上八下”的意思是？",
+   "options": [
+    "形容人马众多，声势浩大。",
+    "比喻做了多余的事，反而不合适。",
+    "形容心里慌乱不安。",
+    "每次都能射中目标，形容本领高。"
+   ],
+   "answer": 2,
+   "explain": "“七上八下”：形容心里慌乱不安。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0094",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“形容文字非常有价值。”说的是哪个成语？",
+   "options": [
+    "七上八下",
+    "画蛇添足",
+    "一心一意",
+    "一字千金"
+   ],
+   "answer": 3,
+   "explain": "“形容文字非常有价值。”——这个成语是“一字千金”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0095",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“守株待兔”的意思是？",
+   "options": [
+    "比喻出了问题及时补救。",
+    "形容文字非常有价值。",
+    "比喻不主动努力，只想侥幸得到。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 2,
+   "explain": "“守株待兔”：比喻不主动努力，只想侥幸得到。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0096",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“形容文字非常有价值。”说的是哪个成语？",
+   "options": [
+    "一字千金",
+    "七上八下",
+    "百发百中",
+    "画蛇添足"
+   ],
+   "answer": 0,
+   "explain": "“形容文字非常有价值。”——这个成语是“一字千金”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0097",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“守株待兔”的意思是？",
+   "options": [
+    "每次都能射中目标，形容本领高。",
+    "比喻做了多余的事，反而不合适。",
+    "形容文字非常有价值。",
+    "比喻不主动努力，只想侥幸得到。"
+   ],
+   "answer": 3,
+   "explain": "“守株待兔”：比喻不主动努力，只想侥幸得到。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0098",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“心里想这个又想那个，不专心。”说的是哪个成语？",
+   "options": [
+    "守株待兔",
+    "三心二意",
+    "七上八下",
+    "一字千金"
+   ],
+   "answer": 1,
+   "explain": "“心里想这个又想那个，不专心。”——这个成语是“三心二意”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0099",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“五光十色”的意思是？",
+   "options": [
+    "形容颜色鲜艳，样式繁多。",
+    "比喻做了多余的事，反而不合适。",
+    "做事专心，没有别的想法。",
+    "比喻不主动努力，只想侥幸得到。"
+   ],
+   "answer": 0,
+   "explain": "“五光十色”：形容颜色鲜艳，样式繁多。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0100",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“心里想这个又想那个，不专心。”说的是哪个成语？",
+   "options": [
+    "七上八下",
+    "百发百中",
+    "三心二意",
+    "五光十色"
+   ],
+   "answer": 2,
+   "explain": "“心里想这个又想那个，不专心。”——这个成语是“三心二意”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0101",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“千军万马”的意思是？",
+   "options": [
+    "比喻不主动努力，只想侥幸得到。",
+    "形容人马众多，声势浩大。",
+    "心里想这个又想那个，不专心。",
+    "每次都能射中目标，形容本领高。"
+   ],
+   "answer": 1,
+   "explain": "“千军万马”：形容人马众多，声势浩大。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0102",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻出了问题及时补救。”说的是哪个成语？",
+   "options": [
+    "一字千金",
+    "三心二意",
+    "守株待兔",
+    "亡羊补牢"
+   ],
+   "answer": 3,
+   "explain": "“比喻出了问题及时补救。”——这个成语是“亡羊补牢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0103",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“千军万马”的意思是？",
+   "options": [
+    "心里想这个又想那个，不专心。",
+    "形容人马众多，声势浩大。",
+    "每次都能射中目标，形容本领高。",
+    "形容心里慌乱不安。"
+   ],
+   "answer": 1,
+   "explain": "“千军万马”：形容人马众多，声势浩大。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0104",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“每次都能射中目标，形容本领高。”说的是哪个成语？",
+   "options": [
+    "一心一意",
+    "画蛇添足",
+    "百发百中",
+    "三心二意"
+   ],
+   "answer": 2,
+   "explain": "“每次都能射中目标，形容本领高。”——这个成语是“百发百中”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0105",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“守株待兔”的意思是？",
+   "options": [
+    "每次都能射中目标，形容本领高。",
+    "做事专心，没有别的想法。",
+    "比喻不主动努力，只想侥幸得到。",
+    "形容文字非常有价值。"
+   ],
+   "answer": 2,
+   "explain": "“守株待兔”：比喻不主动努力，只想侥幸得到。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0106",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻不主动努力，只想侥幸得到。”说的是哪个成语？",
+   "options": [
+    "千军万马",
+    "画蛇添足",
+    "守株待兔",
+    "百发百中"
+   ],
+   "answer": 2,
+   "explain": "“比喻不主动努力，只想侥幸得到。”——这个成语是“守株待兔”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0107",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“亡羊补牢”的意思是？",
+   "options": [
+    "形容心里慌乱不安。",
+    "比喻不主动努力，只想侥幸得到。",
+    "比喻出了问题及时补救。",
+    "形容文字非常有价值。"
+   ],
+   "answer": 2,
+   "explain": "“亡羊补牢”：比喻出了问题及时补救。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0108",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“心里想这个又想那个，不专心。”说的是哪个成语？",
+   "options": [
+    "三心二意",
+    "亡羊补牢",
+    "七上八下",
+    "画蛇添足"
+   ],
+   "answer": 0,
+   "explain": "“心里想这个又想那个，不专心。”——这个成语是“三心二意”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0109",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“七上八下”的意思是？",
+   "options": [
+    "每次都能射中目标，形容本领高。",
+    "形容心里慌乱不安。",
+    "比喻做了多余的事，反而不合适。",
+    "做事专心，没有别的想法。"
+   ],
+   "answer": 1,
+   "explain": "“七上八下”：形容心里慌乱不安。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0110",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“形容人马众多，声势浩大。”说的是哪个成语？",
+   "options": [
+    "三心二意",
+    "百发百中",
+    "亡羊补牢",
+    "千军万马"
+   ],
+   "answer": 3,
+   "explain": "“形容人马众多，声势浩大。”——这个成语是“千军万马”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0111",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“七上八下”的意思是？",
+   "options": [
+    "比喻出了问题及时补救。",
+    "每次都能射中目标，形容本领高。",
+    "形容心里慌乱不安。",
+    "形容人马众多，声势浩大。"
+   ],
+   "answer": 2,
+   "explain": "“七上八下”：形容心里慌乱不安。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0112",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“心里想这个又想那个，不专心。”说的是哪个成语？",
+   "options": [
+    "千军万马",
+    "三心二意",
+    "百发百中",
+    "一字千金"
+   ],
+   "answer": 1,
+   "explain": "“心里想这个又想那个，不专心。”——这个成语是“三心二意”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0113",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“三心二意”的意思是？",
+   "options": [
+    "形容心里慌乱不安。",
+    "比喻做了多余的事，反而不合适。",
+    "做事专心，没有别的想法。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 3,
+   "explain": "“三心二意”：心里想这个又想那个，不专心。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0114",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻做了多余的事，反而不合适。”说的是哪个成语？",
+   "options": [
+    "画蛇添足",
+    "亡羊补牢",
+    "一心一意",
+    "五光十色"
+   ],
+   "answer": 0,
+   "explain": "“比喻做了多余的事，反而不合适。”——这个成语是“画蛇添足”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0115",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“五光十色”的意思是？",
+   "options": [
+    "形容颜色鲜艳，样式繁多。",
+    "形容心里慌乱不安。",
+    "形容文字非常有价值。",
+    "比喻出了问题及时补救。"
+   ],
+   "answer": 0,
+   "explain": "“五光十色”：形容颜色鲜艳，样式繁多。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0116",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻不主动努力，只想侥幸得到。”说的是哪个成语？",
+   "options": [
+    "百发百中",
+    "守株待兔",
+    "一字千金",
+    "三心二意"
+   ],
+   "answer": 1,
+   "explain": "“比喻不主动努力，只想侥幸得到。”——这个成语是“守株待兔”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0117",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“一字千金”的意思是？",
+   "options": [
+    "形容颜色鲜艳，样式繁多。",
+    "形容文字非常有价值。",
+    "心里想这个又想那个，不专心。",
+    "比喻做了多余的事，反而不合适。"
+   ],
+   "answer": 1,
+   "explain": "“一字千金”：形容文字非常有价值。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0118",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻不主动努力，只想侥幸得到。”说的是哪个成语？",
+   "options": [
+    "亡羊补牢",
+    "一字千金",
+    "画蛇添足",
+    "守株待兔"
+   ],
+   "answer": 3,
+   "explain": "“比喻不主动努力，只想侥幸得到。”——这个成语是“守株待兔”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0119",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“守株待兔”的意思是？",
+   "options": [
+    "形容文字非常有价值。",
+    "每次都能射中目标，形容本领高。",
+    "比喻做了多余的事，反而不合适。",
+    "比喻不主动努力，只想侥幸得到。"
+   ],
+   "answer": 3,
+   "explain": "“守株待兔”：比喻不主动努力，只想侥幸得到。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0120",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“形容心里慌乱不安。”说的是哪个成语？",
+   "options": [
+    "一心一意",
+    "画蛇添足",
+    "七上八下",
+    "三心二意"
+   ],
+   "answer": 2,
+   "explain": "“形容心里慌乱不安。”——这个成语是“七上八下”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0121",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“五光十色”的意思是？",
+   "options": [
+    "做事专心，没有别的想法。",
+    "形容颜色鲜艳，样式繁多。",
+    "比喻出了问题及时补救。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 1,
+   "explain": "“五光十色”：形容颜色鲜艳，样式繁多。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0122",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻出了问题及时补救。”说的是哪个成语？",
+   "options": [
+    "一字千金",
+    "百发百中",
+    "一心一意",
+    "亡羊补牢"
+   ],
+   "answer": 3,
+   "explain": "“比喻出了问题及时补救。”——这个成语是“亡羊补牢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0123",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“一字千金”的意思是？",
+   "options": [
+    "形容文字非常有价值。",
+    "形容颜色鲜艳，样式繁多。",
+    "比喻做了多余的事，反而不合适。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 0,
+   "explain": "“一字千金”：形容文字非常有价值。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0124",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“做事专心，没有别的想法。”说的是哪个成语？",
+   "options": [
+    "画蛇添足",
+    "五光十色",
+    "亡羊补牢",
+    "一心一意"
+   ],
+   "answer": 3,
+   "explain": "“做事专心，没有别的想法。”——这个成语是“一心一意”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0125",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“千军万马”的意思是？",
+   "options": [
+    "形容人马众多，声势浩大。",
+    "形容颜色鲜艳，样式繁多。",
+    "比喻不主动努力，只想侥幸得到。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 0,
+   "explain": "“千军万马”：形容人马众多，声势浩大。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0126",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“形容颜色鲜艳，样式繁多。”说的是哪个成语？",
+   "options": [
+    "画蛇添足",
+    "亡羊补牢",
+    "五光十色",
+    "一字千金"
+   ],
+   "answer": 2,
+   "explain": "“形容颜色鲜艳，样式繁多。”——这个成语是“五光十色”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0127",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“亡羊补牢”的意思是？",
+   "options": [
+    "每次都能射中目标，形容本领高。",
+    "比喻出了问题及时补救。",
+    "做事专心，没有别的想法。",
+    "心里想这个又想那个，不专心。"
+   ],
+   "answer": 1,
+   "explain": "“亡羊补牢”：比喻出了问题及时补救。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0128",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻出了问题及时补救。”说的是哪个成语？",
+   "options": [
+    "一心一意",
+    "守株待兔",
+    "七上八下",
+    "亡羊补牢"
+   ],
+   "answer": 3,
+   "explain": "“比喻出了问题及时补救。”——这个成语是“亡羊补牢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0129",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“百发百中”的意思是？",
+   "options": [
+    "做事专心，没有别的想法。",
+    "每次都能射中目标，形容本领高。",
+    "比喻出了问题及时补救。",
+    "形容颜色鲜艳，样式繁多。"
+   ],
+   "answer": 1,
+   "explain": "“百发百中”：每次都能射中目标，形容本领高。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0130",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“比喻出了问题及时补救。”说的是哪个成语？",
+   "options": [
+    "五光十色",
+    "亡羊补牢",
+    "一心一意",
+    "百发百中"
+   ],
+   "answer": 1,
+   "explain": "“比喻出了问题及时补救。”——这个成语是“亡羊补牢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0131",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_meaning",
+   "stem": "“七上八下”的意思是？",
+   "options": [
+    "比喻做了多余的事，反而不合适。",
+    "形容心里慌乱不安。",
+    "心里想这个又想那个，不专心。",
+    "形容颜色鲜艳，样式繁多。"
+   ],
+   "answer": 1,
+   "explain": "“七上八下”：形容心里慌乱不安。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0132",
+   "pack": "yw-g2-s2",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "idiom_fill",
+   "stem": "“形容人马众多，声势浩大。”说的是哪个成语？",
+   "options": [
+    "百发百中",
+    "千军万马",
+    "亡羊补牢",
+    "五光十色"
+   ],
+   "answer": 1,
+   "explain": "“形容人马众多，声势浩大。”——这个成语是“千军万马”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "成语",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0133",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟很认真。",
+    "弟弟写作业。",
+    "弟弟听音乐。",
+    "弟弟一边写作业，一边听音乐。"
+   ],
+   "answer": 3,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0134",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "圆圆的太阳像皮球。",
+    "月儿弯弯的。",
+    "太阳是圆的。",
+    "皮球很圆。"
+   ],
+   "answer": 0,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0135",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "果子熟了很好吃。",
+    "秋天来了。",
+    "秋天来了，果子熟了。",
+    "秋天很好。"
+   ],
+   "answer": 2,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0136",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "月儿弯弯的。",
+    "皮球很圆。",
+    "圆圆的太阳像皮球。",
+    "太阳是圆的。"
+   ],
+   "answer": 2,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0137",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟写作业。",
+    "弟弟很认真。",
+    "弟弟一边写作业，一边听音乐。",
+    "弟弟听音乐。"
+   ],
+   "answer": 2,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0138",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "绿绿的小草。",
+    "小草长绿了。",
+    "小草很绿。",
+    "草是绿色的。"
+   ],
+   "answer": 1,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0139",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天很好。",
+    "秋天来了，果子熟了。",
+    "秋天来了。",
+    "果子熟了很好吃。"
+   ],
+   "answer": 1,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0140",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "小草长绿了。",
+    "小草很绿。",
+    "草是绿色的。",
+    "绿绿的小草。"
+   ],
+   "answer": 0,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0141",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "绿绿的小草。",
+    "小草长绿了。",
+    "小草很绿。",
+    "草是绿色的。"
+   ],
+   "answer": 1,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0142",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "果子熟了很好吃。",
+    "秋天来了。",
+    "秋天很好。",
+    "秋天来了，果子熟了。"
+   ],
+   "answer": 3,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0143",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟听音乐。",
+    "弟弟一边写作业，一边听音乐。",
+    "弟弟写作业。",
+    "弟弟很认真。"
+   ],
+   "answer": 1,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0144",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天来了。",
+    "果子熟了很好吃。",
+    "秋天来了，果子熟了。",
+    "秋天很好。"
+   ],
+   "answer": 2,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0145",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟听音乐。",
+    "弟弟一边写作业，一边听音乐。",
+    "弟弟写作业。",
+    "弟弟很认真。"
+   ],
+   "answer": 1,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0146",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天来了。",
+    "果子熟了很好吃。",
+    "秋天来了，果子熟了。",
+    "秋天很好。"
+   ],
+   "answer": 2,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0147",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天很好。",
+    "秋天来了，果子熟了。",
+    "果子熟了很好吃。",
+    "秋天来了。"
+   ],
+   "answer": 1,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0148",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "皮球很圆。",
+    "太阳是圆的。",
+    "月儿弯弯的。",
+    "圆圆的太阳像皮球。"
+   ],
+   "answer": 3,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0149",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "绿绿的小草。",
+    "小草很绿。",
+    "小草长绿了。",
+    "草是绿色的。"
+   ],
+   "answer": 2,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0150",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "果子熟了很好吃。",
+    "秋天来了，果子熟了。",
+    "秋天很好。",
+    "秋天来了。"
+   ],
+   "answer": 1,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0151",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟很认真。",
+    "弟弟写作业。",
+    "弟弟听音乐。",
+    "弟弟一边写作业，一边听音乐。"
+   ],
+   "answer": 3,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0152",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "月儿弯弯的。",
+    "圆圆的太阳像皮球。",
+    "太阳是圆的。",
+    "皮球很圆。"
+   ],
+   "answer": 1,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0153",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天来了。",
+    "秋天很好。",
+    "秋天来了，果子熟了。",
+    "果子熟了很好吃。"
+   ],
+   "answer": 2,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0154",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "太阳是圆的。",
+    "皮球很圆。",
+    "月儿弯弯的。",
+    "圆圆的太阳像皮球。"
+   ],
+   "answer": 3,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0155",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "小草长绿了。",
+    "绿绿的小草。",
+    "小草很绿。",
+    "草是绿色的。"
+   ],
+   "answer": 0,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0156",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟写作业。",
+    "弟弟很认真。",
+    "弟弟听音乐。",
+    "弟弟一边写作业，一边听音乐。"
+   ],
+   "answer": 3,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0157",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟听音乐。",
+    "弟弟写作业。",
+    "弟弟一边写作业，一边听音乐。",
+    "弟弟很认真。"
+   ],
+   "answer": 2,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0158",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天来了。",
+    "秋天很好。",
+    "秋天来了，果子熟了。",
+    "果子熟了很好吃。"
+   ],
+   "answer": 2,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0159",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "绿绿的小草。",
+    "小草很绿。",
+    "小草长绿了。",
+    "草是绿色的。"
+   ],
+   "answer": 2,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0160",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____在____。（例句：白云在天上飘。）",
+   "options": [
+    "小鱼游得快。",
+    "小鱼在水里游。",
+    "小鱼是鱼。",
+    "水里有鱼。"
+   ],
+   "answer": 1,
+   "explain": "例句“白云在天上飘。”用了这个句式，仿写应为“小鱼在水里游。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0161",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "绿绿的小草。",
+    "小草很绿。",
+    "小草长绿了。",
+    "草是绿色的。"
+   ],
+   "answer": 2,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0162",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____来了，____了。（例句：春天来了，花儿开了。）",
+   "options": [
+    "秋天来了，果子熟了。",
+    "秋天来了。",
+    "秋天很好。",
+    "果子熟了很好吃。"
+   ],
+   "answer": 0,
+   "explain": "例句“春天来了，花儿开了。”用了这个句式，仿写应为“秋天来了，果子熟了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0163",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "月儿弯弯的。",
+    "皮球很圆。",
+    "太阳是圆的。",
+    "圆圆的太阳像皮球。"
+   ],
+   "answer": 3,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0164",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "皮球很圆。",
+    "月儿弯弯的。",
+    "圆圆的太阳像皮球。",
+    "太阳是圆的。"
+   ],
+   "answer": 2,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0165",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "圆圆的太阳像皮球。",
+    "皮球很圆。",
+    "月儿弯弯的。",
+    "太阳是圆的。"
+   ],
+   "answer": 0,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0166",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "小草长绿了。",
+    "小草很绿。",
+    "绿绿的小草。",
+    "草是绿色的。"
+   ],
+   "answer": 0,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0167",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____在____。（例句：白云在天上飘。）",
+   "options": [
+    "水里有鱼。",
+    "小鱼游得快。",
+    "小鱼是鱼。",
+    "小鱼在水里游。"
+   ],
+   "answer": 3,
+   "explain": "例句“白云在天上飘。”用了这个句式，仿写应为“小鱼在水里游。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0168",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____在____。（例句：白云在天上飘。）",
+   "options": [
+    "小鱼是鱼。",
+    "水里有鱼。",
+    "小鱼游得快。",
+    "小鱼在水里游。"
+   ],
+   "answer": 3,
+   "explain": "例句“白云在天上飘。”用了这个句式，仿写应为“小鱼在水里游。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0169",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____在____。（例句：白云在天上飘。）",
+   "options": [
+    "水里有鱼。",
+    "小鱼游得快。",
+    "小鱼在水里游。",
+    "小鱼是鱼。"
+   ],
+   "answer": 2,
+   "explain": "例句“白云在天上飘。”用了这个句式，仿写应为“小鱼在水里游。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0170",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "圆圆的太阳像皮球。",
+    "太阳是圆的。",
+    "皮球很圆。",
+    "月儿弯弯的。"
+   ],
+   "answer": 0,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0171",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "月儿弯弯的。",
+    "圆圆的太阳像皮球。",
+    "皮球很圆。",
+    "太阳是圆的。"
+   ],
+   "answer": 1,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0172",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：一边____，一边____。（例句：他一边唱歌，一边跳舞。）",
+   "options": [
+    "弟弟一边写作业，一边听音乐。",
+    "弟弟听音乐。",
+    "弟弟写作业。",
+    "弟弟很认真。"
+   ],
+   "answer": 0,
+   "explain": "例句“他一边唱歌，一边跳舞。”用了这个句式，仿写应为“弟弟一边写作业，一边听音乐。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0173",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____长____了。（例句：小树长高了。）",
+   "options": [
+    "小草长绿了。",
+    "草是绿色的。",
+    "小草很绿。",
+    "绿绿的小草。"
+   ],
+   "answer": 0,
+   "explain": "例句“小树长高了。”用了这个句式，仿写应为“小草长绿了。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0174",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____在____。（例句：白云在天上飘。）",
+   "options": [
+    "小鱼在水里游。",
+    "小鱼游得快。",
+    "小鱼是鱼。",
+    "水里有鱼。"
+   ],
+   "answer": 0,
+   "explain": "例句“白云在天上飘。”用了这个句式，仿写应为“小鱼在水里游。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0175",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____在____。（例句：白云在天上飘。）",
+   "options": [
+    "小鱼游得快。",
+    "小鱼在水里游。",
+    "小鱼是鱼。",
+    "水里有鱼。"
+   ],
+   "answer": 1,
+   "explain": "例句“白云在天上飘。”用了这个句式，仿写应为“小鱼在水里游。”。",
+   "difficulty": 3,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0176",
+   "pack": "yw-g2-s2",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_imitate",
+   "stem": "照样子写句子：____像____。（例句：弯弯的月儿像小船。）",
+   "options": [
+    "皮球很圆。",
+    "太阳是圆的。",
+    "月儿弯弯的。",
+    "圆圆的太阳像皮球。"
+   ],
+   "answer": 3,
+   "explain": "例句“弯弯的月儿像小船。”用了这个句式，仿写应为“圆圆的太阳像皮球。”。",
+   "difficulty": 3,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "句子仿写",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0177",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "小红在马路上走。",
+    "老奶奶在散步。",
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0178",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们回家了。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "操场很大。",
+    "同学们在教室里读书。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0179",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小朋友在看电视。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。",
+    "小朋友在吃饭。",
+    "妈妈在洗碗。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0180",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。",
+    "妈妈在洗碗。",
+    "小朋友在看电视。",
+    "小朋友在吃饭。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0181",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "马路上车很多。",
+    "小红在马路上走。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "老奶奶在散步。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0182",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在图书馆看书。下面哪句话最合适？",
+   "options": [
+    "图书馆很大。",
+    "小刚在家里。",
+    "书很多。",
+    "周末，小刚去图书馆看书，看得入迷了。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友在图书馆看书。”，最合适的表达是“周末，小刚去图书馆看书，看得入迷了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0183",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在图书馆看书。下面哪句话最合适？",
+   "options": [
+    "图书馆很大。",
+    "书很多。",
+    "周末，小刚去图书馆看书，看得入迷了。",
+    "小刚在家里。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友在图书馆看书。”，最合适的表达是“周末，小刚去图书馆看书，看得入迷了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0184",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "小红在马路上走。",
+    "老奶奶在散步。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0185",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "老奶奶在散步。",
+    "小红在马路上走。",
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0186",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "花很漂亮。",
+    "花园里有花。",
+    "小朋友在浇花的水。",
+    "小花每天给花浇水，花儿开得更艳了。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0187",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "操场很大。",
+    "同学们回家了。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们在教室里读书。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0188",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "小花每天给花浇水，花儿开得更艳了。",
+    "小朋友在浇花的水。",
+    "花园里有花。",
+    "花很漂亮。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0189",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "老奶奶在散步。",
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "小红在马路上走。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0190",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们在教室里读书。",
+    "操场很大。",
+    "同学们回家了。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0191",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "小红在马路上走。",
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "老奶奶在散步。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0192",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "小红在马路上走。",
+    "老奶奶在散步。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0193",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "老奶奶在散步。",
+    "马路上车很多。",
+    "小红在马路上走。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0194",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "操场很大。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们在教室里读书。",
+    "同学们回家了。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0195",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小朋友在吃饭。",
+    "妈妈在洗碗。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。",
+    "小朋友在看电视。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0196",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们在教室里读书。",
+    "同学们回家了。",
+    "操场很大。",
+    "下课了，同学们在操场上打球，玩得真开心。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0197",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们回家了。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "操场很大。",
+    "同学们在教室里读书。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0198",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "马路上车很多。",
+    "老奶奶在散步。",
+    "小红在马路上走。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0199",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们回家了。",
+    "操场很大。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们在教室里读书。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0200",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小朋友在看电视。",
+    "妈妈在洗碗。",
+    "小朋友在吃饭。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0201",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们回家了。",
+    "操场很大。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们在教室里读书。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0202",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在图书馆看书。下面哪句话最合适？",
+   "options": [
+    "小刚在家里。",
+    "周末，小刚去图书馆看书，看得入迷了。",
+    "图书馆很大。",
+    "书很多。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友在图书馆看书。”，最合适的表达是“周末，小刚去图书馆看书，看得入迷了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0203",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "花很漂亮。",
+    "小朋友在浇花的水。",
+    "小花每天给花浇水，花儿开得更艳了。",
+    "花园里有花。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0204",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "小红在马路上走。",
+    "老奶奶在散步。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "马路上车很多。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0205",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小朋友在吃饭。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。",
+    "小朋友在看电视。",
+    "妈妈在洗碗。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0206",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "操场很大。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们回家了。",
+    "同学们在教室里读书。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0207",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小朋友在看电视。",
+    "小朋友在吃饭。",
+    "妈妈在洗碗。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0208",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "妈妈在洗碗。",
+    "小朋友在看电视。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。",
+    "小朋友在吃饭。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0209",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "小花每天给花浇水，花儿开得更艳了。",
+    "小朋友在浇花的水。",
+    "花很漂亮。",
+    "花园里有花。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0210",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们在教室里读书。",
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "操场很大。",
+    "同学们回家了。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0211",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "小花每天给花浇水，花儿开得更艳了。",
+    "小朋友在浇花的水。",
+    "花园里有花。",
+    "花很漂亮。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0212",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在图书馆看书。下面哪句话最合适？",
+   "options": [
+    "周末，小刚去图书馆看书，看得入迷了。",
+    "小刚在家里。",
+    "书很多。",
+    "图书馆很大。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一个小朋友在图书馆看书。”，最合适的表达是“周末，小刚去图书馆看书，看得入迷了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0213",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "同学们回家了。",
+    "操场很大。",
+    "同学们在教室里读书。",
+    "下课了，同学们在操场上打球，玩得真开心。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0214",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在帮妈妈洗碗。下面哪句话最合适？",
+   "options": [
+    "小朋友在吃饭。",
+    "小朋友在看电视。",
+    "小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。",
+    "妈妈在洗碗。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友在帮妈妈洗碗。”，最合适的表达是“小明吃完饭后帮妈妈洗碗，妈妈夸他真懂事。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0215",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "花园里有花。",
+    "小朋友在浇花的水。",
+    "小花每天给花浇水，花儿开得更艳了。",
+    "花很漂亮。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0216",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "小红在马路上走。",
+    "老奶奶在散步。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0217",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一群小朋友在操场上打球。下面哪句话最合适？",
+   "options": [
+    "下课了，同学们在操场上打球，玩得真开心。",
+    "同学们在教室里读书。",
+    "同学们回家了。",
+    "操场很大。"
+   ],
+   "answer": 0,
+   "explain": "图意是“图上是一群小朋友在操场上打球。”，最合适的表达是“下课了，同学们在操场上打球，玩得真开心。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0218",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友在给花浇水。下面哪句话最合适？",
+   "options": [
+    "花很漂亮。",
+    "花园里有花。",
+    "小朋友在浇花的水。",
+    "小花每天给花浇水，花儿开得更艳了。"
+   ],
+   "answer": 3,
+   "explain": "图意是“图上是一个小朋友在给花浇水。”，最合适的表达是“小花每天给花浇水，花儿开得更艳了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0219",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "小红在马路上走。",
+    "老奶奶在散步。"
+   ],
+   "answer": 1,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0220",
+   "pack": "yw-g2-s2",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "picture_writing",
+   "stem": "图上是一个小朋友扶老奶奶过马路。下面哪句话最合适？",
+   "options": [
+    "小红在马路上走。",
+    "马路上车很多。",
+    "小红看到老奶奶过马路，赶紧上前扶着她。",
+    "老奶奶在散步。"
+   ],
+   "answer": 2,
+   "explain": "图意是“图上是一个小朋友扶老奶奶过马路。”，最合适的表达是“小红看到老奶奶过马路，赶紧上前扶着她。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "看图写话",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0221",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "二月春风似剪刀",
+    "忙趁东风放纸鸢",
+    "门泊东吴万里船",
+    "不及汪伦送我情"
+   ],
+   "answer": 1,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0222",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《晓出净慈寺送林子方》（杨万里）中，第 3 句是？",
+   "options": [
+    "不知细叶谁裁出",
+    "儿童散学归来早",
+    "接天莲叶无穷碧",
+    "桃花潭水深千尺"
+   ],
+   "answer": 2,
+   "explain": "《晓出净慈寺送林子方》杨万里：毕竟西湖六月中，风光不与四时同，接天莲叶无穷碧，映日荷花别样红。第 3 句是“接天莲叶无穷碧”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0223",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "门泊东吴万里船",
+    "二月春风似剪刀",
+    "不及汪伦送我情"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0224",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 2 句是？",
+   "options": [
+    "风光不与四时同",
+    "一行白鹭上青天",
+    "忽闻岸上踏歌声",
+    "拂堤杨柳醉春烟"
+   ],
+   "answer": 1,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 2 句是“一行白鹭上青天”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0225",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 1 句是？",
+   "options": [
+    "草长莺飞二月天",
+    "两个黄鹂鸣翠柳",
+    "李白乘舟将欲行",
+    "碧玉妆成一树高"
+   ],
+   "answer": 1,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 1 句是“两个黄鹂鸣翠柳”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0226",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 1 句是？",
+   "options": [
+    "李白乘舟将欲行",
+    "毕竟西湖六月中",
+    "草长莺飞二月天",
+    "碧玉妆成一树高"
+   ],
+   "answer": 0,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 1 句是“李白乘舟将欲行”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0227",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 2 句是？",
+   "options": [
+    "一行白鹭上青天",
+    "忽闻岸上踏歌声",
+    "拂堤杨柳醉春烟",
+    "万条垂下绿丝绦"
+   ],
+   "answer": 0,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 2 句是“一行白鹭上青天”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0228",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "不及汪伦送我情",
+    "二月春风似剪刀",
+    "映日荷花别样红",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 3,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0229",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 2 句是？",
+   "options": [
+    "一行白鹭上青天",
+    "万条垂下绿丝绦",
+    "拂堤杨柳醉春烟",
+    "风光不与四时同"
+   ],
+   "answer": 0,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 2 句是“一行白鹭上青天”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0230",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《晓出净慈寺送林子方》（杨万里）中，第 2 句是？",
+   "options": [
+    "万条垂下绿丝绦",
+    "一行白鹭上青天",
+    "忽闻岸上踏歌声",
+    "风光不与四时同"
+   ],
+   "answer": 3,
+   "explain": "《晓出净慈寺送林子方》杨万里：毕竟西湖六月中，风光不与四时同，接天莲叶无穷碧，映日荷花别样红。第 2 句是“风光不与四时同”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0231",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 3 句是？",
+   "options": [
+    "接天莲叶无穷碧",
+    "桃花潭水深千尺",
+    "窗含西岭千秋雪",
+    "儿童散学归来早"
+   ],
+   "answer": 2,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 3 句是“窗含西岭千秋雪”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0232",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 1 句是？",
+   "options": [
+    "毕竟西湖六月中",
+    "草长莺飞二月天",
+    "两个黄鹂鸣翠柳",
+    "李白乘舟将欲行"
+   ],
+   "answer": 3,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 1 句是“李白乘舟将欲行”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0233",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 2 句是？",
+   "options": [
+    "风光不与四时同",
+    "万条垂下绿丝绦",
+    "一行白鹭上青天",
+    "拂堤杨柳醉春烟"
+   ],
+   "answer": 1,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 2 句是“万条垂下绿丝绦”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0234",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 3 句是？",
+   "options": [
+    "桃花潭水深千尺",
+    "不知细叶谁裁出",
+    "接天莲叶无穷碧",
+    "儿童散学归来早"
+   ],
+   "answer": 0,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 3 句是“桃花潭水深千尺”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0235",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 3 句是？",
+   "options": [
+    "儿童散学归来早",
+    "接天莲叶无穷碧",
+    "窗含西岭千秋雪",
+    "不知细叶谁裁出"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 3 句是“儿童散学归来早”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0236",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 2 句是？",
+   "options": [
+    "忽闻岸上踏歌声",
+    "万条垂下绿丝绦",
+    "风光不与四时同",
+    "一行白鹭上青天"
+   ],
+   "answer": 1,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 2 句是“万条垂下绿丝绦”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0237",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 2 句是？",
+   "options": [
+    "万条垂下绿丝绦",
+    "忽闻岸上踏歌声",
+    "一行白鹭上青天",
+    "拂堤杨柳醉春烟"
+   ],
+   "answer": 3,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 2 句是“拂堤杨柳醉春烟”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0238",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 4 句是？",
+   "options": [
+    "映日荷花别样红",
+    "忙趁东风放纸鸢",
+    "门泊东吴万里船",
+    "不及汪伦送我情"
+   ],
+   "answer": 3,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 4 句是“不及汪伦送我情”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0239",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 3 句是？",
+   "options": [
+    "桃花潭水深千尺",
+    "儿童散学归来早",
+    "接天莲叶无穷碧",
+    "不知细叶谁裁出"
+   ],
+   "answer": 0,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 3 句是“桃花潭水深千尺”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0240",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "门泊东吴万里船",
+    "忙趁东风放纸鸢",
+    "不及汪伦送我情",
+    "映日荷花别样红"
+   ],
+   "answer": 1,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0241",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《晓出净慈寺送林子方》（杨万里）中，第 3 句是？",
+   "options": [
+    "儿童散学归来早",
+    "窗含西岭千秋雪",
+    "接天莲叶无穷碧",
+    "桃花潭水深千尺"
+   ],
+   "answer": 2,
+   "explain": "《晓出净慈寺送林子方》杨万里：毕竟西湖六月中，风光不与四时同，接天莲叶无穷碧，映日荷花别样红。第 3 句是“接天莲叶无穷碧”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0242",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 2 句是？",
+   "options": [
+    "拂堤杨柳醉春烟",
+    "一行白鹭上青天",
+    "忽闻岸上踏歌声",
+    "风光不与四时同"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 2 句是“拂堤杨柳醉春烟”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0243",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 3 句是？",
+   "options": [
+    "接天莲叶无穷碧",
+    "不知细叶谁裁出",
+    "桃花潭水深千尺",
+    "儿童散学归来早"
+   ],
+   "answer": 1,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 3 句是“不知细叶谁裁出”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0244",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 3 句是？",
+   "options": [
+    "桃花潭水深千尺",
+    "儿童散学归来早",
+    "不知细叶谁裁出",
+    "接天莲叶无穷碧"
+   ],
+   "answer": 2,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 3 句是“不知细叶谁裁出”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0245",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 1 句是？",
+   "options": [
+    "碧玉妆成一树高",
+    "毕竟西湖六月中",
+    "草长莺飞二月天",
+    "李白乘舟将欲行"
+   ],
+   "answer": 3,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 1 句是“李白乘舟将欲行”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0246",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 2 句是？",
+   "options": [
+    "风光不与四时同",
+    "忽闻岸上踏歌声",
+    "万条垂下绿丝绦",
+    "一行白鹭上青天"
+   ],
+   "answer": 1,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 2 句是“忽闻岸上踏歌声”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0247",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 2 句是？",
+   "options": [
+    "风光不与四时同",
+    "拂堤杨柳醉春烟",
+    "一行白鹭上青天",
+    "忽闻岸上踏歌声"
+   ],
+   "answer": 3,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 2 句是“忽闻岸上踏歌声”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0248",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 2 句是？",
+   "options": [
+    "拂堤杨柳醉春烟",
+    "忽闻岸上踏歌声",
+    "一行白鹭上青天",
+    "万条垂下绿丝绦"
+   ],
+   "answer": 3,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 2 句是“万条垂下绿丝绦”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0249",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 3 句是？",
+   "options": [
+    "不知细叶谁裁出",
+    "窗含西岭千秋雪",
+    "桃花潭水深千尺",
+    "儿童散学归来早"
+   ],
+   "answer": 2,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 3 句是“桃花潭水深千尺”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0250",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 3 句是？",
+   "options": [
+    "桃花潭水深千尺",
+    "不知细叶谁裁出",
+    "接天莲叶无穷碧",
+    "窗含西岭千秋雪"
+   ],
+   "answer": 3,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 3 句是“窗含西岭千秋雪”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0251",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "二月春风似剪刀",
+    "门泊东吴万里船",
+    "不及汪伦送我情"
+   ],
+   "answer": 1,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 4 句是“二月春风似剪刀”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0252",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《赠汪伦》（李白）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "不及汪伦送我情",
+    "映日荷花别样红",
+    "门泊东吴万里船"
+   ],
+   "answer": 1,
+   "explain": "《赠汪伦》李白：李白乘舟将欲行，忽闻岸上踏歌声，桃花潭水深千尺，不及汪伦送我情。第 4 句是“不及汪伦送我情”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0253",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 3 句是？",
+   "options": [
+    "不知细叶谁裁出",
+    "桃花潭水深千尺",
+    "接天莲叶无穷碧",
+    "儿童散学归来早"
+   ],
+   "answer": 0,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 3 句是“不知细叶谁裁出”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0254",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 2 句是？",
+   "options": [
+    "一行白鹭上青天",
+    "万条垂下绿丝绦",
+    "忽闻岸上踏歌声",
+    "拂堤杨柳醉春烟"
+   ],
+   "answer": 1,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 2 句是“万条垂下绿丝绦”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0255",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 1 句是？",
+   "options": [
+    "碧玉妆成一树高",
+    "毕竟西湖六月中",
+    "李白乘舟将欲行",
+    "草长莺飞二月天"
+   ],
+   "answer": 0,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 1 句是“碧玉妆成一树高”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0256",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 1 句是？",
+   "options": [
+    "碧玉妆成一树高",
+    "草长莺飞二月天",
+    "李白乘舟将欲行",
+    "两个黄鹂鸣翠柳"
+   ],
+   "answer": 0,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 1 句是“碧玉妆成一树高”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0257",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 3 句是？",
+   "options": [
+    "窗含西岭千秋雪",
+    "接天莲叶无穷碧",
+    "不知细叶谁裁出",
+    "桃花潭水深千尺"
+   ],
+   "answer": 0,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 3 句是“窗含西岭千秋雪”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0258",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《晓出净慈寺送林子方》（杨万里）中，第 2 句是？",
+   "options": [
+    "万条垂下绿丝绦",
+    "风光不与四时同",
+    "一行白鹭上青天",
+    "拂堤杨柳醉春烟"
+   ],
+   "answer": 1,
+   "explain": "《晓出净慈寺送林子方》杨万里：毕竟西湖六月中，风光不与四时同，接天莲叶无穷碧，映日荷花别样红。第 2 句是“风光不与四时同”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0259",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《晓出净慈寺送林子方》（杨万里）中，第 1 句是？",
+   "options": [
+    "李白乘舟将欲行",
+    "碧玉妆成一树高",
+    "毕竟西湖六月中",
+    "草长莺飞二月天"
+   ],
+   "answer": 2,
+   "explain": "《晓出净慈寺送林子方》杨万里：毕竟西湖六月中，风光不与四时同，接天莲叶无穷碧，映日荷花别样红。第 1 句是“毕竟西湖六月中”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0260",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "映日荷花别样红",
+    "二月春风似剪刀",
+    "门泊东吴万里船"
+   ],
+   "answer": 3,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 4 句是“门泊东吴万里船”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0261",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《晓出净慈寺送林子方》（杨万里）中，第 3 句是？",
+   "options": [
+    "桃花潭水深千尺",
+    "接天莲叶无穷碧",
+    "儿童散学归来早",
+    "窗含西岭千秋雪"
+   ],
+   "answer": 1,
+   "explain": "《晓出净慈寺送林子方》杨万里：毕竟西湖六月中，风光不与四时同，接天莲叶无穷碧，映日荷花别样红。第 3 句是“接天莲叶无穷碧”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0262",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《绝句》（杜甫）中，第 3 句是？",
+   "options": [
+    "接天莲叶无穷碧",
+    "窗含西岭千秋雪",
+    "儿童散学归来早",
+    "桃花潭水深千尺"
+   ],
+   "answer": 1,
+   "explain": "《绝句》杜甫：两个黄鹂鸣翠柳，一行白鹭上青天，窗含西岭千秋雪，门泊东吴万里船。第 3 句是“窗含西岭千秋雪”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0263",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《咏柳》（贺知章）中，第 2 句是？",
+   "options": [
+    "忽闻岸上踏歌声",
+    "拂堤杨柳醉春烟",
+    "一行白鹭上青天",
+    "万条垂下绿丝绦"
+   ],
+   "answer": 3,
+   "explain": "《咏柳》贺知章：碧玉妆成一树高，万条垂下绿丝绦，不知细叶谁裁出，二月春风似剪刀。第 2 句是“万条垂下绿丝绦”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  },
+  {
+   "id": "yw-g2-s2-0264",
+   "pack": "yw-g2-s2",
+   "unit": "u6",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s2",
+   "stem": "《村居》（高鼎）中，第 3 句是？",
+   "options": [
+    "儿童散学归来早",
+    "窗含西岭千秋雪",
+    "桃花潭水深千尺",
+    "不知细叶谁裁出"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 3 句是“儿童散学归来早”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级下册"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,6542 @@
+{
+ "id": "yw-g2-s1",
+ "name": "语文·二年级上册",
+ "subject": "chinese",
+ "grade": 2,
+ "semester": 1,
+ "batchDefault": 5,
+ "units": [
+  {
+   "id": "u1",
+   "name": "识字",
+   "codename": "代号：字库侦查",
+   "count": 52
+  },
+  {
+   "id": "u2",
+   "name": "近反义词",
+   "codename": "代号：词义对位",
+   "count": 52
+  },
+  {
+   "id": "u3",
+   "name": "量词",
+   "codename": "代号：计量匹配",
+   "count": 52
+  },
+  {
+   "id": "u4",
+   "name": "把字句和被字句",
+   "codename": "代号：句式转换",
+   "count": 52
+  },
+  {
+   "id": "u5",
+   "name": "古诗",
+   "codename": "代号：诗行锁定",
+   "count": 52
+  }
+ ],
+ "questions": [
+  {
+   "id": "yw-g2-s1-0001",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“宜”读音正确的是哪个？",
+   "options": [
+    "yí",
+    "láo",
+    "chuān",
+    "cǎo"
+   ],
+   "answer": 0,
+   "explain": "“宜”读 yí。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0002",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“实”读音正确的是哪个？",
+   "options": [
+    "shí",
+    "dōng",
+    "yè",
+    "zhuàng"
+   ],
+   "answer": 0,
+   "explain": "“实”读 shí。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0003",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“色”读音正确的是哪个？",
+   "options": [
+    "làng",
+    "sè",
+    "xīng",
+    "huá"
+   ],
+   "answer": 1,
+   "explain": "“色”读 sè。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0004",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“华”读音正确的是哪个？",
+   "options": [
+    "yè",
+    "tān",
+    "huā",
+    "huá"
+   ],
+   "answer": 3,
+   "explain": "“华”读 huá。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0005",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“谷”读音正确的是哪个？",
+   "options": [
+    "cǎo",
+    "yuán",
+    "shù",
+    "gǔ"
+   ],
+   "answer": 3,
+   "explain": "“谷”读 gǔ。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0006",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“金”读音正确的是哪个？",
+   "options": [
+    "zuò",
+    "zì",
+    "jīn",
+    "dǎo"
+   ],
+   "answer": 2,
+   "explain": "“金”读 jīn。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0007",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“尽”读音正确的是哪个？",
+   "options": [
+    "xīng",
+    "dǎo",
+    "shù",
+    "jìn"
+   ],
+   "answer": 3,
+   "explain": "“尽”读 jìn。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0008",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“层”读音正确的是哪个？",
+   "options": [
+    "cí",
+    "měi",
+    "yí",
+    "céng"
+   ],
+   "answer": 3,
+   "explain": "“层”读 céng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0009",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“丰”读音正确的是哪个？",
+   "options": [
+    "shī",
+    "fēng",
+    "bù",
+    "shí"
+   ],
+   "answer": 1,
+   "explain": "“丰”读 fēng。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0010",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“壮”读音正确的是哪个？",
+   "options": [
+    "dēng",
+    "làng",
+    "zhuàng",
+    "huā"
+   ],
+   "answer": 2,
+   "explain": "“壮”读 zhuàng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0011",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“苹”读音正确的是哪个？",
+   "options": [
+    "píng",
+    "bù",
+    "shí",
+    "lín"
+   ],
+   "answer": 0,
+   "explain": "“苹”读 píng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0012",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“劳”读音正确的是哪个？",
+   "options": [
+    "hú",
+    "hǎi",
+    "láo",
+    "jìn"
+   ],
+   "answer": 2,
+   "explain": "“劳”读 láo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0013",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“波”读音正确的是哪个？",
+   "options": [
+    "shī",
+    "bō",
+    "fēng",
+    "yí"
+   ],
+   "answer": 1,
+   "explain": "“波”读 bō。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0014",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“浪”读音正确的是哪个？",
+   "options": [
+    "lín",
+    "dǎo",
+    "cí",
+    "làng"
+   ],
+   "answer": 3,
+   "explain": "“浪”读 làng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0015",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“灯”读音正确的是哪个？",
+   "options": [
+    "shā",
+    "dēng",
+    "yí",
+    "chuān"
+   ],
+   "answer": 1,
+   "explain": "“灯”读 dēng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0016",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“作”读音正确的是哪个？",
+   "options": [
+    "lì",
+    "gǔ",
+    "huā",
+    "zuò"
+   ],
+   "answer": 3,
+   "explain": "“作”读 zuò。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0017",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“字”读音正确的是哪个？",
+   "options": [
+    "zì",
+    "qiáo",
+    "shā",
+    "yí"
+   ],
+   "answer": 0,
+   "explain": "“字”读 zì。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0018",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“苹”读音正确的是哪个？",
+   "options": [
+    "píng",
+    "cí",
+    "jìn",
+    "dōng"
+   ],
+   "answer": 0,
+   "explain": "“苹”读 píng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0019",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“丽”读音正确的是哪个？",
+   "options": [
+    "dēng",
+    "nán",
+    "lì",
+    "lín"
+   ],
+   "answer": 2,
+   "explain": "“丽”读 lì。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0020",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“中”读音正确的是哪个？",
+   "options": [
+    "àn",
+    "zuò",
+    "zhōng",
+    "tān"
+   ],
+   "answer": 2,
+   "explain": "“中”读 zhōng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0021",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“华”读音正确的是哪个？",
+   "options": [
+    "huá",
+    "zì",
+    "jìn",
+    "lì"
+   ],
+   "answer": 0,
+   "explain": "“华”读 huá。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0022",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“山”读音正确的是哪个？",
+   "options": [
+    "zì",
+    "shān",
+    "yún",
+    "huá"
+   ],
+   "answer": 1,
+   "explain": "“山”读 shān。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0023",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“川”读音正确的是哪个？",
+   "options": [
+    "fēng",
+    "chuān",
+    "huá",
+    "xīng"
+   ],
+   "answer": 1,
+   "explain": "“川”读 chuān。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0024",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“美”读音正确的是哪个？",
+   "options": [
+    "lín",
+    "xià",
+    "huá",
+    "měi"
+   ],
+   "answer": 3,
+   "explain": "“美”读 měi。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0025",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“南”读音正确的是哪个？",
+   "options": [
+    "nán",
+    "huá",
+    "qiū",
+    "yuán"
+   ],
+   "answer": 0,
+   "explain": "“南”读 nán。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0026",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“部”读音正确的是哪个？",
+   "options": [
+    "zì",
+    "céng",
+    "bù",
+    "xià"
+   ],
+   "answer": 2,
+   "explain": "“部”读 bù。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0027",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“诗”读音正确的是哪个？",
+   "options": [
+    "píng",
+    "hǎi",
+    "shī",
+    "sè"
+   ],
+   "answer": 2,
+   "explain": "“诗”读 shī。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0028",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“词”读音正确的是哪个？",
+   "options": [
+    "hú",
+    "guǒ",
+    "cí",
+    "cǎo"
+   ],
+   "answer": 2,
+   "explain": "“词”读 cí。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0029",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“园”读音正确的是哪个？",
+   "options": [
+    "huá",
+    "àn",
+    "chuān",
+    "yuán"
+   ],
+   "answer": 3,
+   "explain": "“园”读 yuán。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0030",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“林”读音正确的是哪个？",
+   "options": [
+    "lín",
+    "céng",
+    "sè",
+    "cǎo"
+   ],
+   "answer": 0,
+   "explain": "“林”读 lín。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0031",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“桥”读音正确的是哪个？",
+   "options": [
+    "lì",
+    "hú",
+    "qiáo",
+    "měi"
+   ],
+   "answer": 2,
+   "explain": "“桥”读 qiáo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0032",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“湖”读音正确的是哪个？",
+   "options": [
+    "hú",
+    "zì",
+    "yún",
+    "làng"
+   ],
+   "answer": 0,
+   "explain": "“湖”读 hú。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0033",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“海”读音正确的是哪个？",
+   "options": [
+    "hǎi",
+    "shā",
+    "shí",
+    "tān"
+   ],
+   "answer": 0,
+   "explain": "“海”读 hǎi。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0034",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“岛”读音正确的是哪个？",
+   "options": [
+    "xīng",
+    "dǎo",
+    "yǔ",
+    "lì"
+   ],
+   "answer": 1,
+   "explain": "“岛”读 dǎo。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0035",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“岸”读音正确的是哪个？",
+   "options": [
+    "shān",
+    "àn",
+    "láo",
+    "chuān"
+   ],
+   "answer": 1,
+   "explain": "“岸”读 àn。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0036",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“滩”读音正确的是哪个？",
+   "options": [
+    "tān",
+    "shān",
+    "dōng",
+    "qiáo"
+   ],
+   "answer": 0,
+   "explain": "“滩”读 tān。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0037",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“沙”读音正确的是哪个？",
+   "options": [
+    "shā",
+    "zuò",
+    "dēng",
+    "cí"
+   ],
+   "answer": 0,
+   "explain": "“沙”读 shā。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0038",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“石”读音正确的是哪个？",
+   "options": [
+    "xià",
+    "guǒ",
+    "shí",
+    "xuě"
+   ],
+   "answer": 2,
+   "explain": "“石”读 shí。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0039",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“树”读音正确的是哪个？",
+   "options": [
+    "cí",
+    "àn",
+    "xià",
+    "shù"
+   ],
+   "answer": 3,
+   "explain": "“树”读 shù。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0040",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“花”读音正确的是哪个？",
+   "options": [
+    "dōng",
+    "huā",
+    "jìn",
+    "píng"
+   ],
+   "answer": 1,
+   "explain": "“花”读 huā。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0041",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“草”读音正确的是哪个？",
+   "options": [
+    "huā",
+    "dēng",
+    "láo",
+    "cǎo"
+   ],
+   "answer": 3,
+   "explain": "“草”读 cǎo。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0042",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“叶”读音正确的是哪个？",
+   "options": [
+    "yè",
+    "qiáo",
+    "jīn",
+    "qiū"
+   ],
+   "answer": 0,
+   "explain": "“叶”读 yè。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0043",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“果”读音正确的是哪个？",
+   "options": [
+    "guǒ",
+    "cí",
+    "àn",
+    "zhōng"
+   ],
+   "answer": 0,
+   "explain": "“果”读 guǒ。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0044",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“秋”读音正确的是哪个？",
+   "options": [
+    "yuán",
+    "jìn",
+    "bō",
+    "qiū"
+   ],
+   "answer": 3,
+   "explain": "“秋”读 qiū。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0045",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“冬”读音正确的是哪个？",
+   "options": [
+    "dōng",
+    "shī",
+    "jīn",
+    "gǔ"
+   ],
+   "answer": 0,
+   "explain": "“冬”读 dōng。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0046",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“春”读音正确的是哪个？",
+   "options": [
+    "píng",
+    "làng",
+    "fēng",
+    "chūn"
+   ],
+   "answer": 3,
+   "explain": "“春”读 chūn。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0047",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“夏”读音正确的是哪个？",
+   "options": [
+    "bō",
+    "dǎo",
+    "xià",
+    "bù"
+   ],
+   "answer": 2,
+   "explain": "“夏”读 xià。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0048",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“雪”读音正确的是哪个？",
+   "options": [
+    "xuě",
+    "měi",
+    "shí",
+    "hǎi"
+   ],
+   "answer": 0,
+   "explain": "“雪”读 xuě。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0049",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“雨”读音正确的是哪个？",
+   "options": [
+    "bù",
+    "yǔ",
+    "hú",
+    "píng"
+   ],
+   "answer": 1,
+   "explain": "“雨”读 yǔ。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0050",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“云”读音正确的是哪个？",
+   "options": [
+    "bù",
+    "jìn",
+    "yún",
+    "cí"
+   ],
+   "answer": 2,
+   "explain": "“云”读 yún。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0051",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“风”读音正确的是哪个？",
+   "options": [
+    "céng",
+    "jīn",
+    "yǔ",
+    "fēng"
+   ],
+   "answer": 3,
+   "explain": "“风”读 fēng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0052",
+   "pack": "yw-g2-s1",
+   "unit": "u1",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "literacy_g2s1",
+   "stem": "“星”读音正确的是哪个？",
+   "options": [
+    "xià",
+    "xīng",
+    "chūn",
+    "shí"
+   ],
+   "answer": 1,
+   "explain": "“星”读 xīng。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "识字",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0053",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“柔软”意思相反的词语是？",
+   "options": [
+    "温柔",
+    "绵软",
+    "坚硬",
+    "松软"
+   ],
+   "answer": 2,
+   "explain": "“柔软”的反义词是“坚硬”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0054",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“立即”意思相近的词语是？",
+   "options": [
+    "马上",
+    "过去",
+    "将来",
+    "以后"
+   ],
+   "answer": 0,
+   "explain": "“立即”的近义词是“马上”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0055",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "温暖",
+    "凉快",
+    "严寒",
+    "冰冷"
+   ],
+   "answer": 0,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0056",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“著名”意思相近的词语是？",
+   "options": [
+    "普通",
+    "平凡",
+    "无名",
+    "有名"
+   ],
+   "answer": 3,
+   "explain": "“著名”的近义词是“有名”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0057",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“勇敢”意思相反的词语是？",
+   "options": [
+    "胆小",
+    "大胆",
+    "勇猛",
+    "无畏"
+   ],
+   "answer": 0,
+   "explain": "“勇敢”的反义词是“胆小”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0058",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“安静”意思相近的词语是？",
+   "options": [
+    "寂静",
+    "喧哗",
+    "嘈杂",
+    "吵闹"
+   ],
+   "answer": 0,
+   "explain": "“安静”的近义词是“寂静”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0059",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“宽阔”意思相反的词语是？",
+   "options": [
+    "广大",
+    "狭窄",
+    "宽广",
+    "辽阔"
+   ],
+   "answer": 1,
+   "explain": "“宽阔”的反义词是“狭窄”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0060",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“忽然”意思相近的词语是？",
+   "options": [
+    "慢慢",
+    "渐渐",
+    "缓缓",
+    "突然"
+   ],
+   "answer": 3,
+   "explain": "“忽然”的近义词是“突然”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0061",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“宽阔”意思相反的词语是？",
+   "options": [
+    "狭窄",
+    "宽广",
+    "广大",
+    "辽阔"
+   ],
+   "answer": 0,
+   "explain": "“宽阔”的反义词是“狭窄”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0062",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“仔细”意思相近的词语是？",
+   "options": [
+    "草率",
+    "粗心",
+    "马虎",
+    "认真"
+   ],
+   "answer": 3,
+   "explain": "“仔细”的近义词是“认真”。",
+   "difficulty": 1,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0063",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“柔软”意思相反的词语是？",
+   "options": [
+    "松软",
+    "坚硬",
+    "绵软",
+    "温柔"
+   ],
+   "answer": 1,
+   "explain": "“柔软”的反义词是“坚硬”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0064",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“高兴”意思相近的词语是？",
+   "options": [
+    "快乐",
+    "难过",
+    "悲伤",
+    "忧愁"
+   ],
+   "answer": 0,
+   "explain": "“高兴”的近义词是“快乐”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0065",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "温暖",
+    "冰冷",
+    "严寒",
+    "凉快"
+   ],
+   "answer": 0,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0066",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“忽然”意思相近的词语是？",
+   "options": [
+    "慢慢",
+    "突然",
+    "渐渐",
+    "缓缓"
+   ],
+   "answer": 1,
+   "explain": "“忽然”的近义词是“突然”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0067",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“热闹”意思相反的词语是？",
+   "options": [
+    "红火",
+    "繁华",
+    "喧闹",
+    "冷清"
+   ],
+   "answer": 3,
+   "explain": "“热闹”的反义词是“冷清”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0068",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“高兴”意思相近的词语是？",
+   "options": [
+    "忧愁",
+    "悲伤",
+    "难过",
+    "快乐"
+   ],
+   "answer": 3,
+   "explain": "“高兴”的近义词是“快乐”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0069",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“干燥”意思相反的词语是？",
+   "options": [
+    "干旱",
+    "潮湿",
+    "干枯",
+    "枯燥"
+   ],
+   "answer": 1,
+   "explain": "“干燥”的反义词是“潮湿”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0070",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“安静”意思相近的词语是？",
+   "options": [
+    "吵闹",
+    "寂静",
+    "喧哗",
+    "嘈杂"
+   ],
+   "answer": 1,
+   "explain": "“安静”的近义词是“寂静”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0071",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“柔软”意思相反的词语是？",
+   "options": [
+    "坚硬",
+    "温柔",
+    "绵软",
+    "松软"
+   ],
+   "answer": 0,
+   "explain": "“柔软”的反义词是“坚硬”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0072",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“仔细”意思相近的词语是？",
+   "options": [
+    "马虎",
+    "认真",
+    "草率",
+    "粗心"
+   ],
+   "answer": 1,
+   "explain": "“仔细”的近义词是“认真”。",
+   "difficulty": 1,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0073",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“明亮”意思相反的词语是？",
+   "options": [
+    "昏暗",
+    "光亮",
+    "透彻",
+    "清晰"
+   ],
+   "answer": 0,
+   "explain": "“明亮”的反义词是“昏暗”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0074",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“高兴”意思相近的词语是？",
+   "options": [
+    "快乐",
+    "忧愁",
+    "难过",
+    "悲伤"
+   ],
+   "answer": 0,
+   "explain": "“高兴”的近义词是“快乐”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0075",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "凉快",
+    "温暖",
+    "冰冷",
+    "严寒"
+   ],
+   "answer": 1,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0076",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“如果”意思相近的词语是？",
+   "options": [
+    "所以",
+    "假如",
+    "因为",
+    "但是"
+   ],
+   "answer": 1,
+   "explain": "“如果”的近义词是“假如”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0077",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“高兴”意思相反的词语是？",
+   "options": [
+    "难过",
+    "愉快",
+    "开心",
+    "快乐"
+   ],
+   "answer": 0,
+   "explain": "“高兴”的反义词是“难过”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0078",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“仔细”意思相近的词语是？",
+   "options": [
+    "马虎",
+    "草率",
+    "粗心",
+    "认真"
+   ],
+   "answer": 3,
+   "explain": "“仔细”的近义词是“认真”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0079",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“干燥”意思相反的词语是？",
+   "options": [
+    "干枯",
+    "潮湿",
+    "枯燥",
+    "干旱"
+   ],
+   "answer": 1,
+   "explain": "“干燥”的反义词是“潮湿”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0080",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“如果”意思相近的词语是？",
+   "options": [
+    "但是",
+    "假如",
+    "因为",
+    "所以"
+   ],
+   "answer": 1,
+   "explain": "“如果”的近义词是“假如”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0081",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "冰冷",
+    "严寒",
+    "凉快",
+    "温暖"
+   ],
+   "answer": 3,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0082",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“如果”意思相近的词语是？",
+   "options": [
+    "假如",
+    "但是",
+    "所以",
+    "因为"
+   ],
+   "answer": 0,
+   "explain": "“如果”的近义词是“假如”。",
+   "difficulty": 1,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0083",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“干燥”意思相反的词语是？",
+   "options": [
+    "枯燥",
+    "干旱",
+    "潮湿",
+    "干枯"
+   ],
+   "answer": 2,
+   "explain": "“干燥”的反义词是“潮湿”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0084",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“著名”意思相近的词语是？",
+   "options": [
+    "平凡",
+    "有名",
+    "普通",
+    "无名"
+   ],
+   "answer": 1,
+   "explain": "“著名”的近义词是“有名”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0085",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "冰冷",
+    "严寒",
+    "凉快",
+    "温暖"
+   ],
+   "answer": 3,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0086",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“仔细”意思相近的词语是？",
+   "options": [
+    "认真",
+    "马虎",
+    "草率",
+    "粗心"
+   ],
+   "answer": 0,
+   "explain": "“仔细”的近义词是“认真”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0087",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“明亮”意思相反的词语是？",
+   "options": [
+    "透彻",
+    "昏暗",
+    "光亮",
+    "清晰"
+   ],
+   "answer": 1,
+   "explain": "“明亮”的反义词是“昏暗”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0088",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“如果”意思相近的词语是？",
+   "options": [
+    "但是",
+    "所以",
+    "因为",
+    "假如"
+   ],
+   "answer": 3,
+   "explain": "“如果”的近义词是“假如”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0089",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“宽阔”意思相反的词语是？",
+   "options": [
+    "狭窄",
+    "辽阔",
+    "广大",
+    "宽广"
+   ],
+   "answer": 0,
+   "explain": "“宽阔”的反义词是“狭窄”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0090",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“安静”意思相近的词语是？",
+   "options": [
+    "吵闹",
+    "寂静",
+    "嘈杂",
+    "喧哗"
+   ],
+   "answer": 1,
+   "explain": "“安静”的近义词是“寂静”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0091",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“宽阔”意思相反的词语是？",
+   "options": [
+    "宽广",
+    "辽阔",
+    "狭窄",
+    "广大"
+   ],
+   "answer": 2,
+   "explain": "“宽阔”的反义词是“狭窄”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0092",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“仔细”意思相近的词语是？",
+   "options": [
+    "草率",
+    "认真",
+    "马虎",
+    "粗心"
+   ],
+   "answer": 1,
+   "explain": "“仔细”的近义词是“认真”。",
+   "difficulty": 1,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0093",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "温暖",
+    "凉快",
+    "严寒",
+    "冰冷"
+   ],
+   "answer": 0,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0094",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“著名”意思相近的词语是？",
+   "options": [
+    "平凡",
+    "有名",
+    "无名",
+    "普通"
+   ],
+   "answer": 1,
+   "explain": "“著名”的近义词是“有名”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0095",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "严寒",
+    "温暖",
+    "冰冷",
+    "凉快"
+   ],
+   "answer": 1,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0096",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“美丽”意思相近的词语是？",
+   "options": [
+    "漂亮",
+    "丑恶",
+    "丑陋",
+    "难看"
+   ],
+   "answer": 0,
+   "explain": "“美丽”的近义词是“漂亮”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0097",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“明亮”意思相反的词语是？",
+   "options": [
+    "透彻",
+    "光亮",
+    "清晰",
+    "昏暗"
+   ],
+   "answer": 3,
+   "explain": "“明亮”的反义词是“昏暗”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0098",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“如果”意思相近的词语是？",
+   "options": [
+    "因为",
+    "但是",
+    "假如",
+    "所以"
+   ],
+   "answer": 2,
+   "explain": "“如果”的近义词是“假如”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0099",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“明亮”意思相反的词语是？",
+   "options": [
+    "透彻",
+    "昏暗",
+    "清晰",
+    "光亮"
+   ],
+   "answer": 1,
+   "explain": "“明亮”的反义词是“昏暗”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0100",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“仔细”意思相近的词语是？",
+   "options": [
+    "马虎",
+    "认真",
+    "粗心",
+    "草率"
+   ],
+   "answer": 1,
+   "explain": "“仔细”的近义词是“认真”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0101",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“宽阔”意思相反的词语是？",
+   "options": [
+    "狭窄",
+    "宽广",
+    "辽阔",
+    "广大"
+   ],
+   "answer": 0,
+   "explain": "“宽阔”的反义词是“狭窄”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0102",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“美丽”意思相近的词语是？",
+   "options": [
+    "丑恶",
+    "丑陋",
+    "难看",
+    "漂亮"
+   ],
+   "answer": 3,
+   "explain": "“美丽”的近义词是“漂亮”。",
+   "difficulty": 1,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0103",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "antonym_g2s1",
+   "stem": "与“寒冷”意思相反的词语是？",
+   "options": [
+    "温暖",
+    "冰冷",
+    "严寒",
+    "凉快"
+   ],
+   "answer": 0,
+   "explain": "“寒冷”的反义词是“温暖”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "反义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0104",
+   "pack": "yw-g2-s1",
+   "unit": "u2",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "synonym_g2s1",
+   "stem": "与“立即”意思相近的词语是？",
+   "options": [
+    "以后",
+    "过去",
+    "将来",
+    "马上"
+   ],
+   "answer": 3,
+   "explain": "“立即”的近义词是“马上”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "近义词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0105",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）鸟",
+   "options": [
+    "座",
+    "只",
+    "匹",
+    "头"
+   ],
+   "answer": 1,
+   "explain": "鸟用“只”，所以是“一只鸟”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0106",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）桥",
+   "options": [
+    "座",
+    "朵",
+    "片",
+    "匹"
+   ],
+   "answer": 0,
+   "explain": "桥用“座”，所以是“一座桥”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0107",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）牛",
+   "options": [
+    "只",
+    "头",
+    "匹",
+    "条"
+   ],
+   "answer": 1,
+   "explain": "牛用“头”，所以是“一头牛”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0108",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）铅笔",
+   "options": [
+    "把",
+    "支",
+    "朵",
+    "张"
+   ],
+   "answer": 1,
+   "explain": "铅笔用“支”，所以是“一支铅笔”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0109",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）房子",
+   "options": [
+    "间",
+    "座",
+    "朵",
+    "片"
+   ],
+   "answer": 0,
+   "explain": "房子用“间”，所以是“一间房子”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0110",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）花",
+   "options": [
+    "条",
+    "匹",
+    "片",
+    "朵"
+   ],
+   "answer": 3,
+   "explain": "花用“朵”，所以是“一朵花”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0111",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）铅笔",
+   "options": [
+    "条",
+    "支",
+    "朵",
+    "把"
+   ],
+   "answer": 1,
+   "explain": "铅笔用“支”，所以是“一支铅笔”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0112",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）鸟",
+   "options": [
+    "只",
+    "头",
+    "匹",
+    "条"
+   ],
+   "answer": 0,
+   "explain": "鸟用“只”，所以是“一只鸟”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0113",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）纸",
+   "options": [
+    "匹",
+    "朵",
+    "条",
+    "张"
+   ],
+   "answer": 3,
+   "explain": "纸用“张”，所以是“一张纸”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0114",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）树叶",
+   "options": [
+    "朵",
+    "片",
+    "条",
+    "匹"
+   ],
+   "answer": 1,
+   "explain": "树叶用“片”，所以是“一片树叶”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0115",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）鸟",
+   "options": [
+    "座",
+    "匹",
+    "只",
+    "头"
+   ],
+   "answer": 2,
+   "explain": "鸟用“只”，所以是“一只鸟”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0116",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）马",
+   "options": [
+    "条",
+    "只",
+    "匹",
+    "张"
+   ],
+   "answer": 2,
+   "explain": "马用“匹”，所以是“一匹马”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0117",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）河",
+   "options": [
+    "条",
+    "片",
+    "头",
+    "朵"
+   ],
+   "answer": 0,
+   "explain": "河用“条”，所以是“一条河”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0118",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）纸",
+   "options": [
+    "张",
+    "条",
+    "匹",
+    "片"
+   ],
+   "answer": 0,
+   "explain": "纸用“张”，所以是“一张纸”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0119",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）星星",
+   "options": [
+    "座",
+    "条",
+    "片",
+    "颗"
+   ],
+   "answer": 3,
+   "explain": "星星用“颗”，所以是“一颗星星”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0120",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）纸",
+   "options": [
+    "朵",
+    "张",
+    "片",
+    "条"
+   ],
+   "answer": 1,
+   "explain": "纸用“张”，所以是“一张纸”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0121",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）树叶",
+   "options": [
+    "匹",
+    "条",
+    "头",
+    "片"
+   ],
+   "answer": 3,
+   "explain": "树叶用“片”，所以是“一片树叶”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0122",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）马",
+   "options": [
+    "匹",
+    "张",
+    "只",
+    "头"
+   ],
+   "answer": 0,
+   "explain": "马用“匹”，所以是“一匹马”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0123",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）牛",
+   "options": [
+    "头",
+    "座",
+    "只",
+    "条"
+   ],
+   "answer": 0,
+   "explain": "牛用“头”，所以是“一头牛”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0124",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）花",
+   "options": [
+    "片",
+    "朵",
+    "匹",
+    "座"
+   ],
+   "answer": 1,
+   "explain": "花用“朵”，所以是“一朵花”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0125",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）铅笔",
+   "options": [
+    "支",
+    "条",
+    "张",
+    "朵"
+   ],
+   "answer": 0,
+   "explain": "铅笔用“支”，所以是“一支铅笔”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0126",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）船",
+   "options": [
+    "朵",
+    "艘",
+    "座",
+    "条"
+   ],
+   "answer": 1,
+   "explain": "船用“艘”，所以是“一艘船”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0127",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）纸",
+   "options": [
+    "朵",
+    "条",
+    "片",
+    "张"
+   ],
+   "answer": 3,
+   "explain": "纸用“张”，所以是“一张纸”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0128",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）花",
+   "options": [
+    "匹",
+    "片",
+    "座",
+    "朵"
+   ],
+   "answer": 3,
+   "explain": "花用“朵”，所以是“一朵花”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0129",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）星星",
+   "options": [
+    "朵",
+    "座",
+    "颗",
+    "片"
+   ],
+   "answer": 2,
+   "explain": "星星用“颗”，所以是“一颗星星”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0130",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）花",
+   "options": [
+    "片",
+    "条",
+    "座",
+    "朵"
+   ],
+   "answer": 3,
+   "explain": "花用“朵”，所以是“一朵花”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0131",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）牛",
+   "options": [
+    "头",
+    "条",
+    "只",
+    "匹"
+   ],
+   "answer": 0,
+   "explain": "牛用“头”，所以是“一头牛”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0132",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）伞",
+   "options": [
+    "座",
+    "把",
+    "朵",
+    "条"
+   ],
+   "answer": 1,
+   "explain": "伞用“把”，所以是“一把伞”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0133",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）书",
+   "options": [
+    "本",
+    "张",
+    "座",
+    "朵"
+   ],
+   "answer": 0,
+   "explain": "书用“本”，所以是“一本书”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0134",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）伞",
+   "options": [
+    "张",
+    "座",
+    "把",
+    "朵"
+   ],
+   "answer": 2,
+   "explain": "伞用“把”，所以是“一把伞”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0135",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）船",
+   "options": [
+    "座",
+    "条",
+    "匹",
+    "艘"
+   ],
+   "answer": 3,
+   "explain": "船用“艘”，所以是“一艘船”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0136",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）书",
+   "options": [
+    "本",
+    "片",
+    "朵",
+    "座"
+   ],
+   "answer": 0,
+   "explain": "书用“本”，所以是“一本书”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0137",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）星星",
+   "options": [
+    "条",
+    "朵",
+    "颗",
+    "片"
+   ],
+   "answer": 2,
+   "explain": "星星用“颗”，所以是“一颗星星”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0138",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）树叶",
+   "options": [
+    "片",
+    "匹",
+    "朵",
+    "条"
+   ],
+   "answer": 0,
+   "explain": "树叶用“片”，所以是“一片树叶”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0139",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）河",
+   "options": [
+    "座",
+    "条",
+    "片",
+    "朵"
+   ],
+   "answer": 1,
+   "explain": "河用“条”，所以是“一条河”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0140",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）房子",
+   "options": [
+    "朵",
+    "间",
+    "片",
+    "座"
+   ],
+   "answer": 1,
+   "explain": "房子用“间”，所以是“一间房子”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0141",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）铅笔",
+   "options": [
+    "把",
+    "条",
+    "支",
+    "朵"
+   ],
+   "answer": 2,
+   "explain": "铅笔用“支”，所以是“一支铅笔”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0142",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）马",
+   "options": [
+    "匹",
+    "头",
+    "张",
+    "只"
+   ],
+   "answer": 0,
+   "explain": "马用“匹”，所以是“一匹马”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0143",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）伞",
+   "options": [
+    "张",
+    "座",
+    "把",
+    "条"
+   ],
+   "answer": 2,
+   "explain": "伞用“把”，所以是“一把伞”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0144",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）山",
+   "options": [
+    "朵",
+    "片",
+    "条",
+    "座"
+   ],
+   "answer": 3,
+   "explain": "山用“座”，所以是“一座山”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0145",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）星星",
+   "options": [
+    "座",
+    "条",
+    "朵",
+    "颗"
+   ],
+   "answer": 3,
+   "explain": "星星用“颗”，所以是“一颗星星”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0146",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）山",
+   "options": [
+    "条",
+    "片",
+    "朵",
+    "座"
+   ],
+   "answer": 3,
+   "explain": "山用“座”，所以是“一座山”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0147",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）铅笔",
+   "options": [
+    "支",
+    "条",
+    "朵",
+    "把"
+   ],
+   "answer": 0,
+   "explain": "铅笔用“支”，所以是“一支铅笔”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0148",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）纸",
+   "options": [
+    "张",
+    "片",
+    "朵",
+    "匹"
+   ],
+   "answer": 0,
+   "explain": "纸用“张”，所以是“一张纸”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0149",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）马",
+   "options": [
+    "条",
+    "头",
+    "只",
+    "匹"
+   ],
+   "answer": 3,
+   "explain": "马用“匹”，所以是“一匹马”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0150",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）船",
+   "options": [
+    "条",
+    "座",
+    "匹",
+    "艘"
+   ],
+   "answer": 3,
+   "explain": "船用“艘”，所以是“一艘船”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0151",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）山",
+   "options": [
+    "片",
+    "条",
+    "匹",
+    "座"
+   ],
+   "answer": 3,
+   "explain": "山用“座”，所以是“一座山”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0152",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）树叶",
+   "options": [
+    "头",
+    "片",
+    "匹",
+    "朵"
+   ],
+   "answer": 1,
+   "explain": "树叶用“片”，所以是“一片树叶”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0153",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）房子",
+   "options": [
+    "朵",
+    "条",
+    "片",
+    "间"
+   ],
+   "answer": 3,
+   "explain": "房子用“间”，所以是“一间房子”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0154",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）星星",
+   "options": [
+    "颗",
+    "座",
+    "条",
+    "片"
+   ],
+   "answer": 0,
+   "explain": "星星用“颗”，所以是“一颗星星”。",
+   "difficulty": 1,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0155",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）树叶",
+   "options": [
+    "头",
+    "朵",
+    "片",
+    "条"
+   ],
+   "answer": 2,
+   "explain": "树叶用“片”，所以是“一片树叶”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0156",
+   "pack": "yw-g2-s1",
+   "unit": "u3",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "measure_word",
+   "stem": "一（　）马",
+   "options": [
+    "头",
+    "条",
+    "匹",
+    "只"
+   ],
+   "answer": 2,
+   "explain": "马用“匹”，所以是“一匹马”。",
+   "difficulty": 1,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "量词",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0157",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“奶奶把饭菜做好了。”改成被字句，正确的是？",
+   "options": [
+    "作业被小明写完了。",
+    "玩具被弟弟收起来了。",
+    "饭菜被奶奶做好了。",
+    "衣服被妈妈洗干净了。"
+   ],
+   "answer": 2,
+   "explain": "把字句改被字句：“奶奶把饭菜…”改成“…被奶奶…”，即“饭菜被奶奶做好了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0158",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“衣服被妈妈洗干净了。”改成把字句，正确的是？",
+   "options": [
+    "姐姐把书包整理好了。",
+    "我把窗户关上了。",
+    "老师把题目讲清楚了。",
+    "妈妈把衣服洗干净了。"
+   ],
+   "answer": 3,
+   "explain": "被字句改把字句：“衣服被妈妈…”改成“妈妈把衣服…”，即“妈妈把衣服洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0159",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“老师把题目讲清楚了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。",
+    "车被爸爸修好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“老师把题目…”改成“…被老师…”，即“题目被老师讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0160",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“题目被老师讲清楚了。”改成把字句，正确的是？",
+   "options": [
+    "老师把题目讲清楚了。",
+    "弟弟把玩具收起来了。",
+    "奶奶把饭菜做好了。",
+    "妈妈把衣服洗干净了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“题目被老师…”改成“老师把题目…”，即“老师把题目讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0161",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“老师把题目讲清楚了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "书包被姐姐整理好了。",
+    "窗户被我关上了。",
+    "题目被老师讲清楚了。"
+   ],
+   "answer": 3,
+   "explain": "把字句改被字句：“老师把题目…”改成“…被老师…”，即“题目被老师讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0162",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“衣服被妈妈洗干净了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "老师把题目讲清楚了。",
+    "妈妈把衣服洗干净了。",
+    "弟弟把玩具收起来了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“衣服被妈妈…”改成“妈妈把衣服…”，即“妈妈把衣服洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0163",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“老师把题目讲清楚了。”改成被字句，正确的是？",
+   "options": [
+    "作业被小明写完了。",
+    "题目被老师讲清楚了。",
+    "车被爸爸修好了。",
+    "书包被姐姐整理好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“老师把题目…”改成“…被老师…”，即“题目被老师讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0164",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“窗户被我关上了。”改成把字句，正确的是？",
+   "options": [
+    "小明把作业写完了。",
+    "妈妈把衣服洗干净了。",
+    "我把窗户关上了。",
+    "弟弟把玩具收起来了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“窗户被我…”改成“我把窗户…”，即“我把窗户关上了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0165",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“我把窗户关上了。”改成被字句，正确的是？",
+   "options": [
+    "作业被小明写完了。",
+    "窗户被我关上了。",
+    "衣服被妈妈洗干净了。",
+    "饭菜被奶奶做好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“我把窗户…”改成“…被我…”，即“窗户被我关上了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0166",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“题目被老师讲清楚了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "老师把题目讲清楚了。",
+    "姐姐把书包整理好了。",
+    "小明把作业写完了。"
+   ],
+   "answer": 1,
+   "explain": "被字句改把字句：“题目被老师…”改成“老师把题目…”，即“老师把题目讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0167",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“妈妈把衣服洗干净了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "车被爸爸修好了。",
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。"
+   ],
+   "answer": 3,
+   "explain": "把字句改被字句：“妈妈把衣服…”改成“…被妈妈…”，即“衣服被妈妈洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0168",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“衣服被妈妈洗干净了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "老师把题目讲清楚了。",
+    "妈妈把衣服洗干净了。",
+    "奶奶把饭菜做好了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“衣服被妈妈…”改成“妈妈把衣服…”，即“妈妈把衣服洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0169",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“小明把作业写完了。”改成被字句，正确的是？",
+   "options": [
+    "衣服被妈妈洗干净了。",
+    "作业被小明写完了。",
+    "书包被姐姐整理好了。",
+    "饭菜被奶奶做好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“小明把作业…”改成“…被小明…”，即“作业被小明写完了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0170",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“题目被老师讲清楚了。”改成把字句，正确的是？",
+   "options": [
+    "妈妈把衣服洗干净了。",
+    "老师把题目讲清楚了。",
+    "小明把作业写完了。",
+    "我把窗户关上了。"
+   ],
+   "answer": 1,
+   "explain": "被字句改把字句：“题目被老师…”改成“老师把题目…”，即“老师把题目讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0171",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“妈妈把衣服洗干净了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。",
+    "窗户被我关上了。"
+   ],
+   "answer": 2,
+   "explain": "把字句改被字句：“妈妈把衣服…”改成“…被妈妈…”，即“衣服被妈妈洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0172",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“玩具被弟弟收起来了。”改成把字句，正确的是？",
+   "options": [
+    "奶奶把饭菜做好了。",
+    "妈妈把衣服洗干净了。",
+    "爸爸把车修好了。",
+    "弟弟把玩具收起来了。"
+   ],
+   "answer": 3,
+   "explain": "被字句改把字句：“玩具被弟弟…”改成“弟弟把玩具…”，即“弟弟把玩具收起来了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0173",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“爸爸把车修好了。”改成被字句，正确的是？",
+   "options": [
+    "窗户被我关上了。",
+    "车被爸爸修好了。",
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“爸爸把车…”改成“…被爸爸…”，即“车被爸爸修好了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0174",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“车被爸爸修好了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "奶奶把饭菜做好了。",
+    "老师把题目讲清楚了。",
+    "爸爸把车修好了。"
+   ],
+   "answer": 3,
+   "explain": "被字句改把字句：“车被爸爸…”改成“爸爸把车…”，即“爸爸把车修好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0175",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“弟弟把玩具收起来了。”改成被字句，正确的是？",
+   "options": [
+    "车被爸爸修好了。",
+    "玩具被弟弟收起来了。",
+    "作业被小明写完了。",
+    "饭菜被奶奶做好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“弟弟把玩具…”改成“…被弟弟…”，即“玩具被弟弟收起来了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0176",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“车被爸爸修好了。”改成把字句，正确的是？",
+   "options": [
+    "小明把作业写完了。",
+    "爸爸把车修好了。",
+    "姐姐把书包整理好了。",
+    "老师把题目讲清楚了。"
+   ],
+   "answer": 1,
+   "explain": "被字句改把字句：“车被爸爸…”改成“爸爸把车…”，即“爸爸把车修好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0177",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“爸爸把车修好了。”改成被字句，正确的是？",
+   "options": [
+    "书包被姐姐整理好了。",
+    "作业被小明写完了。",
+    "玩具被弟弟收起来了。",
+    "车被爸爸修好了。"
+   ],
+   "answer": 3,
+   "explain": "把字句改被字句：“爸爸把车…”改成“…被爸爸…”，即“车被爸爸修好了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0178",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“衣服被妈妈洗干净了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "妈妈把衣服洗干净了。",
+    "小明把作业写完了。",
+    "爸爸把车修好了。"
+   ],
+   "answer": 1,
+   "explain": "被字句改把字句：“衣服被妈妈…”改成“妈妈把衣服…”，即“妈妈把衣服洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0179",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“弟弟把玩具收起来了。”改成被字句，正确的是？",
+   "options": [
+    "题目被老师讲清楚了。",
+    "玩具被弟弟收起来了。",
+    "饭菜被奶奶做好了。",
+    "作业被小明写完了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“弟弟把玩具…”改成“…被弟弟…”，即“玩具被弟弟收起来了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0180",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“作业被小明写完了。”改成把字句，正确的是？",
+   "options": [
+    "爸爸把车修好了。",
+    "奶奶把饭菜做好了。",
+    "小明把作业写完了。",
+    "妈妈把衣服洗干净了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“作业被小明…”改成“小明把作业…”，即“小明把作业写完了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0181",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“弟弟把玩具收起来了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "玩具被弟弟收起来了。",
+    "窗户被我关上了。",
+    "作业被小明写完了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“弟弟把玩具…”改成“…被弟弟…”，即“玩具被弟弟收起来了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0182",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“书包被姐姐整理好了。”改成把字句，正确的是？",
+   "options": [
+    "弟弟把玩具收起来了。",
+    "小明把作业写完了。",
+    "姐姐把书包整理好了。",
+    "我把窗户关上了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“书包被姐姐…”改成“姐姐把书包…”，即“姐姐把书包整理好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0183",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“妈妈把衣服洗干净了。”改成被字句，正确的是？",
+   "options": [
+    "玩具被弟弟收起来了。",
+    "题目被老师讲清楚了。",
+    "作业被小明写完了。",
+    "衣服被妈妈洗干净了。"
+   ],
+   "answer": 3,
+   "explain": "把字句改被字句：“妈妈把衣服…”改成“…被妈妈…”，即“衣服被妈妈洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0184",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“衣服被妈妈洗干净了。”改成把字句，正确的是？",
+   "options": [
+    "妈妈把衣服洗干净了。",
+    "爸爸把车修好了。",
+    "奶奶把饭菜做好了。",
+    "弟弟把玩具收起来了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“衣服被妈妈…”改成“妈妈把衣服…”，即“妈妈把衣服洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0185",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“小明把作业写完了。”改成被字句，正确的是？",
+   "options": [
+    "题目被老师讲清楚了。",
+    "书包被姐姐整理好了。",
+    "作业被小明写完了。",
+    "玩具被弟弟收起来了。"
+   ],
+   "answer": 2,
+   "explain": "把字句改被字句：“小明把作业…”改成“…被小明…”，即“作业被小明写完了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0186",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“饭菜被奶奶做好了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "姐姐把书包整理好了。",
+    "奶奶把饭菜做好了。",
+    "爸爸把车修好了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“饭菜被奶奶…”改成“奶奶把饭菜…”，即“奶奶把饭菜做好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0187",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“弟弟把玩具收起来了。”改成被字句，正确的是？",
+   "options": [
+    "玩具被弟弟收起来了。",
+    "车被爸爸修好了。",
+    "作业被小明写完了。",
+    "书包被姐姐整理好了。"
+   ],
+   "answer": 0,
+   "explain": "把字句改被字句：“弟弟把玩具…”改成“…被弟弟…”，即“玩具被弟弟收起来了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0188",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“车被爸爸修好了。”改成把字句，正确的是？",
+   "options": [
+    "爸爸把车修好了。",
+    "弟弟把玩具收起来了。",
+    "小明把作业写完了。",
+    "姐姐把书包整理好了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“车被爸爸…”改成“爸爸把车…”，即“爸爸把车修好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0189",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“老师把题目讲清楚了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "题目被老师讲清楚了。",
+    "玩具被弟弟收起来了。",
+    "书包被姐姐整理好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“老师把题目…”改成“…被老师…”，即“题目被老师讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0190",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“题目被老师讲清楚了。”改成把字句，正确的是？",
+   "options": [
+    "妈妈把衣服洗干净了。",
+    "小明把作业写完了。",
+    "弟弟把玩具收起来了。",
+    "老师把题目讲清楚了。"
+   ],
+   "answer": 3,
+   "explain": "被字句改把字句：“题目被老师…”改成“老师把题目…”，即“老师把题目讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0191",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“爸爸把车修好了。”改成被字句，正确的是？",
+   "options": [
+    "车被爸爸修好了。",
+    "窗户被我关上了。",
+    "作业被小明写完了。",
+    "玩具被弟弟收起来了。"
+   ],
+   "answer": 0,
+   "explain": "把字句改被字句：“爸爸把车…”改成“…被爸爸…”，即“车被爸爸修好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0192",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“车被爸爸修好了。”改成把字句，正确的是？",
+   "options": [
+    "我把窗户关上了。",
+    "老师把题目讲清楚了。",
+    "姐姐把书包整理好了。",
+    "爸爸把车修好了。"
+   ],
+   "answer": 3,
+   "explain": "被字句改把字句：“车被爸爸…”改成“爸爸把车…”，即“爸爸把车修好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0193",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“妈妈把衣服洗干净了。”改成被字句，正确的是？",
+   "options": [
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。",
+    "饭菜被奶奶做好了。",
+    "作业被小明写完了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“妈妈把衣服…”改成“…被妈妈…”，即“衣服被妈妈洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0194",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“作业被小明写完了。”改成把字句，正确的是？",
+   "options": [
+    "小明把作业写完了。",
+    "老师把题目讲清楚了。",
+    "爸爸把车修好了。",
+    "奶奶把饭菜做好了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“作业被小明…”改成“小明把作业…”，即“小明把作业写完了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0195",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“我把窗户关上了。”改成被字句，正确的是？",
+   "options": [
+    "车被爸爸修好了。",
+    "窗户被我关上了。",
+    "玩具被弟弟收起来了。",
+    "饭菜被奶奶做好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“我把窗户…”改成“…被我…”，即“窗户被我关上了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0196",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“题目被老师讲清楚了。”改成把字句，正确的是？",
+   "options": [
+    "奶奶把饭菜做好了。",
+    "姐姐把书包整理好了。",
+    "老师把题目讲清楚了。",
+    "弟弟把玩具收起来了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“题目被老师…”改成“老师把题目…”，即“老师把题目讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0197",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“小明把作业写完了。”改成被字句，正确的是？",
+   "options": [
+    "题目被老师讲清楚了。",
+    "作业被小明写完了。",
+    "窗户被我关上了。",
+    "车被爸爸修好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“小明把作业…”改成“…被小明…”，即“作业被小明写完了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0198",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“车被爸爸修好了。”改成把字句，正确的是？",
+   "options": [
+    "爸爸把车修好了。",
+    "妈妈把衣服洗干净了。",
+    "弟弟把玩具收起来了。",
+    "小明把作业写完了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“车被爸爸…”改成“爸爸把车…”，即“爸爸把车修好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0199",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“妈妈把衣服洗干净了。”改成被字句，正确的是？",
+   "options": [
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。",
+    "作业被小明写完了。",
+    "饭菜被奶奶做好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“妈妈把衣服…”改成“…被妈妈…”，即“衣服被妈妈洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0200",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“饭菜被奶奶做好了。”改成把字句，正确的是？",
+   "options": [
+    "老师把题目讲清楚了。",
+    "爸爸把车修好了。",
+    "奶奶把饭菜做好了。",
+    "小明把作业写完了。"
+   ],
+   "answer": 2,
+   "explain": "被字句改把字句：“饭菜被奶奶…”改成“奶奶把饭菜…”，即“奶奶把饭菜做好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0201",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“小明把作业写完了。”改成被字句，正确的是？",
+   "options": [
+    "书包被姐姐整理好了。",
+    "玩具被弟弟收起来了。",
+    "作业被小明写完了。",
+    "窗户被我关上了。"
+   ],
+   "answer": 2,
+   "explain": "把字句改被字句：“小明把作业…”改成“…被小明…”，即“作业被小明写完了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0202",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“窗户被我关上了。”改成把字句，正确的是？",
+   "options": [
+    "弟弟把玩具收起来了。",
+    "我把窗户关上了。",
+    "爸爸把车修好了。",
+    "小明把作业写完了。"
+   ],
+   "answer": 1,
+   "explain": "被字句改把字句：“窗户被我…”改成“我把窗户…”，即“我把窗户关上了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0203",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“老师把题目讲清楚了。”改成被字句，正确的是？",
+   "options": [
+    "玩具被弟弟收起来了。",
+    "题目被老师讲清楚了。",
+    "衣服被妈妈洗干净了。",
+    "车被爸爸修好了。"
+   ],
+   "answer": 1,
+   "explain": "把字句改被字句：“老师把题目…”改成“…被老师…”，即“题目被老师讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0204",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“书包被姐姐整理好了。”改成把字句，正确的是？",
+   "options": [
+    "奶奶把饭菜做好了。",
+    "爸爸把车修好了。",
+    "弟弟把玩具收起来了。",
+    "姐姐把书包整理好了。"
+   ],
+   "answer": 3,
+   "explain": "被字句改把字句：“书包被姐姐…”改成“姐姐把书包…”，即“姐姐把书包整理好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0205",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“妈妈把衣服洗干净了。”改成被字句，正确的是？",
+   "options": [
+    "玩具被弟弟收起来了。",
+    "书包被姐姐整理好了。",
+    "衣服被妈妈洗干净了。",
+    "题目被老师讲清楚了。"
+   ],
+   "answer": 2,
+   "explain": "把字句改被字句：“妈妈把衣服…”改成“…被妈妈…”，即“衣服被妈妈洗干净了。”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0206",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“题目被老师讲清楚了。”改成把字句，正确的是？",
+   "options": [
+    "老师把题目讲清楚了。",
+    "爸爸把车修好了。",
+    "小明把作业写完了。",
+    "姐姐把书包整理好了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“题目被老师…”改成“老师把题目…”，即“老师把题目讲清楚了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0207",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“弟弟把玩具收起来了。”改成被字句，正确的是？",
+   "options": [
+    "饭菜被奶奶做好了。",
+    "书包被姐姐整理好了。",
+    "玩具被弟弟收起来了。",
+    "车被爸爸修好了。"
+   ],
+   "answer": 2,
+   "explain": "把字句改被字句：“弟弟把玩具…”改成“…被弟弟…”，即“玩具被弟弟收起来了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0208",
+   "pack": "yw-g2-s1",
+   "unit": "u4",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "sentence_ba_bei",
+   "stem": "把“饭菜被奶奶做好了。”改成把字句，正确的是？",
+   "options": [
+    "奶奶把饭菜做好了。",
+    "弟弟把玩具收起来了。",
+    "小明把作业写完了。",
+    "老师把题目讲清楚了。"
+   ],
+   "answer": 0,
+   "explain": "被字句改把字句：“饭菜被奶奶…”改成“奶奶把饭菜…”，即“奶奶把饭菜做好了。”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "把字句被字句",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0209",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "低头思故乡",
+    "红掌拨清波",
+    "粒粒皆辛苦"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0210",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《登鹳雀楼》（王之涣）中，第 4 句是？",
+   "options": [
+    "更上一层楼",
+    "忙趁东风放纸鸢",
+    "红掌拨清波",
+    "低头思故乡"
+   ],
+   "answer": 0,
+   "explain": "《登鹳雀楼》王之涣：白日依山尽，黄河入海流，欲穷千里目，更上一层楼。第 4 句是“更上一层楼”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0211",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 3 句是？",
+   "options": [
+    "儿童散学归来早",
+    "谁知盘中餐",
+    "欲穷千里目",
+    "夜来风雨声"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 3 句是“儿童散学归来早”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0212",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 2 句是？",
+   "options": [
+    "黄河入海流",
+    "疑是地上霜",
+    "拂堤杨柳醉春烟",
+    "曲项向天歌"
+   ],
+   "answer": 3,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 2 句是“曲项向天歌”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0213",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 2 句是？",
+   "options": [
+    "黄河入海流",
+    "曲项向天歌",
+    "汗滴禾下土",
+    "处处闻啼鸟"
+   ],
+   "answer": 2,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 2 句是“汗滴禾下土”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0214",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 4 句是？",
+   "options": [
+    "花落知多少",
+    "更上一层楼",
+    "忙趁东风放纸鸢",
+    "粒粒皆辛苦"
+   ],
+   "answer": 3,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 4 句是“粒粒皆辛苦”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0215",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 1 句是？",
+   "options": [
+    "春眠不觉晓",
+    "床前明月光",
+    "鹅，鹅，鹅",
+    "白日依山尽"
+   ],
+   "answer": 0,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 1 句是“春眠不觉晓”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0216",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 4 句是？",
+   "options": [
+    "粒粒皆辛苦",
+    "红掌拨清波",
+    "花落知多少",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 0,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 4 句是“粒粒皆辛苦”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0217",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 3 句是？",
+   "options": [
+    "谁知盘中餐",
+    "举头望明月",
+    "夜来风雨声",
+    "欲穷千里目"
+   ],
+   "answer": 0,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 3 句是“谁知盘中餐”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0218",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《登鹳雀楼》（王之涣）中，第 1 句是？",
+   "options": [
+    "白日依山尽",
+    "鹅，鹅，鹅",
+    "草长莺飞二月天",
+    "锄禾日当午"
+   ],
+   "answer": 0,
+   "explain": "《登鹳雀楼》王之涣：白日依山尽，黄河入海流，欲穷千里目，更上一层楼。第 1 句是“白日依山尽”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0219",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 4 句是？",
+   "options": [
+    "粒粒皆辛苦",
+    "花落知多少",
+    "更上一层楼",
+    "低头思故乡"
+   ],
+   "answer": 0,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 4 句是“粒粒皆辛苦”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0220",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 3 句是？",
+   "options": [
+    "夜来风雨声",
+    "谁知盘中餐",
+    "白毛浮绿水",
+    "儿童散学归来早"
+   ],
+   "answer": 1,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 3 句是“谁知盘中餐”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0221",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "春眠不觉晓",
+    "床前明月光",
+    "白日依山尽"
+   ],
+   "answer": 0,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 1 句是“鹅，鹅，鹅”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0222",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《登鹳雀楼》（王之涣）中，第 4 句是？",
+   "options": [
+    "花落知多少",
+    "更上一层楼",
+    "红掌拨清波",
+    "粒粒皆辛苦"
+   ],
+   "answer": 1,
+   "explain": "《登鹳雀楼》王之涣：白日依山尽，黄河入海流，欲穷千里目，更上一层楼。第 4 句是“更上一层楼”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0223",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 3 句是？",
+   "options": [
+    "儿童散学归来早",
+    "欲穷千里目",
+    "白毛浮绿水",
+    "谁知盘中餐"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 3 句是“儿童散学归来早”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0224",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "草长莺飞二月天",
+    "锄禾日当午",
+    "白日依山尽"
+   ],
+   "answer": 2,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是“锄禾日当午”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0225",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "处处闻啼鸟",
+    "拂堤杨柳醉春烟",
+    "汗滴禾下土",
+    "黄河入海流"
+   ],
+   "answer": 0,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是“处处闻啼鸟”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0226",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "白日依山尽",
+    "鹅，鹅，鹅",
+    "床前明月光",
+    "锄禾日当午"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是“床前明月光”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0227",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "花落知多少",
+    "更上一层楼",
+    "粒粒皆辛苦",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 3,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0228",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 4 句是？",
+   "options": [
+    "低头思故乡",
+    "忙趁东风放纸鸢",
+    "花落知多少",
+    "红掌拨清波"
+   ],
+   "answer": 3,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 4 句是“红掌拨清波”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0229",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 4 句是？",
+   "options": [
+    "更上一层楼",
+    "低头思故乡",
+    "花落知多少",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 1,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 4 句是“低头思故乡”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0230",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《登鹳雀楼》（王之涣）中，第 3 句是？",
+   "options": [
+    "白毛浮绿水",
+    "儿童散学归来早",
+    "举头望明月",
+    "欲穷千里目"
+   ],
+   "answer": 3,
+   "explain": "《登鹳雀楼》王之涣：白日依山尽，黄河入海流，欲穷千里目，更上一层楼。第 3 句是“欲穷千里目”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0231",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "处处闻啼鸟",
+    "拂堤杨柳醉春烟",
+    "黄河入海流",
+    "曲项向天歌"
+   ],
+   "answer": 0,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是“处处闻啼鸟”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0232",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "粒粒皆辛苦",
+    "低头思故乡",
+    "花落知多少",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 3,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0233",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 1 句是？",
+   "options": [
+    "锄禾日当午",
+    "草长莺飞二月天",
+    "春眠不觉晓",
+    "床前明月光"
+   ],
+   "answer": 1,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 1 句是“草长莺飞二月天”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0234",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 2 句是？",
+   "options": [
+    "汗滴禾下土",
+    "黄河入海流",
+    "处处闻啼鸟",
+    "曲项向天歌"
+   ],
+   "answer": 0,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 2 句是“汗滴禾下土”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0235",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 4 句是？",
+   "options": [
+    "粒粒皆辛苦",
+    "红掌拨清波",
+    "低头思故乡",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 4 句是“低头思故乡”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0236",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "锄禾日当午",
+    "草长莺飞二月天",
+    "床前明月光"
+   ],
+   "answer": 0,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 1 句是“鹅，鹅，鹅”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0237",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 2 句是？",
+   "options": [
+    "曲项向天歌",
+    "黄河入海流",
+    "疑是地上霜",
+    "处处闻啼鸟"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 2 句是“处处闻啼鸟”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0238",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "花落知多少",
+    "忙趁东风放纸鸢",
+    "低头思故乡",
+    "更上一层楼"
+   ],
+   "answer": 1,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0239",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "床前明月光",
+    "锄禾日当午",
+    "鹅，鹅，鹅",
+    "白日依山尽"
+   ],
+   "answer": 1,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是“锄禾日当午”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0240",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 2 句是？",
+   "options": [
+    "汗滴禾下土",
+    "曲项向天歌",
+    "拂堤杨柳醉春烟",
+    "处处闻啼鸟"
+   ],
+   "answer": 2,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 2 句是“拂堤杨柳醉春烟”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0241",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "春眠不觉晓",
+    "锄禾日当午",
+    "草长莺飞二月天",
+    "白日依山尽"
+   ],
+   "answer": 1,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是“锄禾日当午”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0242",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 3 句是？",
+   "options": [
+    "欲穷千里目",
+    "举头望明月",
+    "白毛浮绿水",
+    "谁知盘中餐"
+   ],
+   "answer": 2,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 3 句是“白毛浮绿水”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0243",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 4 句是？",
+   "options": [
+    "花落知多少",
+    "粒粒皆辛苦",
+    "忙趁东风放纸鸢",
+    "更上一层楼"
+   ],
+   "answer": 1,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 4 句是“粒粒皆辛苦”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0244",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《登鹳雀楼》（王之涣）中，第 1 句是？",
+   "options": [
+    "锄禾日当午",
+    "春眠不觉晓",
+    "白日依山尽",
+    "草长莺飞二月天"
+   ],
+   "answer": 2,
+   "explain": "《登鹳雀楼》王之涣：白日依山尽，黄河入海流，欲穷千里目，更上一层楼。第 1 句是“白日依山尽”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0245",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 1 句是？",
+   "options": [
+    "床前明月光",
+    "鹅，鹅，鹅",
+    "白日依山尽",
+    "春眠不觉晓"
+   ],
+   "answer": 1,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 1 句是“鹅，鹅，鹅”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0246",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "花落知多少",
+    "低头思故乡",
+    "红掌拨清波"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0247",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "床前明月光",
+    "鹅，鹅，鹅",
+    "锄禾日当午",
+    "白日依山尽"
+   ],
+   "answer": 0,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是“床前明月光”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0248",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "鹅，鹅，鹅",
+    "锄禾日当午",
+    "白日依山尽",
+    "床前明月光"
+   ],
+   "answer": 3,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是“床前明月光”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0249",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "低头思故乡",
+    "红掌拨清波",
+    "粒粒皆辛苦"
+   ],
+   "answer": 3,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 4 句是“粒粒皆辛苦”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0250",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 4 句是？",
+   "options": [
+    "低头思故乡",
+    "红掌拨清波",
+    "粒粒皆辛苦",
+    "花落知多少"
+   ],
+   "answer": 3,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 4 句是“花落知多少”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0251",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 3 句是？",
+   "options": [
+    "谁知盘中餐",
+    "夜来风雨声",
+    "举头望明月",
+    "儿童散学归来早"
+   ],
+   "answer": 2,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 3 句是“举头望明月”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0252",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 1 句是？",
+   "options": [
+    "床前明月光",
+    "鹅，鹅，鹅",
+    "白日依山尽",
+    "春眠不觉晓"
+   ],
+   "answer": 0,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 1 句是“床前明月光”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0253",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《咏鹅》（骆宾王）中，第 4 句是？",
+   "options": [
+    "红掌拨清波",
+    "粒粒皆辛苦",
+    "低头思故乡",
+    "忙趁东风放纸鸢"
+   ],
+   "answer": 0,
+   "explain": "《咏鹅》骆宾王：鹅，鹅，鹅，曲项向天歌，白毛浮绿水，红掌拨清波。第 4 句是“红掌拨清波”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0254",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 4 句是？",
+   "options": [
+    "粒粒皆辛苦",
+    "低头思故乡",
+    "花落知多少",
+    "红掌拨清波"
+   ],
+   "answer": 2,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 4 句是“花落知多少”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0255",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《悯农》（李绅）中，第 1 句是？",
+   "options": [
+    "白日依山尽",
+    "草长莺飞二月天",
+    "锄禾日当午",
+    "鹅，鹅，鹅"
+   ],
+   "answer": 2,
+   "explain": "《悯农》李绅：锄禾日当午，汗滴禾下土，谁知盘中餐，粒粒皆辛苦。第 1 句是“锄禾日当午”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0256",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "低头思故乡",
+    "红掌拨清波",
+    "忙趁东风放纸鸢",
+    "更上一层楼"
+   ],
+   "answer": 2,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0257",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《村居》（高鼎）中，第 4 句是？",
+   "options": [
+    "忙趁东风放纸鸢",
+    "花落知多少",
+    "更上一层楼",
+    "粒粒皆辛苦"
+   ],
+   "answer": 0,
+   "explain": "《村居》高鼎：草长莺飞二月天，拂堤杨柳醉春烟，儿童散学归来早，忙趁东风放纸鸢。第 4 句是“忙趁东风放纸鸢”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0258",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《春晓》（孟浩然）中，第 3 句是？",
+   "options": [
+    "白毛浮绿水",
+    "举头望明月",
+    "夜来风雨声",
+    "儿童散学归来早"
+   ],
+   "answer": 2,
+   "explain": "《春晓》孟浩然：春眠不觉晓，处处闻啼鸟，夜来风雨声，花落知多少。第 3 句是“夜来风雨声”。",
+   "difficulty": 2,
+   "rarity": "purple",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0259",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 3 句是？",
+   "options": [
+    "举头望明月",
+    "谁知盘中餐",
+    "儿童散学归来早",
+    "白毛浮绿水"
+   ],
+   "answer": 0,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 3 句是“举头望明月”。",
+   "difficulty": 2,
+   "rarity": "green",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  },
+  {
+   "id": "yw-g2-s1-0260",
+   "pack": "yw-g2-s1",
+   "unit": "u5",
+   "subject": "chinese",
+   "grade": 2,
+   "type": "choice",
+   "point": "poem_g2s1",
+   "stem": "《静夜思》（李白）中，第 3 句是？",
+   "options": [
+    "举头望明月",
+    "谁知盘中餐",
+    "白毛浮绿水",
+    "欲穷千里目"
+   ],
+   "answer": 0,
+   "explain": "《静夜思》李白：床前明月光，疑是地上霜，举头望明月，低头思故乡。第 3 句是“举头望明月”。",
+   "difficulty": 2,
+   "rarity": "blue",
+   "source": "new",
+   "tags": [
+    "古诗",
+    "二年级上册"
+   ]
+  }
+ ]
+}

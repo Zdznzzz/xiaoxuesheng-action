@@ -1,0 +1,342 @@
+[
+ {
+  "id": "yw-g1-s1",
+  "name": "语文·一年级上册",
+  "subject": "chinese",
+  "grade": 1,
+  "semester": 1,
+  "count": 260,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "汉语拼音（一）",
+    "count": 52,
+    "codename": "代号：拼音突袭"
+   },
+   {
+    "id": "u2",
+    "name": "汉语拼音（二）",
+    "count": 52,
+    "codename": "代号：音节校准"
+   },
+   {
+    "id": "u3",
+    "name": "拼一拼",
+    "count": 52,
+    "codename": "代号：声调破译"
+   },
+   {
+    "id": "u4",
+    "name": "笔画笔顺",
+    "count": 52,
+    "codename": "代号：笔顺突进"
+   },
+   {
+    "id": "u5",
+    "name": "偏旁部首",
+    "count": 52,
+    "codename": "代号：部首归位"
+   }
+  ]
+ },
+ {
+  "id": "yw-g1-s2",
+  "name": "语文·一年级下册",
+  "subject": "chinese",
+  "grade": 1,
+  "semester": 2,
+  "count": 240,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "拼音巩固",
+    "count": 48,
+    "codename": "代号：音节复核"
+   },
+   {
+    "id": "u2",
+    "name": "识字",
+    "count": 48,
+    "codename": "代号：字库补录"
+   },
+   {
+    "id": "u3",
+    "name": "词语搭配",
+    "count": 48,
+    "codename": "代号：搭配校准"
+   },
+   {
+    "id": "u4",
+    "name": "简单句子",
+    "count": 48,
+    "codename": "代号：句式整备"
+   },
+   {
+    "id": "u5",
+    "name": "朗读背诵",
+    "count": 48,
+    "codename": "代号：诗文复诵"
+   }
+  ]
+ },
+ {
+  "id": "yw-g2-s1",
+  "name": "语文·二年级上册",
+  "subject": "chinese",
+  "grade": 2,
+  "semester": 1,
+  "count": 260,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "识字",
+    "count": 52,
+    "codename": "代号：字库侦查"
+   },
+   {
+    "id": "u2",
+    "name": "近反义词",
+    "count": 52,
+    "codename": "代号：词义对位"
+   },
+   {
+    "id": "u3",
+    "name": "量词",
+    "count": 52,
+    "codename": "代号：计量匹配"
+   },
+   {
+    "id": "u4",
+    "name": "把字句和被字句",
+    "count": 52,
+    "codename": "代号：句式转换"
+   },
+   {
+    "id": "u5",
+    "name": "古诗",
+    "count": 52,
+    "codename": "代号：诗行锁定"
+   }
+  ]
+ },
+ {
+  "id": "yw-g2-s2",
+  "name": "语文·二年级下册",
+  "subject": "chinese",
+  "grade": 2,
+  "semester": 2,
+  "count": 264,
+  "batchDefault": 5,
+  "units": [
+   {
+    "id": "u1",
+    "name": "识字",
+    "count": 44,
+    "codename": "代号：字库纵深"
+   },
+   {
+    "id": "u2",
+    "name": "多音字",
+    "count": 44,
+    "codename": "代号：异读识别"
+   },
+   {
+    "id": "u3",
+    "name": "成语启蒙",
+    "count": 44,
+    "codename": "代号：成语解码"
+   },
+   {
+    "id": "u4",
+    "name": "句子仿写",
+    "count": 44,
+    "codename": "代号：句式复刻"
+   },
+   {
+    "id": "u5",
+    "name": "看图写话",
+    "count": 44,
+    "codename": "代号：图意研判"
+   },
+   {
+    "id": "u6",
+    "name": "古诗",
+    "count": 44,
+    "codename": "代号：诗文校验"
+   }
+  ]
+ },
+ {
+  "id": "sx-g1-s1",
+  "name": "数学·一年级上册",
+  "subject": "math",
+  "grade": 1,
+  "semester": 1,
+  "count": 192,
+  "batchDefault": 10,
+  "units": [
+   {
+    "id": "u1",
+    "name": "10以内分与合",
+    "count": 36,
+    "codename": "代号：拆解阵地"
+   },
+   {
+    "id": "u2",
+    "name": "20以内加减法",
+    "count": 60,
+    "codename": "代号：减法阵地"
+   },
+   {
+    "id": "u3",
+    "name": "比大小",
+    "count": 36,
+    "codename": "代号：天平衡量"
+   },
+   {
+    "id": "u4",
+    "name": "认识图形",
+    "count": 30,
+    "codename": "代号：轮廓侦察"
+   },
+   {
+    "id": "u5",
+    "name": "认识钟表",
+    "count": 30,
+    "codename": "代号：时间校准"
+   }
+  ]
+ },
+ {
+  "id": "sx-g1-s2",
+  "name": "数学·一年级下册",
+  "subject": "math",
+  "grade": 1,
+  "semester": 2,
+  "count": 220,
+  "batchDefault": 10,
+  "units": [
+   {
+    "id": "u1",
+    "name": "100以内数的认识",
+    "count": 55,
+    "codename": "代号：数位侦测"
+   },
+   {
+    "id": "u2",
+    "name": "100以内加减",
+    "count": 60,
+    "codename": "代号：百数推演"
+   },
+   {
+    "id": "u3",
+    "name": "认识人民币",
+    "count": 55,
+    "codename": "代号：币值核算"
+   },
+   {
+    "id": "u4",
+    "name": "找规律",
+    "count": 50,
+    "codename": "代号：序列识别"
+   }
+  ]
+ },
+ {
+  "id": "sx-g2-s1",
+  "name": "数学·二年级上册",
+  "subject": "math",
+  "grade": 2,
+  "semester": 1,
+  "count": 260,
+  "batchDefault": 10,
+  "units": [
+   {
+    "id": "u1",
+    "name": "100以内加减",
+    "count": 60,
+    "codename": "代号：进退进位"
+   },
+   {
+    "id": "u2",
+    "name": "表内乘法",
+    "count": 60,
+    "codename": "代号：口诀矩阵"
+   },
+   {
+    "id": "u3",
+    "name": "长度单位",
+    "count": 40,
+    "codename": "代号：尺度校准"
+   },
+   {
+    "id": "u4",
+    "name": "角",
+    "count": 36,
+    "codename": "代号：转角工事"
+   },
+   {
+    "id": "u5",
+    "name": "观察物体",
+    "count": 30,
+    "codename": "代号：多面侦查"
+   },
+   {
+    "id": "u6",
+    "name": "认识时间",
+    "count": 34,
+    "codename": "代号：时刻同步"
+   }
+  ]
+ },
+ {
+  "id": "sx-g2-s2",
+  "name": "数学·二年级下册",
+  "subject": "math",
+  "grade": 2,
+  "semester": 2,
+  "count": 254,
+  "batchDefault": 10,
+  "units": [
+   {
+    "id": "u1",
+    "name": "表内除法",
+    "count": 56,
+    "codename": "代号：均分行动"
+   },
+   {
+    "id": "u2",
+    "name": "有余数除法",
+    "count": 48,
+    "codename": "代号：余数追踪"
+   },
+   {
+    "id": "u3",
+    "name": "万以内数的认识",
+    "count": 44,
+    "codename": "代号：数位纵深"
+   },
+   {
+    "id": "u4",
+    "name": "克与千克",
+    "count": 34,
+    "codename": "代号：重量标定"
+   },
+   {
+    "id": "u5",
+    "name": "图形运动",
+    "count": 36,
+    "codename": "代号：位移变换"
+   },
+   {
+    "id": "u6",
+    "name": "数据整理",
+    "count": 36,
+    "codename": "代号：情报汇总"
+   }
+  ]
+ }
+]
