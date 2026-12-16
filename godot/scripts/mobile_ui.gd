@@ -23,14 +23,17 @@ var start_pending=false
 var orientation_paused=false
 
 static func phone_window(window) -> bool:
-	var sz:Vector2i=window.size
-	return sz.x<float(sz.y)*1.2 or (sz.y<600 and sz.x<1100) or OS.has_feature("android") or OS.has_feature("ios") or OS.get_cmdline_user_args().has("--mobile-qa") or (OS.has_feature("web") and bool(JavaScriptBridge.eval("window.WordToyMobile || matchMedia('(pointer:coarse)').matches")))
+	# 所有界面统一使用同一套完整的点击式 UI：不再按设备/触屏区分 mobile。
+	# 题包所有题型（choice/numkey/drag）本来就是大按钮点选，战场答案区也提供屏幕数字键盘，
+	# 桌面/平板/手机统一用 1920×1080 设计坐标渲染，由 Godot 视口缩放适配不同分辨率。
+	return false
 
 func sync(h) -> bool:
 	var window=h.get_window();var sz:Vector2i=window.size
-	var mobile_window=phone_window(window)
+	var mobile_window=phone_window(window)  # 恒为 false
 	if sz==last_size and mobile_window==enabled:return false
-	last_size=sz;var previous=enabled
+	last_size=sz
+	var previous=enabled
 	enabled=mobile_window
 	if enabled:
 		portrait=sz.x<float(sz.y)*1.2
@@ -43,6 +46,7 @@ func sync(h) -> bool:
 			orientation_paused=true;h.bridge.request("pause",{"value":true})
 		elif not portrait and orientation_paused:
 			orientation_paused=false;h.bridge.request("pause",{"value":false})
+	# enabled 恒为 false：统一走完整桌面 UI，不重建切页；若旧状态残留 mobile 则清掉它。
 	return enabled or previous
 
 func button(h,label:String,rect:Rect2,fn:Callable,accent=false,disabled=false,id="") -> Button:
