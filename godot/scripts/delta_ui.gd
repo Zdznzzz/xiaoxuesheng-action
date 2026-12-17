@@ -707,6 +707,13 @@ func _verify_question_identity() -> void:
 	choice_revision_built=revision
 	_request_question_rebuild()
 
+## 当前题目是否需要键盘键入。
+## 题包题（选择题 / 数字键盘 / 拖拽）全部是点击作答，不需要 LineEdit：
+## 平板上 LineEdit 一旦聚焦就会弹出系统软键盘挡住答题区。
+func needs_word_input() -> bool:
+	if ChoiceUI.active(self): return false
+	return false  # 当前项目全部为点击式题包题，不再有任何键盘输入题型
+
 func _update_battle_controls() -> void:
 	if mobile_ui.enabled or ChoiceUI.active(self):
 		var q:Dictionary=data.get("choice",{}) if data.get("choice") is Dictionary else {}

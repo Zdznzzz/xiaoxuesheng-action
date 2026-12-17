@@ -146,10 +146,17 @@ func _on_update(value: Dictionary, action: String) -> void:
 	if action in ["submit","prepare","tactic","chant","pause","hint","bookmark"]:resume_word_input()
 
 func resume_word_input() -> void:
+	# 点击类题型（选择题 / 数字键盘 / 拖拽）不需要任何键盘输入：
+	# 一旦聚焦 LineEdit，平板浏览器会立刻弹出系统软键盘挡住答题区。
+	if not needs_word_input(): return
 	if page!="battle" or data.get("paused",false) or not is_instance_valid(field) or not field.editable:return
 	field.grab_focus()
 	# Focus and edit mode are distinct in Godot 4.5 (e.g. after pause).
 	if not field.is_editing():field.edit()
+
+## 当前题型是否需要键盘键入。题包题一律为点击作答，子类据此关闭输入框。
+func needs_word_input() -> bool:
+	return true
 
 func go(target: String) -> void:
 	if page == "battle" and target != "battle":
@@ -242,29 +249,37 @@ func rebuild() -> void:
 				button("收藏", Rect2(786, 354, 82, 34), func(): bridge.request("bookmark")).name="Bookmark"
 			if data.get("stage", {}).get("lesson") == "listening":
 				button("重听" if data.get("heard", false) else "播放英文", Rect2(370, 350, 150, 40), play_audio, true, data.get("paused", false) or data.get("playing", false)).name="ReadAudio"
-			var new_field=not is_instance_valid(field)
-			if new_field:field = LineEdit.new()
-			# Enter must submit without leaving text editing or hiding the mobile keyboard.
-			field.keep_editing_on_text_submit = true
-			field.position = Vector2(48, 432)
-			field.size = Vector2(704, 52)
-			field.add_theme_font_override("font", mono)
-			field.add_theme_font_size_override("font_size", T.FONT_LABEL)
-			field.add_theme_stylebox_override("normal", T.style(T.DEEP, T.EDGE))
-			field.add_theme_stylebox_override("focus", T.style(T.DEEP, T.ORANGE, 2))
-			field.add_theme_color_override("font_color", T.TEXT)
-			field.placeholder_text = "输入英文，按 Enter 释放攻击…"
-			if new_field:field.text = draft
-			if new_field:
-				field.text_submitted.connect(func(_text): submit())
-				ui.add_child(field)
+			# 点击类题型（选择题 / 数字键盘 / 拖拽）不创建输入框：
+			# 输入框一旦聚焦，平板浏览器就会弹出软键盘挡住答题区。
+			var new_field=false
+			if needs_word_input():
+				new_field=not is_instance_valid(field)
+				if new_field:field = LineEdit.new()
+				# Enter must submit without leaving text editing or hiding the mobile keyboard.
+				field.keep_editing_on_text_submit = true
+				field.position = Vector2(48, 432)
+				field.size = Vector2(704, 52)
+				field.add_theme_font_override("font", mono)
+				field.add_theme_font_size_override("font_size", T.FONT_LABEL)
+				field.add_theme_stylebox_override("normal", T.style(T.DEEP, T.EDGE))
+				field.add_theme_stylebox_override("focus", T.style(T.DEEP, T.ORANGE, 2))
+				field.add_theme_color_override("font_color", T.TEXT)
+				field.placeholder_text = "输入英文，按 Enter 释放攻击…"
+				if new_field:field.text = draft
+				if new_field:
+					field.text_submitted.connect(func(_text): submit())
+					ui.add_child(field)
+			else:
+				field = null
 			button("释放攻击  ↵", Rect2(768, 432, 160, 52), submit, true).name = "Submit"
 			button("追击  ·  30 能量", Rect2(48, 505, 208, 56), func(): bridge.request("prepare", {"spell": "surge"})).name = "Surge"
 			button("守护  ·  20 能量", Rect2(272, 505, 208, 56), func(): bridge.request("prepare", {"spell": "ward"})).name = "Ward"
 			button("战技  ·  每场一次", Rect2(496, 505, 208, 56), func(): bridge.request("tactic")).name = "Tactic"
 			button("返回答题" if data.get("chanting", false) else "大招  ·  100 能量", Rect2(720, 505, 208, 56), func():
-				if not data.get("chanting", false): saved_draft = field.text; field.text = ""
-				else: field.text = saved_draft
+				# 点击类题型没有输入框，只能直接发动，不能读写 field。
+				if is_instance_valid(field):
+					if not data.get("chanting", false): saved_draft = field.text; field.text = ""
+					else: field.text = saved_draft
 				bridge.request("chant")).name = "Chant"
 			_update_battle_controls()
 			if new_field:
@@ -731,4 +746,3 @@ func _run_qa() -> void:
 	get_viewport().get_texture().get_image().save_png(directory+"/defeat.png")
 	print("QA_RESULT ", JSON.stringify({"page":page,"result":data.get("result"),"profile":profile()}))
 	get_tree().quit(0 if page=="result" else 3)
-
