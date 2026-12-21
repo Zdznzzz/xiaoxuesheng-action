@@ -107,8 +107,10 @@ static func build(h) -> void:
 	var sb: Button = h.button("提交", submit_rect, func(): submit(h), true, is_locked)
 	sb.name = "NumKeySubmit"
 	sb.add_theme_font_size_override("font_size", 20)
-	# 技能栏：数字键盘面板此前没有，导致这类题「没有技能」
-	SkillBar.build(h, Vector2(48, 557))
+	# 技能栏：数字键盘面板此前没有，导致这类题「没有技能」。
+	# y=566：左栏从上到下依次是 标题/题干(458..528)/输入回显(530..564)/技能栏(566..601)，
+	# 原先放 557 会压住输入回显框（552..596），输入的数字被技能按钮挡住。
+	SkillBar.build(h, Vector2(48, 566))
 
 static func _on_key(h, key: String) -> void:
 	press(h, key)
@@ -133,22 +135,23 @@ static func draw(h) -> void:
 		status = "回答正确" if bool(q.correct) else "正确答案已标出"
 	h.text_at(status, 648, 428, 13, T.GREEN if not bool(q.answered) or bool(q.correct) else T.RED)
 
-	# 题干：框高从 48 增到 84，留出两行空间。
+	# 题干：框高留两行空间（wrapped 会按可用高度自动降字号）。
 	# 原来只有 48px（恰好一行 30px 字），长题干第二行会被裁掉；
 	# wrapped() 现在也会按可用高度自动降字号，两者配合保证完整可读。
-	h.wrapped(str(q.get("prompt", "")), Rect2(48, 458, 548, 88), 30, T.TEXT, 16)
+	h.wrapped(str(q.get("prompt", "")), Rect2(48, 458, 548, 70), 30, T.TEXT, 16)
 
 	# 输入回显：大号，垂直居中于输入框
 	var shown := entered(h)
 	if shown == "":
 		shown = "—"
-	var box := Rect2(48, 552, 548, 44)
+	var box := Rect2(48, 530, 548, 34)
 	h.draw_rect(box, T.DEEP)
 	# 原先写死基线 544（框顶+4），而 draw_string 的 y 是基线：
 	# 32px 字的 ascent=38，文字实际占 506..554，上沿溢出框外 34px。
 	# 改用 text_in_box 按框中心自动换算基线。
-	# 字号取 30：NotoSansSC 在 32px 时行高约 48，超过框高 46 会溢出；
-	# 30px 行高约 45，留 1px 余量，配合 text_in_box 可真正居中。
-	h.text_in_box(shown, box, 30,
+	# 字号取 26：框高 34，NotoSansSC 26px 行高约 39（24px 约 36），
+	# 配合 text_in_box 居中且不溢出。
+	# 技能栏在 566 起（见 build），输入框 530..564 与之不再重叠。
+	h.text_in_box(shown, box, 26,
 		T.TEXT if not bool(q.answered) else (T.GREEN if bool(q.correct) else T.RED),
 		box.size.x, false, 16)

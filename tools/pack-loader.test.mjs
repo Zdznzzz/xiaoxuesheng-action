@@ -1,4 +1,4 @@
-﻿/**
+/**
  * 在线版启动加载器回归测试（dist/index.html 与 godot/shell.html 里的 loadPackBuffer）。
  *
  * 背景：每次进入线上地址都要串行下载 256MB 的 4 个分片，冷启动约 80 秒，

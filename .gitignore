@@ -57,3 +57,4 @@ godot/_layout_shots/
 
 # 运行时产物（分片发布替代）
 dist/index.pck
+tmp-shots/
