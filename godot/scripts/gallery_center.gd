@@ -1,5 +1,5 @@
 extends RefCounted
-## 缴获室（收藏室）：只陈列大红档物资（Lv.6 + Lv.7）。
+## 收藏室：只陈列大红档物资（Lv.6 + Lv.7）。
 ##
 ## 用户要求：收藏室只显示「大红」的内容，其他档位不显示。
 ## 因此本页面所有查询都经 LootSystem.is_red() 过滤，不存在「显示全部」的入口。
@@ -59,7 +59,7 @@ static func draw(h) -> void:
 	var items=red_items(h)
 	var pg=clampi(int(h.data.get("galleryPage",0)),0,pages(h)-1)
 
-	h.text_at("缴获室",32,116,32,T.TEXT)
+	h.text_at("收藏室",32,116,32,T.TEXT)
 	h.text_at("只陈列大红物资 · 共 %d 件" % items.size(),214,112,15,T.ORANGE)
 	h.panel(Rect2(32,150,1216,492),T.SURFACE)
 

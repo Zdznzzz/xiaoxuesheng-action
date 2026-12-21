@@ -476,7 +476,7 @@ func _draw() -> void:
 	if page == "home":
 		text_at("小学生行动", 32, 41, T.FONT_LABEL)
 		text_at("战术学习终端", 160, 39, T.FONT_SMALL, T.MUTED)
-	else: text_at("小学生行动  /  " + {"map":"远征航路","battle":"答题交战","collection":"题包仓库","spirits":"出战搭配","arsenal":"补给整备","result":"战后报告"}.get(page,""),148,39,T.FONT_BODY)
+	else: text_at("小学生行动  /  " + {"map":"远征航路","battle":"答题交战","collection":"仓库","gallery":"收藏室","spirits":"出战搭配","arsenal":"补给整备","result":"战后报告"}.get(page,""),148,39,T.FONT_BODY)
 	text_at("本地已连接" if bridge and bridge.ready_to_play else "正在连接…", 875, 38, T.FONT_SMALL, T.GREEN if bridge and bridge.ready_to_play else T.ORANGE)
 	for i in 4: draw_rect(Rect2(1165+i*6,35-i*4,3,6+i*4),T.GREEN)
 	draw_rect(Rect2(1204,23,30,16),T.MUTED,false,1)
@@ -630,7 +630,7 @@ func draw_battle() -> void:
 		text_at("点击右上角「继续」恢复",396,337,T.FONT_SMALL,T.MUTED)
 
 func draw_collection() -> void:
-	text_at("错词巩固" if collection_filter=="review" else "词汇仓库",32,120,T.FONT_TITLE)
+	text_at("错词巩固" if collection_filter=="review" else "仓库",32,120,T.FONT_TITLE)
 	text_at("战斗学习即时同步，复习状态与记忆曲线一致。",260,116,T.FONT_BODY,T.MUTED)
 	var rows = collected()
 	if rows.is_empty():

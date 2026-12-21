@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<base href="dist/"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>小学生行动</title>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<style>
+:root{color-scheme:dark;font-family:system-ui,"Microsoft YaHei",sans-serif;background:#0d1512;color:#edf7ef;
+  --pad-top:max(env(safe-area-inset-top,0px),0px);
+  --pad-right:max(env(safe-area-inset-right,0px),0px);
+  --pad-bottom:max(env(safe-area-inset-bottom,0px),0px);
+  --pad-left:max(env(safe-area-inset-left,0px),0px);
+}*{box-sizing:border-box}body{margin:0;overflow:hidden}main{position:fixed;inset:var(--pad-top) var(--pad-right) var(--pad-bottom) var(--pad-left);display:flex;flex-direction:column}header{display:flex;align-items:center;gap:12px;padding:3px 12px;color:#bdd6c5;font-size:13px;flex-shrink:0}header span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}button{cursor:pointer;font:inherit;color:inherit;border:1px solid #4c6455;background:#17251e;padding:.35em .8em}section{position:relative;flex:1;min-height:0}canvas{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);outline:0;touch-action:none}aside{position:fixed;inset:0;background:radial-gradient(ellipse at center,#213d2c,#090e0d 72%);display:grid;place-content:center;text-align:center;padding:16px}aside img{width:min(280px,62vw);height:60px;object-fit:cover;object-position:50% 49.5%;margin:auto}progress{width:min(360px,75vw);accent-color:#82ffaa}aside button{color:#102218;background:#93f9ad;padding:.65em 2em;font-weight:700}aside button:disabled{opacity:.45}#status{min-height:1.5em}#rotate{display:none}@media(orientation:portrait) and (pointer:coarse){#rotate{display:inline}}[hidden]{display:none!important}
+.launch-card{width:min(420px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;padding:4px}
+
+/* ============================================
+   平板适配：2560x1600 和 3200x2136
+   ============================================ */
+@media (pointer: coarse) and (min-width: 1024px) {
+  header { padding: 10px 20px; font-size: 16px; gap: 20px; }
+  button { padding: .6em 1.2em; font-size: 16px; min-height: 44px; min-width: 88px; }
+}
+@media (pointer: coarse) and (min-width: 2400px) and (max-height: 1899px) {
+  header { padding: 14px 28px; font-size: 18px; gap: 28px; }
+  button { padding: .75em 1.5em; font-size: 18px; min-height: 52px; min-width: 108px; }
+}
+@media (pointer: coarse) and (min-width: 2400px) and (min-height: 1900px) {
+  header { padding: 18px 36px; font-size: 20px; gap: 36px; }
+  button { padding: .9em 1.8em; font-size: 20px; min-height: 60px; min-width: 128px; }
+}
+@media (pointer: coarse) and (orientation: landscape) and (min-width: 1024px) {
+  header { min-height: 56px; }
+}
+@media (pointer: fine) and (min-width: 2500px) {
+  header { padding: 10px 20px; font-size: 15px; }
+}
+</style></head><body>
+<main><header><span>本机存档 <b id="rotate">· 请横置手机</b></span><button id="backup">导出进度</button><button id="full">全屏</button></header>
+<section id="stage"><canvas id="canvas" width="1280" height="720" tabindex="0" aria-label="游戏画面"></canvas></section></main>
+<aside id="loading"><div class="launch-card">
+  <progress id="progress" max="1"></progress>
+  <p id="status" role="status">正在进入行动</p>
+</div></aside>
+<script src="learning.js?v=ea37829cc314e952"></script><script src="index.js?v=8a7c7d57f7da69bb"></script><script>
+const cfg={"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":56637324,"index.wasm":38034280},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const $=selector=>document.querySelector(selector);
+cfg.canvasResizePolicy=0;
+cfg.onProgress=(n,total)=>{if(total)$('#progress').value=n/total};
+const engine=new Engine(cfg),canvas=$('#canvas');
+function resize(){
+  const {width,height}=$('#stage').getBoundingClientRect();
+  const dpr=Math.min(window.devicePixelRatio||1,3);
+  const coarsePtr=matchMedia('(pointer:coarse)').matches;
+  const isHighDPITablet=coarsePtr&&(screen.width>=2400||screen.height>=1900);
+  window.WordToyMobile=WordGame.isMobileLayout(width,height,false,undefined,isHighDPITablet);
+  const m=WordGame.stageMetrics(width,height,dpr,window.WordToyMobile);
+  canvas.style.width=Math.max(m.width,width)+'px';
+  canvas.style.height=Math.max(m.height,height)+'px';
+  if(canvas.width!==m.pixelWidth)canvas.width=m.pixelWidth;
+  if(canvas.height!==m.pixelHeight)canvas.height=m.pixelHeight;
+}
+function fail(err){$('#status').textContent=err.message||String(err);$('#loading').onclick=()=>location.reload()}
+new ResizeObserver(resize).observe($('#stage'));resize();
+$('#backup').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([WordGame.backup()],{type:'application/json'}));a.download='小学生行动_学习存档.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('#full').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else{await document.documentElement.requestFullscreen();if(window.WordToyMobile)await screen.orientation?.lock?.('landscape')}}catch{}};
+// 游戏数据包拆成多个 <100MB 的分片，以绕过静态托管单文件大小限制。
+// 在浏览器里把分片并行下载、写入同一块连续内存，再交给 Godot 引擎；
+// 下载成功的分片同时存入 Cache Storage，之后再进入直接读本地缓存，不再重新下载 256MB。
+// 缓存名带 learning.js 的版本戳与数据包大小：重新构建后自动换用新缓存并清掉旧的。
+let packCacheName='xiaoxuesheng-pack-v1';
+try{const s=document.querySelector('script[src^="learning.js"]')?.getAttribute('src');if(s)packCacheName='xiaoxuesheng-pack-'+s+'-'+cfg.fileSizes['index.pck']}catch(e){}
+const DEFAULT_PACK_PART_SIZE=80*1024*1024;
+async function openPackCache(){
+  try{
+    if(typeof caches==='undefined')return null;
+    if(typeof caches.keys==='function')for(const k of await caches.keys())if(k.indexOf('xiaoxuesheng-pack-')===0&&k!==packCacheName)await caches.delete(k).catch(()=>{});
+    return await caches.open(packCacheName);
+  }catch(e){return null}
+}
+async function loadPackBuffer(partSize=DEFAULT_PACK_PART_SIZE){
+  const total=cfg.fileSizes['index.pck'];
+  const parts=Math.ceil(total/partSize);
+  const buf=new ArrayBuffer(total), out=new Uint8Array(buf);
+  const cache=await openPackCache();
+  let doneBytes=0, finished=0;
+  const report=()=>{
+    $('#progress').value=Math.min(1,doneBytes/total);
+    $('#status').textContent='正在载入游戏数据 '+finished+' / '+parts+'（'+Math.floor(doneBytes/total*100)+'%）';
+  };
+  const partLength=i=>Math.min(partSize,total-(i-1)*partSize);
+  const fetchPart=async i=>{
+    const url='index.pck.part'+i, want=partLength(i);
+    let chunk=null;
+    if(cache){
+      try{
+        const hit=await cache.match(url);
+        if(hit){
+          const cached=new Uint8Array(await hit.arrayBuffer());
+          if(cached.length===want)chunk=cached;
+          else await cache.delete(url).catch(()=>{});
+        }
+      }catch(e){}
+    }
+    if(!chunk){
+      const res=await fetch(url);
+      if(!res.ok)throw Error('分片 '+i+' 加载失败: HTTP '+res.status);
+      chunk=new Uint8Array(await res.arrayBuffer());
+      if(chunk.length!==want)throw Error('分片 '+i+' 大小校验失败: '+chunk.length+' != '+want);
+      out.set(chunk,(i-1)*partSize);
+      if(cache)await cache.put(url,new Response(chunk)).catch(()=>{});
+    }else{
+      out.set(chunk,(i-1)*partSize);
+    }
+    doneBytes+=want; finished++;
+    report();
+  };
+  await Promise.all(Array.from({length:parts},(_,k)=>fetchPart(k+1)));
+  if(doneBytes!==total)throw Error('分片大小校验失败: '+doneBytes+' != '+total);
+  return buf;
+}
+(async()=>{
+  const missing=Engine.getMissingFeatures({threads:false});
+  if(missing.length)throw Error('浏览器缺少 '+missing.join('、'));
+  // 数据包分片下载与 wasm 初始化同时进行，不再等数据包全部下完才开始编译引擎。
+  const packReady=loadPackBuffer();
+  await Promise.all([WordGame.ready,engine.init(cfg.executable),packReady.then(buf=>engine.preloadFile(buf,cfg.executable+'.pck'))]);
+  $('#progress').value=1;
+  // 没有落地页：资源就绪后自动进入行动
+  try{await engine.start({canvas,args:['--main-pack',cfg.executable+'.pck']});$('#loading').hidden=true;canvas.focus()}catch(err){fail(err)}
+})().catch(fail);
+</script></body></html>
+

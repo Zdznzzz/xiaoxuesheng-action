@@ -788,7 +788,7 @@ func rebuild() -> void:
 			if page=="modes":ModeSelector.build(self)
 			elif page == "home":
 				button("学习计划  /  每日打卡",Rect2(32,424,248,46),func(): go("books"),true)
-				button("词汇仓库  ›",Rect2(32,480,248,46),func(): collection_filter="all";collection_page=0;go("collection"))
+				button("仓库  ›",Rect2(32,480,248,46),func(): collection_filter="all";collection_page=0;go("collection"))
 				button("错词巩固  ›",Rect2(32,536,248,46),func(): collection_filter="review";collection_page=0;go("collection"))
 				button("更换干员",Rect2(984,463,240,42),func(): go("spirits"))
 				button("语文总监 · 百词挑战",Rect2(984,515,240,42),func(): go("boss"),true).add_theme_font_size_override("font_size",16)
@@ -931,7 +931,7 @@ func add_navigation() -> void:
 	mode_button.tooltip_text="切换行动模式"
 	mode_button.add_theme_stylebox_override("normal",T.style(Color.TRANSPARENT,Color.TRANSPARENT,0))
 	mode_button.add_theme_stylebox_override("hover",T.style(Color(0.7,1,0.8,0.08),T.GREEN))
-	var tabs=["行动基地","学习中心","词汇仓库","缴获室","特战干员","战备配置"]
+	var tabs=["行动基地","学习中心","仓库","收藏室","特战干员","战备配置"]
 	var pages=["home","books","collection","gallery","spirits","arsenal"]
 	# 页签可用宽度：从 HEADER_NAV_X 到「版本更新」按钮(712)之前，留 8px 间隙。
 	# 页签从 5 个增到 6 个后，原 NAV_WIDTH=92 会溢出到 790 并压住版本更新按钮，

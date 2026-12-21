@@ -119,7 +119,9 @@ def check_gitignore() -> None:
         check(f".gitignore 覆盖 {p}", ignored(p))
 
     # 合法文件不能被误伤
-    must_track = ["dist/index.html", "godot/project.godot", "web/build.mjs", "tools/serve.py"]
+    # 根 index.html 是 gh-pages 的站点入口（base href="dist/"），必须入库，
+    # 否则 Pages 根地址没有页面可发。
+    must_track = ["dist/index.html", "index.html", "godot/project.godot", "web/build.mjs", "tools/serve.py"]
     for p in must_track:
         check(f".gitignore 不误伤 {p}", not ignored(p))
 

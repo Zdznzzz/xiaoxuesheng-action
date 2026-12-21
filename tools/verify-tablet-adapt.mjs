@@ -188,22 +188,36 @@ try {
         await send('Input.dispatchTouchEvent', {type: 'touchEnd', touchPoints: []});
         await sleep(1500);
       };
-        // 3200×2136 实测：CSS x≈745/900/1050/1200/1350/1510, y≈190，导航从 CSS x≈380 起。
-        // 2560×1600 的 cssCanvas 更宽高比不同（2560×1520），实测热区从 x≈315 起、y≈158，
-        // 6 个标签中心约 x=530/650/770/895/1015/1140；用 CSS-to-design 缩放单独标定避免点空。
-        const wide = live.w / live.h > 1.6;
-        const navY = wide ? 190 * live.h / 2037 : 158;
-        const navXs = wide
-          ? [745, 900, 1050, 1200, 1350, 1510].map(x => x * live.w / 3200)
-          : [530, 650, 770, 895, 1015, 1140];
+        // 页签坐标按 delta_ui.gd 的真实布局常量推算，不再逐分辨率手工标定。
+        //
+        // 旧写法按「两套分辨率各标一组 CSS 像素」硬编码，标定值会随窗口尺寸/DPR 漂移：
+        // 2560×1600 下 x=1015 这组会点到「收藏室」而不是「特战干员」，
+        // 于是相邻两屏截图相同、误报「导航未切换」（基线 8d1cfd9f 上可稳定复现）。
+        //
+        // 现在直接用界面自己的几何：HEADER_NAV_X=238、页签区右边界 712、6 个页签等分，
+        // 再乘 CSS/设计坐标比例。设计画布 1280×720，CSS 画布由 stage 等比铺满。
+        const DESIGN_W = 1280;
+        const HEADER_NAV_X = 238;
+        const NAV_RIGHT = 712;
+        const NAV_TABS = 6;
+        const navStep = (NAV_RIGHT - HEADER_NAV_X - 8) / NAV_TABS;
+        const cssToDesign = DESIGN_W / live.w;
+        // 设计坐标 → 页面坐标：先按 canvas 的 CSS 尺寸缩放，再补上 canvas 在页面里的原点。
+        // canvas 不在 (0,0)：header 占掉顶部一条（2560×1600 时 y=80），
+        // 漏掉这个原点就会点在 header 上，页面停在首页、两张截图相同，
+        // 反而会被「哈希不同才算切换」的判据误判成 PASS。
+        const designToCssY = live.h / 720;
+        const navY = live.y + 32 * designToCssY;
+        const navXs = Array.from({length: NAV_TABS}, (_, i) =>
+          live.x + (HEADER_NAV_X + i * navStep + (navStep - 6) / 2) / cssToDesign);
     const screens = [
         // 页签在 CSS 像素下的位置由 3200×2136 实测截图标定：header 约 99px，
         // 导航文字/热区落在 y≈190；6 个页签中心 x≈745/900/1050/1200/1350/1510。
         // 点击坐标按 stage CSS 宽高同比缩放到任何目标分辨率。
         { id: 'home', label: '基地首页', clickDesign: [navXs[0], navY] },
         { id: 'books', label: '学习中心', clickDesign: [navXs[1], navY] },
-        { id: 'collection', label: '词汇仓库', clickDesign: [navXs[2], navY] },
-        { id: 'gallery', label: '缴获室', clickDesign: [navXs[3], navY] },
+        { id: 'collection', label: '仓库', clickDesign: [navXs[2], navY] },
+        { id: 'gallery', label: '收藏室', clickDesign: [navXs[3], navY] },
         { id: 'spirits', label: '特战干员', clickDesign: [navXs[4], navY] },
         { id: 'arsenal', label: '战备配置', clickDesign: [navXs[5], navY] },
         // 学习答题：由桥命令启动战斗，验证答题控件在两种分辨率下完整可见。
