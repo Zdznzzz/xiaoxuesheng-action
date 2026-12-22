@@ -7,8 +7,9 @@
 - 需求文档：[requirements/小学生行动-需求文档.md](requirements/小学生行动-需求文档.md)
 - 上游项目：[gityuanbao/liuxiaoyan-action](https://github.com/gityuanbao/liuxiaoyan-action)（《刘晓艳行动》v58）
 
-> **当前状态：骨架就位，内容改造进行中。**
-> 仓库里跑起来的仍然是上游的英语词书版本。语文、数学题包与界面文案的替换按需求文档的 M0–M5 推进。
+> **当前状态：已上线语文、数学闯关内容。**
+> 导航页签为 行动基地 / 学习中心 / 仓库 / 收藏室 / 特战干员 / 战备配置；
+> 根地址 <https://zdznzzz.github.io/xiaoxuesheng-action/> 直接进入游戏，`/dist/` 同样可访问。
 
 ## 目录结构
 
@@ -18,7 +19,8 @@
 │   ├── project.godot         入口，F5 直接运行
 │   ├── scripts/              GDScript，delta_ui.gd 是主 UI 单体
 │   ├── scenes/               场景
-│   ├── data/books/           词书 → 将替换为语文/数学题包
+│   ├── data/packs/           语文（yw-*）/ 数学（sx-*）一、二年级题包与 catalog.json
+│   ├── data/books/           上游英语词表（保留未删）
 │   ├── bridge/               浏览器适配桥接（mjs）
 │   ├── legacy/               上游遗留 TS 包，web 构建时被 esbuild 引用
 │   ├── assets/               美术、音频、字体
@@ -117,12 +119,16 @@ npm run build
 `dist/` 内容提交到 `gh-pages` 并推送。发布步骤（保留 gh-pages 上已有的 operator-art、screenshots 等额外文件）：
 
 1. 重导或构建 `dist/`：`cd web && npm run build`（给 `learning.js`/`index.js` 打内容哈希版本号）。
+   `dist/index.html` 有变动时，再跑 `node tools/gen-root-index.mjs` 重新生成仓库根目录的 `index.html`
+   （它在 `<head>` 后插入 `<base href="dist/">`，根地址直接进入游戏，不做跳转；该脚本幂等）。
 2. 检查数据包分片：GitHub Pages 单文件上限 100 MB，前端把 `index.pck` 按 80 MiB 切片成
    `dist/index.pck.part1..N`（加载器 `godot/shell.html` 的 `loadPackBuffer`，`DEFAULT_PACK_PART_SIZE=80*1024*1024`）。
    当前包约 56.8 MB，只有 `part1`，旧的 `part2..4` 必须删除；`.gitignore` 忽略 `dist/index.pck` 原包。
-3. 只把 `dist/` 跟踪的文件同步到 `gh-pages` 根目录，提交并 `git push origin gh-pages`。
+3. 只把 `dist/` 跟踪的文件和根目录 `index.html` 同步到 `gh-pages` 的对应位置（`index.html` 与 `dist/`），
+   提交并 `git push origin gh-pages`。
 4. 等 Pages 部署完成后跑 `node tools/verify-online.mjs` 做线上真浏览器验收（首次加载会下载分片并写入 Cache Storage，
-   二次进入走本地缓存）。回归：`node tools/pack-loader.test.mjs`、`node tools/version-stamp.test.mjs`。
+   二次进入走本地缓存；Pages 的 CDN 缓存约 10 分钟过期，必要时禁用缓存或等过期再复核）。
+   回归：`node tools/pack-loader.test.mjs`、`node tools/version-stamp.test.mjs`、`node tools/room-naming.test.mjs`。
 
 ### 首次发布
 
@@ -133,8 +139,11 @@ npm run build
    git push -u origin main
    ```
 
-3. 仓库 **Settings → Pages → Source** 选 **GitHub Actions**。
-4. 等 Actions 跑完，访问上面的地址。
+3. 把带 `dist/` 与根 `index.html` 的提交推到 `gh-pages` 分支：
+   `git push origin gh-pages`。
+4. 仓库 **Settings → Pages → Source** 选 **Deploy from a branch — gh-pages / (root)**，
+   等 Pages 构建完成（`GET /repos/<owner>/<repo>/pages` 的 `status` 为 `built`）后访问上面的地址。
+   当前仓库令牌没有 `workflow` 权限，不存在 GitHub Actions 发布流水线。
 
 > `dist/` 是提交进仓库的，所以发布不需要装 Godot，只重建 `web/` 的浏览器适配层。
 > 只有重开 Godot 导出时，才需要本机装 Godot 4.5.1 和导出模板。

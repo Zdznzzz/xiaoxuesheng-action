@@ -5,7 +5,7 @@
 - 平板适配实现已完成：所有界面统一使用完整桌面式点击 UI，不再区分 mobile；`isMobileLayout` 的第 3 参固定为 `false`，Godot 侧 `phone_window()` 恒返回 `false`。
 - 工作树验证通过：在 2560×1600 与 3200×2136 两个分辨率下，以粗指针/触控设备模拟运行 `tools/verify-tablet-adapt.mjs`，两分辨率均 PASS；7 个界面（基地首页、学习中心、仓库、收藏室、特战干员、战备配置、学习答题）均逐屏点击并截屏，截图哈希不同，证明导航真实切换。
 - 可直接体验地址（已实测返回适配后的游戏页）：https://zdznzzz.github.io/xiaoxuesheng-action/dist/
-- 官方根地址 https://zdznzzz.github.io/xiaoxuesheng-action/ 的修复提交已成功推送到远端 `gh-pages`（`14d98046`，根目录 `index.html` 自动跳转到 `dist/`）；GitHub Pages 部署/缓存刷新完成后即可直接使用根地址打开游戏。
+- 官方根地址 https://zdznzzz.github.io/xiaoxuesheng-action/ 现在由仓库根目录 `index.html` 直接进入游戏：页面注入 `<base href="dist/">`，资源从 `/dist/` 加载，地址栏保持在根地址、不再跳转；已与 `/dist/` 一起实测通过，详见文末「第三轮修复」。
 
 ## 适配内容
 
@@ -71,12 +71,9 @@ RESULT: TABLET ADAPT PASS
 
 ## 发布状态
 
-- main HEAD = `2aed41e`，已含全部适配与验收脚本。
-- 本地 `origin/gh-pages` 引用曾为 `799ef10`（同步了证据文件），该提交把游戏产物放在 `dist/` 子目录，根路径没有 `index.html`，因此官方根地址曾回退显示 README 文档页；`https://zdznzzz.github.io/xiaoxuesheng-action/dist/` 返回适配后的游戏页。
-- 修复提交 `14d98046` 已推送：在 `799ef10` 基础上新增根 `index.html` 自动跳转 `dist/`（体积小、保留原有证据文件）。
-- `git -c http.version=HTTP/1.1 -c http.proxy= -c https.proxy= push origin 14d98046:refs/heads/gh-pages` 成功；`git ls-remote origin refs/heads/gh-pages` 返回 `14d980469d4370ce7b8c22a1713033f465d3691a`。
-- 远端树已确认包含根 `index.html` 与 `.nojekyll`；根 `index.html` 内容为 0 秒 meta refresh + `location.replace('dist/')`。
-- 等待 GitHub Pages 部署/缓存刷新后，用浏览器打开 https://zdznzzz.github.io/xiaoxuesheng-action/ 复核；在此期间可直接使用已验证的 https://zdznzzz.github.io/xiaoxuesheng-action/dist/。
+- 第二轮结束时 main HEAD = `8d1cfd9f`，已含适配、验收脚本与启动提速；当时的 gh-pages 为 `01b7ec43`。
+- 历史提交 `14d98046` 曾在根 `index.html` 用 meta refresh + `location.replace('dist/')` 跳到 `dist/`。该方案已被第三轮的根入口页（`<base href="dist/">`，直接载入游戏，不跳转）取代；`gh-pages` 上仍保留此前的 operator-art、screenshots 等证据文件。
+- 站点实际发布来源为 `gh-pages` 分支根目录（GitHub Pages Source：Deploy from a branch → gh-pages / (root)）；当前仓库令牌没有 `workflow` 权限，没有 GitHub Actions 发布流水线，main 推送不会自动上线。当前生效的 main / gh-pages 提交与线上结果见下节。
 
 ## 复核备注
 
@@ -102,4 +99,20 @@ RESULT: TABLET ADAPT PASS
 
 3. 重新导出 Godot Web 产物：pck 56806772 → 56637100；`web/restamp.mjs`（无 esbuild 依赖）恢复资源版本戳。
 4. 双分辨率设备模拟复验再次 PASS（`RESULT: TABLET ADAPT PASS`，见 `requirements/tablet-adapt-verification.log`）。
-5. 发布：main `8d1cfd9f`、gh-pages `01b7ec43` 均已推送；线上已确认返回新 pck 尺寸 56637100 与 `isMobileLayout(...,false,...)`。游戏地址：https://zdznzzz.github.io/xiaoxuesheng-action/dist/ （根地址会自动跳转）。
+5. 发布：main `8d1cfd9f`、gh-pages `01b7ec43` 均已推送；线上已确认返回新 pck 尺寸 56637100 与 `isMobileLayout(...,false,...)`。当时游戏地址为 https://zdznzzz.github.io/xiaoxuesheng-action/dist/ （根地址当时走自动跳转，后续已改为直接进入游戏，见下节）。
+
+## 第三轮修复（2026-12-21～22）：仓库/收藏室命名同步、根地址直达、数字键盘回显
+
+1. **仓库、收藏室与旧称同步**
+   - 导航 6 个页签统一为 行动基地 / 学习中心 / 仓库 / 收藏室 / 特战干员 / 战备配置。仓库页 id `collection`（早年版面称「词汇仓库」），收藏室页 id `gallery`（第 4 个页签的旧称已废弃）；`godot/scripts/delta_ui.gd`、`gallery_center.gd`、`main.gd` 的标题、入口与路由一致，重新导出 `dist/index.pck.part1` 后线上页签与页面标题均已是新名。
+   - 文档同步：需求文档 §6.4.1 补「仓库 / 收藏室」对照表与规则（数据来源、筛选、分页、红档过滤）；GDD §4.2.1 的仓库与收藏室说明按线上实际实现修正；README 更新状态、目录、发布与首次发布步骤；新增 `tools/room-naming.test.mjs` 锁定旧名不得再出现。
+2. **根地址直接进游戏**
+   - 仓库根 `index.html` 由 `tools/gen-root-index.mjs` 从 `dist/index.html` 生成（注入 `<base href="dist/">`，移除 meta refresh），直接载入游戏，`/dist/` 仍可独立访问。
+   - README「发布」「首次发布」改为实际流程：把 `dist/` 与根 `index.html` 同步到 `gh-pages` 并推送，Pages Source 用 `Deploy from a branch → gh-pages / (root)`。
+3. **数学数字键盘：输入回显不再被技能栏遮挡**
+   - 根因：`godot/scripts/numkey_ui.gd` 的 `build()` 把技能栏放在 y=557，而 `draw()` 画的输入回显框是 y=530..564，二者重叠 7px，输入的数字被技能按钮盖住。
+   - 修复：技能栏起点 `Vector2(48, 557)` → `Vector2(48, 566)`，与左栏自上而下的 标题 440 / 题干 458..528 / 输入回显 530..564 / 技能栏 566..601 不再重叠；未改字体、题面或任何玩法数值。重导出 pck 并重新切分 `dist/index.pck.part1`（56637340 字节），`tools/pack-loader.test.mjs` 加回归断言。
+   - 实测：选数学一年级上册、切到 u2「20 以内加减法」单元后出现数字键盘题「10 + 3 = ?」；题干在上方，回显框（初值 —）在下方，技能栏 Q强化射击 / E装甲掩护 / Z动力突击 / C短语大招 独占最底行；点击数字键「1」「2」后回显框显示 `12`，三个区域互不遮挡。
+4. **发布与验证（2026-12-22）**
+   - main HEAD `74124a95`、gh-pages HEAD `b280d7db` 均已推送；gh-pages 的 `dist/index.html`、根 `index.html`、`dist/index.pck.part1` 与 main 一致。
+   - 用 headless Edge 禁用缓存（`Network.setCacheDisabled` + `clearBrowserCache`）分别打开根地址与 `/dist/`，2560×1600 触控模拟：两地址都直接进入游戏首页；6 个页签逐一点击真实切换，仓库页标题「仓库」、收藏室页标题「收藏室」；两地址控制台错误均为空；线上 `dist/index.pck.part1` 长度为 56637340（新构建）。
